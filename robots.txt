@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kohyarp.github.io/sitemap.xml

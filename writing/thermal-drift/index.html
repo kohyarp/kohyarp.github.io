@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="General principles of thermal drift in force/torque sensors: where it comes from, three compensation approaches, and how to validate them honestly.">
+  <title>Why thermal drift is a systems problem, not just a sensor problem — Koohyar Pooladvand</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://kohyarp.github.io/writing/thermal-drift/">
+  <meta property="og:site_name" content="Koohyar Pooladvand">
+  <meta property="og:title" content="Why thermal drift is a systems problem, not just a sensor problem — Koohyar Pooladvand">
+  <meta property="og:description" content="General principles of thermal drift in force/torque sensors: where it comes from, three compensation approaches, and how to validate them honestly.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kohyarp.github.io/writing/thermal-drift/">
+  <meta property="og:image" content="https://kohyarp.github.io/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a class="brand" href="../../" aria-label="Koohyar Pooladvand home"><span class="brand-mark">KP</span><span>Koohyar Pooladvand</span></a>
+      <div class="nav-links"><a href="../../ai-ml/">AI / ML</a><a href="../../robotics-sensing/">Robotics</a><a href="../../additive-manufacturing/">Additive mfg</a><a href="../../publications/">Publications</a><a href="../../experience/">Experience</a><a href="../../writing/" aria-current="page">Writing</a><a class="nav-cta" href="../../assets/Koohyar_Pooladvand_CV.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+    </nav>
+  </header>
+  <main id="top">
+    <article class="article">
+      <a class="crumb" href="../">← All notes</a>
+      <h1>Why thermal drift is a systems problem, not just a sensor problem</h1>
+      <p class="meta">October 2026 · 5 min read</p>
+      <p class="callout">This note describes general engineering principles. It contains no proprietary data or employer-specific results.</p>
+      <p>A force/torque sensor never measures force. It measures strain in a mechanical structure and infers force from it. That inference quietly assumes the structure, the gauges, and the electronics behave the same way at every temperature. They do not, and the gap shows up as drift: the reading changes while the load does not.</p>
+      <h2>Where drift comes from</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Layer</th><th>What changes with temperature</th><th>Typical lever</th></tr></thead>
+        <tbody>
+          <tr><td>Mechanical</td><td>Expansion of the flexure, mismatched materials, adhesive creep, and temperature gradients through the structure</td><td>Symmetric designs, thermal isolation, material choice</td></tr>
+          <tr><td>Electrical</td><td>Gauge offset and sensitivity, bridge balance, amplifier and reference drift</td><td>Bridge design, component selection, limits on self-heating</td></tr>
+          <tr><td>Algorithmic</td><td>The correction applied afterward</td><td>Calibration, filtering, learned models</td></tr>
+        </tbody>
+      </table></div>
+      <h2>Why one temperature reading is rarely enough</h2>
+      <p>Temperature at one point is not the temperature field. When a sensor warms quickly, from motor heat or a tool change for example, the body and the gauges sit at different temperatures. The same reading can then mean different errors depending on how fast the temperature is changing and for how long. Hysteresis and creep also depend on history. A correction that looks only at the instantaneous temperature misses all of this.</p>
+      <h2>Three ways to compensate, and what each costs</h2>
+      <ul>
+        <li><strong>A calibration polynomial in temperature.</strong> Simple, transparent, and easy to audit. It struggles when gradients or history matter.</li>
+        <li><strong>A physics-based thermal model plus an estimator,</strong> such as a Kalman filter. It uses what you know about heat flow to estimate the internal thermal state, then corrects. It needs a decent model and good parameters.</li>
+        <li><strong>A learned correction.</strong> Flexible, and good at capturing messy effects. It can also fail quietly outside the conditions it was trained on.</li>
+      </ul>
+      <p>The strongest results often combine them: physics-informed inputs such as temperature, rate of change, and readings from several locations, feeding a small regularized model that is always compared against the simple baseline.</p>
+      <h2>How to keep the result honest</h2>
+      <ol>
+        <li><strong>Baseline first.</strong> Measure the existing correction before building anything new. An improvement means nothing without it.</li>
+        <li><strong>Split by condition, not by row.</strong> Samples from the same thermal cycle are highly correlated, so random train/test splits leak. Hold out whole cycles, ramp rates, or soak times the model has never seen.</li>
+        <li><strong>Report the worst case, not just the average.</strong> A sensor in a safety-relevant application is judged by its tail errors across the whole operating range.</li>
+        <li><strong>Say where it stops working.</strong> State the temperature range and ramp rates the compensation was validated for, and what the system does outside them.</li>
+      </ol>
+      <h2>The systems view</h2>
+      <p>Compensation is the last line of defense, not the first. The best results come when the mechanical design reduces gradients, the electronics limit self-heating, and the algorithm handles what remains. Machine learning earns its place in that last layer when the physical understanding is already in the loop.</p>
+      <p>Disagree, or have a case where this did not hold? <a href="mailto:kpooladvand@wpi.edu?subject=Thermal%20drift%20note">I would like to hear it.</a></p>
+    </article>
+
+  </main>
+  <footer class="wrap"><div class="footer-line"><span>© 2026 Koohyar Pooladvand, Ph.D.</span><span class="footer-links"><a href="mailto:kpooladvand@wpi.edu">Email</a><a href="https://www.linkedin.com/in/koohyar-pooladvand/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/koohpi" target="_blank" rel="noreferrer">GitHub</a><a href="https://scholar.google.com/citations?hl=en&user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Scholar</a><a href="https://www.youtube.com/@kohyarpooladvand" target="_blank" rel="noreferrer">YouTube</a></span></div></footer>
+</body>
+</html>
