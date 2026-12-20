@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A four-minute optics lesson with a mirror you can turn to see the law of reflection and the two-to-one steering rule.">
+  <title>Reflection: Steering Light with a Mirror — Koohyar Pooladvand</title>
+  <link rel="stylesheet" href="../../../assets/topic.css">
+  <link rel="stylesheet" href="../ray-bench.css">
+  <script type="module" src="reflection.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a class="brand" href="../../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a>
+      <div class="navlinks"><a href="../../">Learn</a><a href="../">Course</a></div>
+    </nav>
+  </header>
+  <main class="article-wrap">
+    <header class="article-head">
+      <div class="eyebrow">Week 3 · Optics foundations · 4 min</div>
+      <h1>How much does a mirror turn a beam?</h1>
+      <p class="article-meta">Koohyar Pooladvand</p>
+    </header>
+    <article class="article-body">
+      <p class="lesson-lede">Say a beam is centered on a mirror but misses the camera downstream. Turning the mirror just 5° changes the reflected beam’s direction by 10°. That makes a small adjustment surprisingly easy to overshoot.</p>
+
+      <h2>Measure both angles from the normal</h2>
+      <p>The <strong>normal</strong> is the line perpendicular to the mirror at the point where the light hits. Measure the incoming and reflected angles from that line. For a flat mirror, the two angles are equal: <strong>θ<sub>i</sub> = θ<sub>r</sub></strong>.</p>
+
+      <figure class="lesson-figure ray-bench">
+        <div class="bench-controls" hidden>
+          <label for="mirror-tilt">Mirror tilt <span id="tilt-value">0°</span></label>
+          <input id="mirror-tilt" type="range" min="-15" max="15" value="0" step="1">
+        </div>
+        <canvas id="reflection-diagram" role="img" aria-label="A ray strikes a flat mirror at 35 degrees to the dashed normal and reflects at 35 degrees." hidden></canvas>
+        <ul class="bench-key" hidden>
+          <li class="bench-incoming">Incoming ray</li><li class="bench-outgoing">Reflected ray</li><li class="bench-normal">Normal</li>
+        </ul>
+        <output id="reflection-result" class="bench-result" for="mirror-tilt" hidden></output>
+        <figcaption>Turn the mirror while keeping the incoming beam fixed. The faint line shows the original reflected direction when the mirror moves.</figcaption>
+        <noscript><p>At zero tilt, both angles are 35°. A 5° clockwise tilt turns the reflected ray 10° clockwise and changes both angles to 40°.</p></noscript>
+      </figure>
+
+      <h2>Why the beam moves twice as far in angle</h2>
+      <p>When the mirror tilts 5°, the normal tilts 5° with it. The incoming ray stays fixed, so its angle to the normal changes by another 5°. The reflected ray stays equally far from the new normal on the other side. Those two changes add to 10°.</p>
+      <aside class="article-note"><strong>Try it:</strong> move the slider to 5° and then to −5°. The reflected directions are 20° apart. When aligning a beam onto a small detector, make the mirror adjustment in small steps.</aside>
+
+      <section class="lesson-sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Further reading</h2>
+        <ul><li><a href="https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection">OpenStax · The law of reflection</a></li></ul>
+      </section>
+      <nav class="resource" aria-label="Lesson navigation">
+        <a href="../ray-and-wave-optics/">← Week 2 · Ray optics and wave optics</a>
+        <a href="../#week-03">Course roadmap</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Optics, additive manufacturing, and precision mechanics</span></footer>
+</body>
+</html>

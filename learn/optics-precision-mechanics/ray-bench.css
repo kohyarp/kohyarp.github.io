@@ -1,0 +1,64 @@
+.ray-bench {
+  background: #111b32;
+  color: #eef4ff;
+}
+
+.bench-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 4px 8px 12px;
+}
+
+.bench-controls label {
+  font-weight: 700;
+}
+
+.bench-controls input {
+  flex: 1 1 150px;
+  min-width: min(150px, 100%);
+  accent-color: #73e2df;
+}
+
+.bench-controls select {
+  max-width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #acbbd6;
+  border-radius: 8px;
+  background: #243451;
+  color: white;
+  font: inherit;
+}
+
+.ray-bench canvas {
+  display: block;
+  width: 100%;
+  height: clamp(225px, 45vw, 320px);
+  border: 1px solid #3a4866;
+  border-radius: 12px;
+}
+
+.article-body .bench-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  margin: 8px 8px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.article-body .bench-key li { color: #e2eaf8; font-size: 13px; }
+.bench-key li::before {
+  display: inline-block;
+  width: 18px;
+  margin: 0 6px 3px 0;
+  border-top: 2px solid;
+  content: "";
+}
+.bench-key .bench-incoming::before { border-color: #73e2df; }
+.bench-key .bench-outgoing::before { border-color: #ffd283; }
+.bench-key .bench-normal::before { border-color: #acbbd6; border-top-style: dashed; }
+.bench-result { display: block; margin: 8px 8px 0; font-size: 14px; font-weight: 700; }
+.ray-bench figcaption, .ray-bench noscript p { color: #c0cde3; }
+.ray-bench [hidden] { display: none; }
