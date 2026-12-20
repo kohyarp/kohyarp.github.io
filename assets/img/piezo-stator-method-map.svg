@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">From finite-element model to holographic measurement</title>
+  <desc id="desc">An original conceptual diagram showing COMSOL coupled-field modeling, a resonant piezoelectric stator, and holographic measurement of its surface motion.</desc>
+  <rect width="1200" height="470" rx="28" fill="#10182b"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="60" y="58" fill="#9daac4" font-size="16" font-weight="700" letter-spacing="3">CONCEPTUAL STUDY MAP · NOT TO SCALE</text>
+    <g transform="translate(62 102)">
+      <rect width="300" height="250" rx="20" fill="#18243c" stroke="#53627f" stroke-width="2"/>
+      <text x="28" y="42" fill="#71ddd6" font-size="14" font-weight="700" letter-spacing="2">COMSOL · MODEL</text>
+      <text x="28" y="84" fill="#ffffff" font-size="23" font-weight="700">Coupled fields</text>
+      <text x="28" y="124" fill="#d9e0ed" font-size="17">Electrostatic</text>
+      <text x="28" y="156" fill="#d9e0ed" font-size="17">Mechanical</text>
+      <text x="28" y="188" fill="#d9e0ed" font-size="17">Piezoelectric</text>
+      <path d="M236 118h35m-12-12 12 12-12 12" fill="none" stroke="#71ddd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M382 228h68m-18-14 18 14-18 14" fill="none" stroke="#71ddd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(462 102)">
+      <rect width="300" height="250" rx="20" fill="#18243c" stroke="#53627f" stroke-width="2"/>
+      <text x="28" y="42" fill="#d4f36a" font-size="14" font-weight="700" letter-spacing="2">PHYSICAL SYSTEM</text>
+      <text x="28" y="84" fill="#ffffff" font-size="23" font-weight="700">Resonant stator</text>
+      <path d="M62 148h176v18H62zM82 166v32m34-32v32m34-32v32m34-32v32m34-32v32" fill="none" stroke="#d4f36a" stroke-width="5" stroke-linecap="round"/>
+      <path d="M67 136c18-18 36 18 54 0s36 18 54 0 36 18 54 0" fill="none" stroke="#ff9c66" stroke-width="3"/>
+      <text x="28" y="226" fill="#d9e0ed" font-size="15">Electrical drive → surface response</text>
+    </g>
+    <path d="M782 228h68m-18-14 18 14-18 14" fill="none" stroke="#71ddd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(862 102)">
+      <rect width="276" height="250" rx="20" fill="#18243c" stroke="#53627f" stroke-width="2"/>
+      <text x="26" y="42" fill="#71ddd6" font-size="14" font-weight="700" letter-spacing="2">HOLOGRAPHY · OBSERVE</text>
+      <text x="26" y="84" fill="#ffffff" font-size="23" font-weight="700">Surface motion</text>
+      <path d="M48 171c28-62 53 62 81 0s53 62 81 0" fill="none" stroke="#ff9c66" stroke-width="4"/>
+      <path d="M48 182c28-62 53 62 81 0s53 62 81 0" fill="none" stroke="#71ddd6" stroke-width="3" stroke-dasharray="7 7"/>
+      <text x="26" y="226" fill="#d9e0ed" font-size="15">Mode shape + phase-resolved motion</text>
+    </g>
+    <text x="600" y="414" text-anchor="middle" fill="#9daac4" font-size="16">Model prediction and optical measurement are related evidence, not interchangeable outputs.</text>
+  </g>
+</svg>

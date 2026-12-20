@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Simulated-scene data to multimodal model training</title>
+  <desc id="desc">A conceptual flow from annotated simulated-driving scenes to question-answer generation and to separate VLM and CLIP adapter-training paths.</desc>
+  <rect width="1200" height="500" rx="28" fill="#10182b"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="58" y="58" fill="#9daac4" font-size="16" font-weight="700" letter-spacing="3">CONCEPTUAL ASSIGNMENT MAP · NOT A MODEL RESULT</text>
+    <rect x="58" y="124" width="250" height="238" rx="20" fill="#18243c" stroke="#53627f" stroke-width="2"/>
+    <text x="84" y="166" fill="#71ddd6" font-size="14" font-weight="700" letter-spacing="2">INPUT</text>
+    <text x="84" y="207" fill="#fff" font-size="23" font-weight="700">Annotated scenes</text>
+    <path d="M99 300 145 228h86l44 72z" fill="#202e4d" stroke="#71819f" stroke-width="2"/>
+    <path d="M142 299 170 230m72 69-28-69m-23 68v-54" fill="none" stroke="#d4f36a" stroke-width="3"/>
+    <circle cx="172" cy="279" r="8" fill="#ff9c66"/><circle cx="218" cy="264" r="7" fill="#71ddd6"/>
+    <text x="84" y="340" fill="#d9e0ed" font-size="15">simulated-driving labels</text>
+    <path d="M326 241h64m-18-14 18 14-18 14" fill="none" stroke="#71ddd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="404" y="124" width="284" height="238" rx="20" fill="#18243c" stroke="#53627f" stroke-width="2"/>
+    <text x="432" y="166" fill="#d4f36a" font-size="14" font-weight="700" letter-spacing="2">MY CONFIRMED CONTRIBUTION</text>
+    <text x="432" y="211" fill="#fff" font-size="23" font-weight="700">Generate QA pairs</text>
+    <text x="432" y="256" fill="#d9e0ed" font-size="17">438,306 pairs recorded</text>
+    <text x="432" y="290" fill="#9daac4" font-size="15">data-generation count only</text>
+    <path d="M706 241h48v-57h24m-24 57v57h24" fill="none" stroke="#71ddd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m768 174 12 10-12 10m0 107 12 10-12 10" fill="none" stroke="#71ddd6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="796" y="124" width="346" height="103" rx="18" fill="#18243c" stroke="#53627f" stroke-width="2"/>
+    <text x="824" y="164" fill="#71ddd6" font-size="14" font-weight="700" letter-spacing="2">SEPARATE TRAINING PATH</text>
+    <text x="824" y="198" fill="#fff" font-size="21" font-weight="700">VLM adapter fine-tuning</text>
+    <rect x="796" y="259" width="346" height="103" rx="18" fill="#18243c" stroke="#53627f" stroke-width="2"/>
+    <text x="824" y="299" fill="#ffbd8b" font-size="14" font-weight="700" letter-spacing="2">SEPARATE TRAINING PATH</text>
+    <text x="824" y="333" fill="#fff" font-size="21" font-weight="700">CLIP adapter training</text>
+    <text x="600" y="434" text-anchor="middle" fill="#9daac4" font-size="16">Course starter code provided the framework; no held-out model metric is available in the reviewed archive.</text>
+  </g>
+</svg>

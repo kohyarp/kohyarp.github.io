@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kohyarp.github.io/</loc></url>
+  <url><loc>https://kohyarp.github.io/about/</loc></url>
   <url><loc>https://kohyarp.github.io/additive-manufacturing/</loc></url>
   <url><loc>https://kohyarp.github.io/additive-manufacturing/methods/</loc></url>
   <url><loc>https://kohyarp.github.io/ai-ml/</loc></url>
@@ -22,6 +23,16 @@
   <url><loc>https://kohyarp.github.io/optical-metrology/piezoelectric-stator/</loc></url>
   <url><loc>https://kohyarp.github.io/publications/</loc></url>
   <url><loc>https://kohyarp.github.io/robotics-sensing/</loc></url>
+  <url><loc>https://kohyarp.github.io/topics/</loc></url>
+  <url><loc>https://kohyarp.github.io/topics/physical-ai-robotics/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/eardrum-holography/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/fdm-impact-dic/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/fdm-test-artifacts/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/fdm-thermal-model/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/piezoelectric-stator/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/simulated-driving/</loc></url>
+  <url><loc>https://kohyarp.github.io/work/simulated-vlm-clip/</loc></url>
   <url><loc>https://kohyarp.github.io/writing/</loc></url>
   <url><loc>https://kohyarp.github.io/writing/thermal-drift/</loc></url>
 </urlset>
