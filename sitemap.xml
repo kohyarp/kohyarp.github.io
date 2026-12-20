@@ -1,12 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kohyarp.github.io/</loc></url>
-  <url><loc>https://kohyarp.github.io/ai-ml/</loc></url>
-  <url><loc>https://kohyarp.github.io/robotics-sensing/</loc></url>
   <url><loc>https://kohyarp.github.io/additive-manufacturing/</loc></url>
   <url><loc>https://kohyarp.github.io/additive-manufacturing/methods/</loc></url>
-  <url><loc>https://kohyarp.github.io/publications/</loc></url>
+  <url><loc>https://kohyarp.github.io/ai-ml/</loc></url>
   <url><loc>https://kohyarp.github.io/experience/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/cantilever-process-map/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/convection-across-scales/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/fem-for-fdm/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/ir-thermography/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/modal-analysis/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/optics-precision-mechanics/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/optics-precision-mechanics/what-is-light/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/residual-stress/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/shearography/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/thermal-sensitivity/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/transient-thermal/</loc></url>
+  <url><loc>https://kohyarp.github.io/learn/transient-thermal-1d-2d/</loc></url>
+  <url><loc>https://kohyarp.github.io/optical-metrology/</loc></url>
+  <url><loc>https://kohyarp.github.io/optical-metrology/piezoelectric-stator/</loc></url>
+  <url><loc>https://kohyarp.github.io/publications/</loc></url>
+  <url><loc>https://kohyarp.github.io/robotics-sensing/</loc></url>
   <url><loc>https://kohyarp.github.io/writing/</loc></url>
   <url><loc>https://kohyarp.github.io/writing/thermal-drift/</loc></url>
 </urlset>

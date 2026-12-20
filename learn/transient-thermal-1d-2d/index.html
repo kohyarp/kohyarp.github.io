@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose between 1D and 2D transient heat models for FDM. Compare cooling across a printed road, work through a numerical example, and see when axisymmetry is useful.">
+  <title>When Does a 3D Print Need a 2D Thermal Model? — Koohyar Pooladvand</title>
+  <link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a>
+      <div class="navlinks">
+        <a href="../../#work">Work</a>
+        <a href="../../additive-manufacturing/">Additive manufacturing</a>
+        <a href="../">Learn</a>
+        <a href="../optics-precision-mechanics/">Course</a>
+      </div>
+    </nav>
+  </header>
+  <main class="article-wrap">
+    <header class="article-head">
+      <div class="eyebrow">Week 30 · Additive manufacturing · Heat transfer</div>
+      <h1>When does a 3D print need a 2D thermal model?</h1>
+      <p class="article-meta">Koohyar Pooladvand · Revised from my 2021 FDM article · 8 min read</p>
+    </header>
+    <article class="article-body">
+      <p class="lesson-lede">A printed road can lose heat from its sides while exchanging heat with the layer beneath it. If the engineering question is how warm the bond line stays, which of those heat paths can we safely average away?</p>
+      <div class="lesson-goal"><strong>By the end:</strong> choose between a spatial 1D approximation, a 2D cross-section, and a 2D axisymmetric model. Use a simple calculation to see how the second direction changes the cooling time.</div>
+
+      <h2>Choose the direction you need to resolve</h2>
+      <p>In my original FDM work, I used a 1D model to follow temperature along the deposition direction while treating each cross-section as approximately uniform. For a slender cylinder, a similar reduction can follow temperature up the build height. A Biot-number estimate, <em>Bi = hL<sub>c</sub>/k</em>, helps screen the cross-section assumption. About 0.1 is a common guideline for lumped analysis. Use the length scale and heat transfer coefficient that represent the path you are averaging, and check the approximation against the temperatures that matter to your question.</p>
+      <p>If lateral gradients matter, a Cartesian section across a road can resolve both its width and height, provided conditions vary little along the part of the road you are studying. For a circular build with conditions approximately uniform around its circumference, use an axisymmetric section in radius <em>r</em> and height <em>z</em>. That model represents a three-dimensional cylinder using two spatial coordinates. A real nozzle can break that symmetry as it follows the toolpath.</p>
+
+      <h2>Write the heat equation for that geometry</h2>
+      <p>For conduction in material already deposited, assume constant thermal diffusivity <em>α = k/(ρc<sub>p</sub>)</em> and zero internal heat generation. Using subscripts for partial derivatives, the three forms are:</p>
+      <ul>
+        <li><strong>1D Cartesian</strong> &nbsp; <em>T<sub>t</sub> = αT<sub>xx</sub></em></li>
+        <li><strong>2D Cartesian</strong> &nbsp; <em>T<sub>t</sub> = α(T<sub>xx</sub> + T<sub>yy</sub>)</em></li>
+        <li><strong>2D axisymmetric</strong> &nbsp; <em>T<sub>t</sub> = α[(1/r)∂(r∂T/∂r)/∂r + T<sub>zz</sub>]</em>, with radial symmetry at the centerline.</li>
+      </ul>
+      <p>These are conduction equations. To turn one into a print model, specify the temperature of newly deposited material and how heat crosses each boundary. An exposed surface can exchange heat with air and its surroundings. An interface can conduct heat into the bed or another layer, with contact resistance if needed. As material arrives, update which boundaries are exposed and which are in contact.</p>
+
+      <h2>A worked comparison with the same starting temperature at the center</h2>
+      <p>Take an idealized rectangular section, 10 mm wide and 2 mm high, with its edges held at a fixed reference temperature and <em>α = 10<sup>−7</sup> m²/s</em>. Start with a half-sine temperature excess across each resolved direction. At the center, the excess is initially the same in both models. In the 1D model we resolve the width alone. In the 2D model the top and bottom edges add a short route for heat to leave.</p>
+      <p>The half-sine decays by <em>exp(−απ²t/L²)</em> along a dimension of length <em>L</em>. In 2D, multiply the width and height factors. This gives a reference solution you can reproduce before adding print-specific boundary conditions.</p>
+      <div class="thermal-table">
+        <table>
+          <caption>Center temperature excess remaining after 5 s, as a share of its starting value.</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">Directions resolved</th><th scope="col">Excess remaining</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1D</th><td>Width only</td><td>95%</td></tr>
+            <tr><th scope="row">2D</th><td>Width and height</td><td>28%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The difference comes from the short height and the imposed edge temperatures. A heated build plate or weak convection would change the result. The percentages belong to this worked example.</p>
+
+      <h2>How to check a numerical solution</h2>
+      <ol>
+        <li>Set the initial temperature field and boundary temperatures. On a rectangular grid, update interior nodes using the east and west neighbors for the <em>x</em> term and the north and south neighbors for the <em>y</em> term. Compute every update from the previous time level.</li>
+        <li>For forward Euler with centered differences on a uniform Cartesian grid, choose a time step such that <em>αΔt/Δx² + αΔt/Δy² ≤ 1/2</em> for this fixed-temperature example. The corresponding 1D bound is <em>αΔt/Δx² ≤ 1/2</em>. Axisymmetric and other boundary treatments need their own stability check.</li>
+        <li>Compare the numerical center temperature against the analytical decay above, then refine the grid and time step. For an actual print, check a quantity the experiment can observe, such as calibrated surface temperature at a matching location and time. Match sensor resolution and viewing conditions when comparing the two.</li>
+      </ol>
+      <aside class="article-note"><strong>Try it:</strong> double the height in the worked example while keeping everything else fixed. The 2D center retains about 70% of its initial excess after 5 s. The 1D prediction stays at 95% because it has no height term.</aside>
+
+      <div class="lesson-sources">
+        <h2>Sources and further reading</h2>
+        <ul>
+          <li>Koohyar Pooladvand, <a href="https://koohpi.wixsite.com/koohpi3dprint/post/how-to-solve-a-1d-and-2d-transient-thermal-problem-in-3d-printing-technologies-like-fdm">original 1D and 2D transient thermal post</a>, 2021. The rectangular worked example here was developed for this lesson.</li>
+          <li>Koohyar Pooladvand, <a href="https://digital.wpi.edu/show/z890rw57r">WPI doctoral dissertation on FDM testing artifacts</a>, 2019.</li>
+          <li>UC Berkeley, <a href="https://militzer.berkeley.edu/EPS109/Matlab/lab08_2D_heat11.pdf">two-dimensional heat diffusion and explicit finite differences</a>.</li>
+        </ul>
+      </div>
+      <nav class="resource" aria-label="Related lessons">
+        <a href="../transient-thermal/">Previous · 1D transient conduction</a>
+        <a href="../ir-thermography/">Next · Calibrate an IR camera</a>
+        <a href="../optics-precision-mechanics/#week-30">Course roadmap</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Thermal science and additive manufacturing</span></footer>
+</body>
+</html>

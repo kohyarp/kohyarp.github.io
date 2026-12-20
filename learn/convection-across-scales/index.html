@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <meta name="description" content="How convection estimates in FDM depend on modeled surface, size, geometry, and airflow, with condition-specific values from Koohyar Pooladvand’s dissertation.">
+  <title>Estimating Convection Across FDM Scales — Koohyar Pooladvand</title><link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../../#work">Work</a><a href="../../experience/">Experience</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../optical-metrology/">Optics</a><a href="../">Learn</a></div></nav></header>
+  <main class="article-wrap">
+    <header class="article-head"><div class="eyebrow">Engineering note · convection · FDM</div><h1>Where does the convection number belong?</h1><p class="article-meta">A revised lesson from my FDM thermal modeling work and earlier convection post.</p></header>
+    <article class="article-body">
+      <p>A convection coefficient is easy to enter in a thermal model. The harder question is whether that estimate belongs to the surface and scale being modeled.</p>
+      <p>In my FDM research, I estimated convection for cylindrical shapes representing filament at several sizes. The dissertation table uses an airflow condition of 1.7 m/s. For those listed cases, the estimated convection coefficient decreases as the common nozzle diameter grows, while the estimated Biot number increases.</p>
+      <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">Scale</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">Common nozzle diameter</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">Estimated convection coefficient</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">Biot number</th></tr></thead><tbody>
+      <tr><td style="padding:10px;border-bottom:1px solid #dbe2ef">Micro</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">0.4 mm</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">230.59 W/m²·K</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">0.105</td></tr>
+      <tr><td style="padding:10px;border-bottom:1px solid #dbe2ef">Meso</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">1.0 mm</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">140.44 W/m²·K</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">0.160</td></tr>
+      <tr><td style="padding:10px;border-bottom:1px solid #dbe2ef">Medium</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">6.0 mm</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">55.10 W/m²·K</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">0.376</td></tr>
+      <tr><td style="padding:10px;border-bottom:1px solid #dbe2ef">Large</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">10.0 mm</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">42.421 W/m²·K</td><td style="padding:10px;border-bottom:1px solid #dbe2ef">0.482</td></tr>
+      </tbody></table></div>
+      <p>These are estimates for the table’s cylindrical, filament-like cases and stated airflow. They are not direct measurements or plug-in values for every printer, material, or printed part.</p>
+      <h2>The boundary belongs to a physical surface</h2>
+      <p>A newly deposited filament and a larger cooling part do not have the same characteristic size or surrounding flow. Their exposed surfaces and local airflow can differ too. A coefficient estimated for one geometry should not silently move to another surface or another stage of the build.</p>
+      <p>The table also connects surface heat transfer to conduction inside the material. In these cases, the estimated coefficient falls as the common diameter increases, while the Biot number rises. That can help frame the model choice: is one representative temperature enough, or does the part need a model that resolves internal gradients?</p>
+      <h2>Write down what the estimate means</h2>
+      <ul><li>Name the modeled surface and scale: filament, fresh bead, or a larger part.</li><li>Record the geometry, characteristic length, airflow condition, and correlation used.</li><li>State whether radiation is modeled separately or combined into an equivalent boundary term.</li><li>Use a Biot-number estimate as a screening aid for internal gradients, not as a universal pass/fail rule.</li><li>Compare the predicted thermal response with calibrated measurements where available.</li></ul>
+      <aside class="article-note"><strong>What I learned:</strong> convection is not one magic number for “the print.” It is an estimate tied to a surface, geometry, scale, and flow condition. Keeping those conditions attached makes the model easier to interpret.</aside>
+      <div class="article-source"><strong>Original post:</strong> <a href="https://koohpi.wixsite.com/koohpi3dprint/post/convection-heat-transfer-in-3d-printing-how-to-estimate-and-where-to-include-it" target="_blank" rel="noreferrer">Convection heat transfer in 3D printing: how to estimate it and where to include it ↗</a>.<br><strong>Research source:</strong> Koohyar Pooladvand, <em>Multifunctional Testing Artifacts for Evaluation of 3D Printed Components by Fused Deposition Modeling</em>, Worcester Polytechnic Institute, 2019, Table 13, printed p. 122; thermal modeling in Chapters 3.2.1.3 and 4.3.2. <a href="https://digital.wpi.edu/concern/etds/z890rw57r?locale=en" target="_blank" rel="noreferrer">WPI dissertation record ↗</a>.<br><strong>Related lesson:</strong> <a href="../residual-stress/">What residual-stress models can and cannot show ↗</a>.</div>
+      <a class="article-back" href="../">← Back to Learn</a>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Thermal science and additive manufacturing</span><div class="footerlinks"><a href="../../">Home</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../thermal-sensitivity/">Thermal sensitivity</a></div></footer>
+</body>
+</html>

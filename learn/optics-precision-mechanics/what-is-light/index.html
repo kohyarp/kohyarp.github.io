@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="A visual introduction to wavelength, frequency, and phase, and how these ideas lead to refraction and optical measurement.">
+  <meta property="og:title" content="What Is Light? Wavelength, Frequency, and Phase">
+  <meta property="og:description" content="The first lesson in a 52-part path from light to practical optical and mechanical systems.">
+  <meta property="og:type" content="article">
+  <title>What Is Light? Wavelength, Frequency, and Phase — Koohyar Pooladvand</title>
+  <link rel="stylesheet" href="../../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../../../#work">Work</a><a href="../../../experience/">Experience</a><a href="../../../additive-manufacturing/">Additive manufacturing</a><a href="../../../ai-ml/">AI / ML</a><a href="../../../robotics-sensing/">Robotics</a><a href="../../../optical-metrology/">Optics</a><a href="../../">Learn</a></div></nav></header>
+  <main class="article-wrap">
+    <header class="article-head"><div class="eyebrow">Optics and precision mechanics · Lesson 1 of 52</div><h1>What is light? <span>Wavelength, frequency, and phase.</span></h1><p class="article-meta">A short starting point for understanding refraction, interference, and optical measurement.</p></header>
+    <article class="article-body">
+      <p class="lesson-lede">A camera uses light to form an image. An interferometer compares light waves to reveal tiny changes in distance or shape. The same light supports both jobs; the useful description depends on the question.</p>
+      <div class="lesson-goal"><strong>By the end:</strong> explain wavelength, frequency, and phase, and connect them to what happens when light enters a material.</div>
+
+      <h2>A wave is a changing electromagnetic field</h2>
+      <p>Light is electromagnetic radiation. A familiar wave drawing shows the electric field changing as the wave travels. It is a model for describing how the field varies in space and time; light is not a ripple in water or a vibrating string.</p>
+      <figure class="lesson-figure"><img src="../../../assets/light-wave-basics.svg" alt="Original diagram showing a light wave, its wavelength and amplitude, and the shorter wavelength inside a transparent material"><figcaption>Wavelength describes the spacing of the repeating pattern. The illustration is an original conceptual diagram, not a measured optical field.</figcaption></figure>
+
+      <h2>Wavelength is spacing. Frequency is timing.</h2>
+      <p><strong>Wavelength</strong>, written <em>λ</em>, is the distance between matching points on neighboring cycles. <strong>Frequency</strong>, written <em>f</em>, is the number of cycles passing a point each second. In vacuum, they are related by <strong>c = λf</strong>. The speed of light in vacuum, <em>c</em>, is exactly 299,792,458 metres per second.</p>
+      <p>Different visible wavelengths are perceived as different colors, while infrared and ultraviolet sit beyond the range our eyes detect. The visible range is not a hard boundary shared by every observer: perception and the light source’s spectrum both matter.</p>
+
+      <h2>What changes when light enters glass?</h2>
+      <p>In a transparent material, the phase of a light wave travels at a speed described by <strong>v = c/n</strong>, where <em>n</em> is the refractive index. At a stationary boundary, the frequency stays the same while the wavelength changes. For a uniform material, <strong>λ = λ₀/n</strong>, where <em>λ₀</em> is the wavelength in vacuum.</p>
+      <p>When light meets the boundary at an angle, the change in propagation speed also changes its direction. That is refraction. We’ll look at the ray path and Snell’s law in a later lesson.</p>
+
+      <h2>Phase tells us where the wave is in its cycle</h2>
+      <p>Two waves with the same frequency can arrive aligned or shifted. That shift is their phase difference. A path change of one wavelength adds one complete cycle; a half-wavelength path change adds half a cycle.</p>
+      <div class="phase-compare" role="img" aria-label="Two original wave sketches: the first pair is aligned in phase; the second pair is shifted by half a cycle">
+        <div><span class="phase-label">In phase</span><svg viewBox="0 0 360 120" aria-hidden="true"><path d="M8 60 C28 20 48 20 68 60 S108 100 128 60 S168 20 188 60 S228 100 248 60 S288 20 308 60 S348 100 368 60" fill="none" stroke="#4169e1" stroke-width="4"/><path d="M8 60 C28 20 48 20 68 60 S108 100 128 60 S168 20 188 60 S228 100 248 60 S288 20 308 60 S348 100 368 60" fill="none" stroke="#e07b42" stroke-width="2" stroke-dasharray="7 5"/></svg><small>The peaks and troughs line up.</small></div>
+        <div><span class="phase-label">Half-cycle shifted</span><svg viewBox="0 0 360 120" aria-hidden="true"><path d="M8 60 C28 20 48 20 68 60 S108 100 128 60 S168 20 188 60 S228 100 248 60 S288 20 308 60 S348 100 368 60" fill="none" stroke="#4169e1" stroke-width="4"/><path d="M8 60 C28 100 48 100 68 60 S108 20 128 60 S168 100 188 60 S228 20 248 60 S288 100 308 60 S348 20 368 60" fill="none" stroke="#e07b42" stroke-width="2" stroke-dasharray="7 5"/></svg><small>One wave is shifted by half a cycle.</small></div>
+      </div>
+
+      <h2>Why engineers care about phase</h2>
+      <p>A ray diagram helps us track where light travels through lenses and mirrors. Phase matters when two or more light paths are compared. If the waves arrive together, they reinforce; if their phase differs, the combined brightness changes. This is the starting idea behind interference, holography, and interferometric measurement.</p>
+      <aside class="article-note"><strong>Takeaway:</strong> wavelength describes spacing, frequency describes timing, and phase describes position within a cycle. Together, these ideas explain refraction and how light can compare optical paths.</aside>
+      <p class="next-lesson"><span class="label">Next lesson</span><strong>Ray optics and wave optics: when is each picture useful?</strong></p>
+
+      <section class="lesson-sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources and further learning</h2><ul>
+        <li><a href="https://physics.nist.gov/cuu/Constants/Value/c.html" target="_blank" rel="noreferrer">NIST CODATA: speed of light in vacuum</a> — source for the exact value of <em>c</em>.</li>
+        <li><a href="https://ocw.mit.edu/courses/2-71-optics-spring-2009/" target="_blank" rel="noreferrer">MIT OpenCourseWare: Optics 2.71</a> — a broader course covering geometrical and wave optics.</li>
+        <li><a href="https://openstax.org/books/university-physics-volume-3/pages/1-1-the-propagation-of-light" target="_blank" rel="noreferrer">OpenStax University Physics, Volume 3: The Propagation of Light</a> — open textbook reference.</li>
+      </ul><p>This lesson was written from scratch. Its diagrams are original SVGs made for this page; no third-party images or copied passages are used.</p></section>
+      <a class="article-back" href="../">← Back to the course map</a>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Optics and precision mechanics</span><div class="footerlinks"><a href="../../../">Home</a><a href="../../">Learn</a><a href="../../../#contact">Contact</a></div></footer>
+</body>
+</html>

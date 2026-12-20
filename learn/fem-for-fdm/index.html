@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <meta name="description" content="A practical overview of Koohyar Pooladvand's finite-element modeling approach for fused deposition modeling, based on his 2021 technical post.">
+  <title>Finite-Element Modeling for FDM — Koohyar Pooladvand</title><link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../../#work">Work</a><a href="../../experience/">Experience</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../ai-ml/">AI / ML</a><a href="../../robotics-sensing/">Robotics</a><a href="../../optical-metrology/">Optics</a><a href="../">Learn</a></div></nav></header>
+  <main class="article-wrap"><header class="article-head"><div class="eyebrow">Engineering note · FDM simulation</div><h1>How can a model follow a print as it grows?</h1><p class="article-meta">Updated from my original Wix post, first published April 4, 2021.</p></header>
+    <article class="article-body">
+      <p>A printed part does not appear all at once. Material arrives bead by bead and layer by layer, carrying a changing temperature history. A useful process model needs to represent that sequence instead of pretending the finished geometry was present from the start.</p>
+      <h2>Build the geometry in deposition order</h2>
+      <p>In the approach described in my original post, finite elements become active as the print advances. At each time step, a group of elements represents the newly deposited material. Repeating that operation lets the mesh approximate the tool path and the growing part.</p>
+      <p>The thermal analysis estimates how heat moves through the deposited material and into the surrounding environment. Material properties can vary with temperature. Convection and radiation matter during cooling, and the model needs boundary conditions that resemble the actual build rather than convenient constraints chosen only to make the solver run.</p>
+      <h2>Carry the temperature history into the mechanics</h2>
+      <p>Once the thermal history has been calculated, it can drive a structural analysis of stress and distortion. My post describes a sequential, uncoupled workflow: solve the thermal problem first, then use that result in the mechanical model. This reduces the computational problem, but it also means that any missing coupling or poor thermal estimate can affect the mechanical prediction.</p>
+      <p>The interface between a printed part and the build plate deserves attention. Treating it as perfectly fixed can create an unrealistic constraint. The original model instead considered an adhesive interface, using a cohesive-zone representation for separation and traction.</p>
+      <aside class="article-note"><strong>The engineering lesson:</strong> layer activation is only one part of the model. Thermal properties, cooling, material response, and the build-plate interface all shape the result.</aside>
+      <h2>Keep the assumptions visible</h2>
+      <p>The original example used a two-dimensional idealization and simplified the continuous deposition process into time steps. It also made assumptions about the deposited material and the chosen constitutive model. Those choices make a model tractable, but they limit what it can claim. They should be checked against experiments and revisited when the geometry, material, or process changes.</p>
+      <p>That habit carries beyond additive manufacturing. In robotics and physical AI, a model should expose the assumptions connecting a sensor reading to the physical state we care about.</p>
+      <div class="article-source">This is an updated explanatory note, not a verbatim copy. The original Wix article includes additional figures and equations: <a href="https://koohpi.wixsite.com/koohpi3dprint/post/fem4fdm" target="_blank" rel="noreferrer">How to Employ Finite Element Method (FEM) for FDM 3D printing ↗</a>.<br><a href="https://www.youtube.com/watch?v=-uZt47sUjV4" target="_blank" rel="noreferrer">Watch a related numerical demonstration ↗</a></div>
+      <a class="article-back" href="../">← Back to Learn</a>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Additive manufacturing and simulation</span><div class="footerlinks"><a href="../../">Home</a><a href="../../experience/">Experience</a><a href="../../optical-metrology/">Optics and metrology</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../#contact">Contact</a></div></footer>
+</body>
+</html>

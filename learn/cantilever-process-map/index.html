@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <meta name="description" content="How a cantilever specimen can help compare FDM print conditions, with measured vibration, inferred modulus, and clear limits on the process-map claim.">
+  <title>A Cantilever as a Process-Map Artifact — Koohyar Pooladvand</title><link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../../#work">Work</a><a href="../../experience/">Experience</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../optical-metrology/">Optics</a><a href="../">Learn</a></div></nav></header>
+  <main class="article-wrap">
+    <header class="article-head"><div class="eyebrow">Engineering note · FDM · test design</div><h1>Can a simple cantilever help map print behavior?</h1><p class="article-meta">A revised teaching note from my WPI research and earlier post on FDM process-map investigation.</p></header>
+    <article class="article-body">
+      <p>A cantilever is useful because it turns material stiffness and geometry into a response we can measure: it bends, and it vibrates at identifiable natural frequencies. If we print several cantilevers under controlled conditions, the differences can help us ask how orientation or process settings affect the response.</p>
+      <p>In my doctoral work, I used digital holographic interferometry to observe vibration patterns across printed specimens and compared those patterns with finite-element mode shapes. The specimen and the measurement were designed together: the geometry needed to produce a response the optical setup could resolve.</p>
+      <figure class="lesson-figure"><img src="../../assets/modal-measured-vs-simulated.jpg" alt="Measured holographic fringe patterns beside finite-element mode shapes for a printed test artifact"><figcaption>Measured digital-holographic fringe patterns beside finite-element mode shapes. This qualitative comparison shows a separate artifact geometry from the six individual cantilevers in the table.</figcaption></figure>
+      <h2>What the six-beam comparison measured</h2>
+      <p>The first study compared six beams: two print orientations across three speed categories. First-bending frequency was measured, then elastic modulus was recovered from the measured frequencies using a beam model.</p>
+      <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px"><thead><tr><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">Speed category</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">Orientation</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">First bending frequency</th><th style="text-align:left;padding:10px;border-bottom:2px solid #dbe2ef">Recovered modulus</th></tr></thead><tbody>
+      <tr><td style="padding:9px;border-bottom:1px solid #dbe2ef">Fast</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">Horizontal</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">299 ± 5 Hz</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">2,148.3 MPa</td></tr>
+      <tr><td style="padding:9px;border-bottom:1px solid #dbe2ef">Fast</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">Vertical</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">270 ± 5 Hz</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">1,751.8 MPa</td></tr>
+      <tr><td style="padding:9px;border-bottom:1px solid #dbe2ef">Normal</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">Horizontal</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">294 ± 5 Hz</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">2,077.1 MPa</td></tr>
+      <tr><td style="padding:9px;border-bottom:1px solid #dbe2ef">Normal</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">Vertical</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">258 ± 5 Hz</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">1,599.53 MPa</td></tr>
+      <tr><td style="padding:9px;border-bottom:1px solid #dbe2ef">Slow</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">Horizontal</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">291 ± 5 Hz</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">2,034.9 MPa</td></tr>
+      <tr><td style="padding:9px;border-bottom:1px solid #dbe2ef">Slow</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">Vertical</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">223 ± 5 Hz</td><td style="padding:9px;border-bottom:1px solid #dbe2ef">1,195.0 MPa</td></tr>
+      </tbody></table></div>
+      <p>Within these six cases, horizontal specimens had higher measured first-bending frequencies and higher recovered modulus values than vertical specimens at each listed speed category. The recovered modulus is model-derived, not a direct stiffness reading from the camera. The dissertation gives 2,230 MPa as a pristine ABS reference; it is not a matched tensile-test result for these six beams.</p>
+      <aside class="article-note"><strong>Keep the claim bounded:</strong> six specimens, two orientations, and three named speed categories. This is a focused comparison, not a complete process map or a statistical claim about all FDM parts. The source table does not provide numerical feed rates.</aside>
+      <h2>Why the optics matter</h2>
+      <p>A point sensor measures motion where it is attached. Holographic methods show a field across the specimen, which helps compare the measured mode shape with the model. That also means the result depends on the measurement configuration, excitation, boundary conditions, and interpretation of the fringes.</p>
+      <p>The practical lesson is broader than 3D printing: the test artifact is part of the instrument. Choose geometry and support conditions that make the response interpretable, then keep the direct measurement separate from values inferred through a model.</p>
+      <div class="article-source"><strong>Original post:</strong> <a href="https://koohpi.wixsite.com/koohpi3dprint/post/how-can-an-object-as-simple-as-a-cantilever-be-used-for-process-map-investigation" target="_blank" rel="noreferrer">How can an object as simple as a cantilever be used for process-map investigation? ↗</a>.<br><strong>Research source:</strong> Koohyar Pooladvand, <em>Multifunctional Testing Artifacts for Evaluation of 3D Printed Components by Fused Deposition Modeling</em>, Worcester Polytechnic Institute, 2019, Table 49 and related modal-analysis discussion. <a href="https://digital.wpi.edu/concern/etds/z890rw57r?locale=en" target="_blank" rel="noreferrer">WPI dissertation record ↗</a>.<br><strong>Connected reading:</strong> <a href="../modal-analysis/">Plate theory and modal analysis for printed parts ↗</a>.</div>
+      <a class="article-back" href="../">← Back to Learn</a>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Additive manufacturing and optical metrology</span><div class="footerlinks"><a href="../../">Home</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../optical-metrology/">Optical metrology</a></div></footer>
+</body>
+</html>

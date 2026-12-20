@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" role="img" aria-labelledby="title desc">
+  <title id="title">Wavelength and refraction in a transparent material</title>
+  <desc id="desc">Two original diagrams. On the left, a sinusoidal electric field labels amplitude, propagation direction, and wavelength. On the right, wavefront spacing becomes shorter inside a transparent material while the frequency remains unchanged.</desc>
+  <rect width="1120" height="440" rx="28" fill="#fff"/>
+  <text x="52" y="56" fill="#111827" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">A LIGHT WAVE: SPACING, DIRECTION, AND MATERIAL</text>
+  <line x1="560" y1="82" x2="560" y2="390" stroke="#dbe2ef" stroke-width="2"/>
+  <text x="58" y="110" fill="#4169e1" font-family="Arial, sans-serif" font-size="16" font-weight="700">ONE WAVE IN SPACE</text>
+  <line x1="78" y1="244" x2="486" y2="244" stroke="#aab4c5" stroke-width="2"/>
+  <path d="M78 244 C102 185 126 185 150 244 S198 303 222 244 S270 185 294 244 S342 303 366 244 S414 185 438 244 S462 303 486 244" fill="none" stroke="#4169e1" stroke-width="5" stroke-linecap="round"/>
+  <line x1="150" y1="224" x2="150" y2="185" stroke="#e07b42" stroke-width="2"/>
+  <line x1="142" y1="185" x2="158" y2="185" stroke="#e07b42" stroke-width="2"/>
+  <line x1="142" y1="244" x2="158" y2="244" stroke="#e07b42" stroke-width="2"/>
+  <text x="168" y="198" fill="#77452e" font-family="Arial, sans-serif" font-size="15">amplitude</text>
+  <line x1="150" y1="333" x2="294" y2="333" stroke="#0b1020" stroke-width="2"/>
+  <path d="M150 333 l12 -7 v14 z M294 333 l-12 -7 v14 z" fill="#0b1020"/>
+  <line x1="150" y1="322" x2="150" y2="344" stroke="#0b1020" stroke-width="2"/>
+  <line x1="294" y1="322" x2="294" y2="344" stroke="#0b1020" stroke-width="2"/>
+  <text x="204" y="360" fill="#111827" font-family="Arial, sans-serif" font-size="18" font-style="italic">one wavelength, λ</text>
+  <line x1="350" y1="126" x2="474" y2="126" stroke="#0b1020" stroke-width="3"/>
+  <path d="M474 126 l-14 -8 v16 z" fill="#0b1020"/>
+  <text x="350" y="112" fill="#667085" font-family="Arial, sans-serif" font-size="14">direction of travel</text>
+  <text x="58" y="394" fill="#667085" font-family="Arial, sans-serif" font-size="14">The curve represents a changing electric field, not a material string.</text>
+  <text x="596" y="110" fill="#4169e1" font-family="Arial, sans-serif" font-size="16" font-weight="700">ENTERING A MATERIAL</text>
+  <rect x="820" y="128" width="250" height="238" rx="14" fill="#edf3fb"/>
+  <text x="875" y="158" fill="#34476a" font-family="Arial, sans-serif" font-size="15" font-weight="700">TRANSPARENT MATERIAL</text>
+  <line x1="820" y1="128" x2="820" y2="366" stroke="#0b1020" stroke-width="3"/>
+  <path d="M610 247 C628 211 646 211 664 247 S700 283 718 247 S754 211 772 247 S790 277 802 247" fill="none" stroke="#4169e1" stroke-width="4"/>
+  <path d="M820 247 C833 222 846 222 859 247 S885 272 898 247 S924 222 937 247 S963 272 976 247 S1002 222 1015 247 S1041 272 1054 247" fill="none" stroke="#4169e1" stroke-width="4"/>
+  <line x1="610" y1="318" x2="790" y2="318" stroke="#0b1020" stroke-width="2"/>
+  <path d="M610 318 l11 -7 v14 z M790 318 l-11 -7 v14 z" fill="#0b1020"/>
+  <text x="649" y="347" fill="#111827" font-family="Arial, sans-serif" font-size="14">longer λ in vacuum</text>
+  <line x1="846" y1="318" x2="898" y2="318" stroke="#0b1020" stroke-width="2"/>
+  <path d="M846 318 l11 -7 v14 z M898 318 l-11 -7 v14 z" fill="#0b1020"/>
+  <text x="837" y="347" fill="#111827" font-family="Arial, sans-serif" font-size="14">shorter λ</text>
+  <text x="596" y="394" fill="#667085" font-family="Arial, sans-serif" font-size="14">At a stationary boundary, frequency stays constant; wavelength changes with speed.</text>
+</svg>

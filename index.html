@@ -4,25 +4,202 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Koohyar Pooladvand, Ph.D. builds machine learning for physical systems: sensor calibration, thermal-drift compensation, robotics, additive manufacturing, and healthcare AI.">
-  <title>Koohyar Pooladvand, Ph.D. — Applied ML for sensing, robotics, and healthcare AI</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="canonical" href="https://kohyarp.github.io/">
-  <meta property="og:site_name" content="Koohyar Pooladvand">
-  <meta property="og:title" content="Koohyar Pooladvand — Where AI meets the physical world">
-  <meta property="og:description" content="Koohyar Pooladvand, Ph.D. builds machine learning for physical systems: sensor calibration, thermal-drift compensation, robotics, additive manufacturing, and healthcare AI.">
+  <meta name="description" content="Koohyar Pooladvand is a mechanical engineer working across robotics, physical AI, precision optics, metrology, and additive manufacturing.">
+  <meta property="og:title" content="Koohyar Pooladvand — Mechanical engineering for physical AI">
+  <meta property="og:description" content="Robotics sensing, AI for physical systems, advanced optics and metrology, and the engineering work behind them.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kohyarp.github.io/">
-  <meta property="og:image" content="https://kohyarp.github.io/assets/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="assets/site.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Koohyar Pooladvand", "honorificSuffix": "Ph.D.", "jobTitle": "Lead Research Engineer", "url": "https://kohyarp.github.io/", "worksFor": {"@type": "Organization", "name": "ATI Industrial Automation (Novanta)"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "The University of Texas at Austin"}, {"@type": "CollegeOrUniversity", "name": "Worcester Polytechnic Institute"}, {"@type": "CollegeOrUniversity", "name": "University of Tehran"}], "knowsAbout": ["Machine learning", "Sensor calibration", "Kalman filtering", "Additive manufacturing", "Optical metrology", "Healthcare AI"], "sameAs": ["https://www.linkedin.com/in/koohyar-pooladvand/", "https://github.com/koohpi", "https://scholar.google.com/citations?hl=en&user=cYND-7cAAAAJ", "https://rpubs.com/kohyarp", "https://www.youtube.com/@kohyarpooladvand"]}</script>
+  <meta property="og:image" content="https://kohyarp.github.io/assets/lab-optical-table.jpg">
+  <link rel="canonical" href="https://kohyarp.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Koohyar Pooladvand — Mechanical engineering for physical AI</title>
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #667085;
+      --paper: #f4f6fb;
+      --surface: rgba(255,255,255,.82);
+      --surface-strong: #ffffff;
+      --line: #dbe2ef;
+      --navy: #0b1020;
+      --navy-2: #121a31;
+      --blue: #4169e1;
+      --cyan: #5ed5d1;
+      --lime: #d4f36a;
+      --orange: #ff9c66;
+      --shadow: 0 20px 60px rgba(26, 37, 67, .12);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 84% 3%, rgba(94,213,209,.16), transparent 28rem),
+        radial-gradient(circle at 3% 31%, rgba(212,243,106,.14), transparent 24rem),
+        var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+      font-size: 16px;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(18px);
+      background: rgba(244,246,251,.82);
+      border-bottom: 1px solid rgba(219,226,239,.78);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800; letter-spacing: -.04em; }
+    .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 11px; background: var(--navy); color: var(--lime); font-size: 13px; letter-spacing: -.07em; }
+    .brand span:last-child { font-size: 15px; }
+    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 14px; color: #4c5870; }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--navy); }
+    .nav-cta { padding: 10px 15px; border-radius: 999px; background: var(--navy); color: white !important; }
+    main { overflow: hidden; }
+    .hero { padding: 82px 0 64px; }
+    .hero-grid { display: grid; grid-template-columns: 1.02fr .98fr; gap: 62px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; text-transform: uppercase; letter-spacing: .14em; font-size: 12px; font-weight: 800; color: #56627b; }
+    .eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--blue); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 700px; margin-bottom: 24px; font-size: clamp(3.3rem, 7vw, 6.8rem); line-height: .92; letter-spacing: -.085em; font-weight: 850; }
+    h1 .accent { color: var(--blue); }
+    .hero-copy { max-width: 580px; color: var(--muted); font-size: 19px; line-height: 1.6; }
+    .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 13px; margin-top: 32px; }
+    .button { display: inline-flex; align-items: center; gap: 10px; padding: 13px 17px; border-radius: 999px; text-decoration: none; font-weight: 750; font-size: 14px; border: 1px solid transparent; cursor: pointer; transition: transform .2s ease, background .2s ease, border-color .2s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--navy); color: white; }
+    .button-secondary { border-color: var(--line); background: rgba(255,255,255,.54); color: var(--ink); }
+    .hero-note { margin-top: 38px; padding-left: 18px; border-left: 2px solid var(--lime); color: #59657d; font-size: 14px; }
+    .hero-note strong { color: var(--ink); }
+    .system-card { position: relative; min-height: 480px; padding: 27px; overflow: hidden; border-radius: 28px; color: white; background: linear-gradient(145deg, #0b1020 8%, #19244a 100%); box-shadow: var(--shadow); }
+    .system-card::before { content: ""; position: absolute; inset: 0; opacity: .22; background-image: linear-gradient(rgba(255,255,255,.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.15) 1px, transparent 1px); background-size: 34px 34px; mask-image: linear-gradient(135deg, black, transparent 80%); }
+    .card-top, .system-map, .card-bottom { position: relative; z-index: 1; }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
+    .card-kicker { color: var(--cyan); font-size: 12px; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
+    .card-top h2 { max-width: 310px; margin: 10px 0 0; font-size: 29px; line-height: 1.05; letter-spacing: -.05em; }
+    .signal { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(212,243,106,.14); color: var(--lime); font-size: 20px; }
+    .system-map { position: relative; height: 300px; margin-top: 26px; }
+    .orbit { position: absolute; border: 1px solid rgba(94,213,209,.42); border-radius: 50%; transform: rotate(-17deg); }
+    .orbit.one { width: 310px; height: 150px; left: 26px; top: 65px; }
+    .orbit.two { width: 240px; height: 250px; left: 80px; top: 14px; transform: rotate(48deg); border-color: rgba(212,243,106,.34); }
+    .node { position: absolute; display: grid; place-items: center; width: 78px; height: 78px; border-radius: 24px; text-align: center; font-size: 11px; line-height: 1.05; font-weight: 800; letter-spacing: -.02em; }
+    .node span { display: block; font-size: 23px; margin-bottom: 4px; }
+    .node-core { left: 137px; top: 113px; width: 105px; height: 105px; border-radius: 50%; background: var(--lime); color: var(--navy); box-shadow: 0 0 0 12px rgba(212,243,106,.1), 0 0 46px rgba(212,243,106,.3); }
+    .node-ai { left: 18px; top: 18px; background: #24437f; color: var(--cyan); }
+    .node-robot { right: 10px; top: 66px; background: #313e6f; color: #fff; }
+    .node-print { left: 28px; bottom: 12px; background: #223357; color: var(--orange); }
+    .node-optics { right: 28px; bottom: 4px; background: #334b69; color: var(--lime); }
+    .card-bottom { display: flex; justify-content: space-between; gap: 18px; color: #b3bfd7; font-size: 13px; }
+    .card-bottom b { color: white; }
+    .section { padding: 74px 0; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 30px; }
+    .section-head h2 { margin-bottom: 0; max-width: 640px; font-size: clamp(2.1rem, 4vw, 4rem); line-height: .98; letter-spacing: -.075em; }
+    .section-intro { max-width: 450px; color: var(--muted); margin-bottom: 0; }
+    .signal-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--line); }
+    .signal-item { padding: 24px; background: rgba(255,255,255,.7); }
+    .signal-item strong { display: block; font-size: 34px; line-height: 1; letter-spacing: -.07em; margin-bottom: 9px; }
+    .signal-item span { color: var(--muted); font-size: 13px; }
+    .topic-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .topic-card { position: relative; display: flex; flex-direction: column; min-height: 260px; padding: 24px; border-radius: var(--radius); overflow: hidden; color: white; text-decoration: none; background: var(--navy); }
+    .topic-card::after { content: ""; position: absolute; width: 230px; height: 230px; right: -105px; bottom: -125px; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; box-shadow: 0 0 0 20px rgba(255,255,255,.05), 0 0 0 42px rgba(255,255,255,.04); }
+    .topic-card:nth-child(2) { background: #244a55; }
+    .topic-card:nth-child(3) { background: #3c315d; }
+    .topic-card .topic-kicker { position: relative; z-index: 1; color: var(--cyan); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 850; }
+    .topic-card h3 { position: relative; z-index: 1; max-width: 260px; margin: auto 0 10px; font-size: 29px; line-height: .98; letter-spacing: -.07em; }
+    .topic-card p { position: relative; z-index: 1; max-width: 270px; margin-bottom: 0; color: #d3d9e7; font-size: 14px; }
+    .topic-card .topic-arrow { position: absolute; z-index: 1; top: 22px; right: 23px; font-size: 22px; color: var(--lime); }
+    .work-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin: 16px 0 26px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter { padding: 9px 13px; border: 1px solid var(--line); background: transparent; border-radius: 999px; color: #667085; font: inherit; font-size: 13px; cursor: pointer; }
+    .filter[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: white; }
+    .count { color: var(--muted); font-size: 13px; }
+    .project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+    .project { display: flex; flex-direction: column; min-height: 330px; padding: 23px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); transition: transform .22s ease, box-shadow .22s ease, opacity .22s ease; }
+    .project:hover { transform: translateY(-5px); box-shadow: 0 16px 35px rgba(36,52,89,.10); }
+    .project.is-hidden { display: none; }
+    .project-visual { height: 94px; margin: -23px -23px 22px; padding: 17px 20px; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; background: var(--navy); color: white; position: relative; }
+    .project-visual::after { content: ""; position: absolute; width: 160px; height: 160px; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; right: -25px; top: -78px; box-shadow: 0 0 0 22px rgba(255,255,255,.06), 0 0 0 44px rgba(255,255,255,.04); }
+    .project-visual .mini-label { position: relative; z-index: 1; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--cyan); font-weight: 800; }
+    .project-visual .mini-code { position: absolute; right: 18px; bottom: 12px; z-index: 1; font-size: 23px; font-weight: 800; letter-spacing: -.07em; }
+    .project-visual.has-image { height: 166px; padding: 0; }
+    .project-visual.has-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .8; }
+    .project-visual.has-image::after { width: auto; height: auto; inset: 0; border: 0; border-radius: 0; background: linear-gradient(180deg,rgba(8,14,27,.1),rgba(8,14,27,.75)); box-shadow: none; }
+    .project-visual.has-image .mini-label { position: absolute; left: 20px; bottom: 17px; z-index: 2; color: white; }
+    .project-visual.has-image .mini-code { display: none; }
+    .hero-real-work { min-height: 0; }
+    .hero-real-work > img { position: relative; z-index: 1; display: block; width: 100%; height: 278px; margin: 24px 0 18px; border-radius: 18px; object-fit: cover; }
+    .hero-real-work .card-bottom { margin-top: 0; }
+    .project h3 a { text-decoration: none; }
+    .project h3 a:hover { color: var(--blue); }
+    .project:nth-child(2) .project-visual { background: #263c73; }
+    .project:nth-child(3) .project-visual { background: #273632; }
+    .project:nth-child(4) .project-visual { background: #4d2e37; }
+    .project:nth-child(5) .project-visual { background: #3c315d; }
+    .project:nth-child(6) .project-visual { background: #274e5e; }
+    .tag { display: inline-block; align-self: flex-start; margin-bottom: 12px; color: #4c5b79; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .project h3 { margin-bottom: 10px; font-size: 22px; line-height: 1.1; letter-spacing: -.05em; }
+    .project p { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+    .project-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+    .project-foot strong { color: var(--blue); font-size: 14px; }
+    .dark-section { background: var(--navy); color: white; position: relative; }
+    .dark-section::before { content: ""; position: absolute; inset: 0; opacity: .12; background-image: linear-gradient(rgba(255,255,255,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.18) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(90deg, black, transparent 85%); }
+    .dark-section > .wrap { position: relative; z-index: 1; }
+    .dark-section .eyebrow { color: var(--cyan); }
+    .dark-section .section-intro { color: #aab7d3; }
+    .notes-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 18px; }
+    .note-list { display: grid; gap: 12px; }
+    .note-card { padding: 22px; border: 1px solid rgba(255,255,255,.14); border-radius: var(--radius); background: rgba(255,255,255,.06); text-decoration: none; transition: background .2s ease, transform .2s ease; }
+    .note-card:hover { background: rgba(255,255,255,.1); transform: translateX(4px); }
+    .note-meta { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; color: var(--cyan); font-size: 11px; text-transform: uppercase; letter-spacing: .11em; font-weight: 800; }
+    .note-card h3 { margin-bottom: 8px; font-size: 22px; letter-spacing: -.05em; }
+    .note-card p { color: #afbad1; font-size: 14px; margin-bottom: 0; }
+    .note-feature { padding: 28px; border-radius: var(--radius); background: var(--lime); color: var(--navy); min-height: 100%; }
+    .note-feature .note-meta { color: #3c5211; }
+    .note-feature h3 { max-width: 350px; margin: 0 0 18px; font-size: 34px; line-height: 1; letter-spacing: -.07em; }
+    .note-feature p { max-width: 360px; color: #3f4f1f; }
+    .note-feature .button { margin-top: 18px; background: var(--navy); color: white; }
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; align-items: start; }
+    .about-lead { font-size: 25px; line-height: 1.25; letter-spacing: -.05em; }
+    .about-copy { color: var(--muted); max-width: 620px; }
+    .practice-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-top: 27px; }
+    .practice { padding: 19px; border-radius: 18px; background: var(--surface-strong); border: 1px solid var(--line); }
+    .practice-icon { display: grid; place-items: center; width: 35px; height: 35px; margin-bottom: 15px; border-radius: 11px; background: #e8edfb; color: var(--blue); font-weight: 900; }
+    .practice h3 { margin-bottom: 5px; font-size: 17px; letter-spacing: -.03em; }
+    .practice p { margin: 0; color: var(--muted); font-size: 13px; }
+    .contact { padding: 70px 0 84px; }
+    .contact-card { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 36px; border-radius: 28px; background: linear-gradient(115deg, var(--navy), #24386b); color: white; }
+    .contact-card h2 { margin-bottom: 8px; font-size: clamp(2rem, 4vw, 4rem); line-height: .95; letter-spacing: -.075em; }
+    .contact-card p { margin-bottom: 0; color: #bfc9df; }
+    .contact-links { display: flex; gap: 9px; flex-wrap: wrap; justify-content: flex-end; }
+    .contact-links a { padding: 10px 13px; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; text-decoration: none; font-size: 13px; }
+    footer { padding: 24px 0 38px; color: var(--muted); font-size: 12px; }
+    .footer-line { display: flex; justify-content: space-between; gap: 16px; }
+    @media (max-width: 1050px) { .nav-links { gap: 13px; font-size: 12px; } .nav { gap: 12px; } }
+    @media (max-width: 900px) { .hero-grid, .notes-grid, .about-grid { grid-template-columns: 1fr; } .hero { padding-top: 54px; } .system-card { min-height: 420px; } .project-grid, .topic-grid { grid-template-columns: repeat(2, 1fr); } .about-grid { gap: 24px; } }
+    @media (max-width: 620px) { .wrap { width: min(100% - 28px, 1180px); } .nav { min-height: 68px; } .nav-links a:not(.nav-cta) { display: none; } h1 { font-size: clamp(3.2rem, 16vw, 5.4rem); } .hero-copy { font-size: 17px; } .section { padding: 57px 0; } .section-head { display: block; } .section-intro { margin-top: 16px; } .signal-strip { grid-template-columns: repeat(2, 1fr); } .project-grid, .practice-grid, .topic-grid { grid-template-columns: 1fr; } .project { min-height: 300px; } .system-card { padding: 22px; min-height: 395px; } .system-map { transform: scale(.86); transform-origin: left top; width: 115%; } .card-bottom { margin-top: -35px; } .contact-card { display: block; padding: 28px; } .contact-links { justify-content: flex-start; margin-top: 22px; } .footer-line { display: block; } .footer-line span { display: block; margin-top: 8px; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+  </style>
 </head>
 <body>
   <header class="topbar">
     <nav class="nav wrap" aria-label="Primary navigation">
       <a class="brand" href="#top" aria-label="Koohyar Pooladvand home"><span class="brand-mark">KP</span><span>Koohyar Pooladvand</span></a>
-      <div class="nav-links"><a href="ai-ml/">AI / ML</a><a href="robotics-sensing/">Robotics</a><a href="additive-manufacturing/">Additive mfg</a><a href="publications/">Publications</a><a href="experience/">Experience</a><a href="writing/">Writing</a><a class="nav-cta" href="assets/Koohyar_Pooladvand_CV.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="experience/">Experience</a>
+        <a href="additive-manufacturing/">Additive manufacturing</a>
+        <a href="ai-ml/">AI / ML</a>
+        <a href="robotics-sensing/">Robotics</a>
+        <a href="optical-metrology/">Optics</a>
+        <a href="learn/">Learn</a>
+        <a href="publications/">Papers</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Connect <span aria-hidden="true">↗</span></a>
+      </div>
     </nav>
   </header>
 
@@ -30,127 +207,87 @@
     <section class="hero wrap">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow">A living lab for curious people</div>
-          <h1>Where <span class="accent">AI</span> meets the physical world.</h1>
-          <p class="hero-copy">I’m Koohyar — an applied ML engineer and researcher with a Ph.D. in mechanical engineering and an M.S. in AI. I build machine learning for sensors, robots, and precision systems, and I study how to evaluate AI in healthcare.</p>
-          <p class="status">Open to applied ML and physical-AI roles · Research Triangle, NC · US citizen</p>
+          <div class="eyebrow">Mechanical engineering · robotics · physical AI</div>
+          <h1>Engineering for <span class="accent">physical AI.</span></h1>
+          <p class="hero-copy">I’m Koohyar, a practical mechanical engineer with a Ph.D. and an M.S. in AI. My work spans robot force/torque sensing, precision optomechanics, optical measurement, and additive manufacturing.</p>
+          <p class="hero-copy">I’m focused on systems that sense and act in the real world: physical AI, robotics, surgical robotics, and advanced metrology. Here you’ll find the projects and experiments that brought me to that work.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="assets/Koohyar_Pooladvand_CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="#work">Explore selected work</a>
-            <a class="button button-secondary" href="ai-ml/">AI / ML work <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="experience/">CV and experience <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="learn/">Browse lessons <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="hero-note"><strong>Current focus:</strong> AI-enhanced thermal stabilization and drift compensation for force/torque sensors in robotic systems.</p>
+          <p class="hero-note"><strong>How I work:</strong> understand the mechanism, measure the real system, and test whether the model holds up.</p>
         </div>
-        <div class="system-card" aria-label="A visual map connecting AI, robotics, additive manufacturing, and optical systems">
-          <div class="card-top"><div><div class="card-kicker">A cross-disciplinary practice</div><h2>One problem, several useful lenses.</h2></div><div class="signal" aria-hidden="true">⌁</div></div>
-          <div class="system-map" aria-hidden="true">
-            <div class="orbit one"></div><div class="orbit two"></div>
-            <div class="node node-core"><div><span>KP</span>systems<br>thinking</div></div>
-            <div class="node node-ai"><div><span>◒</span>AI / ML</div></div>
-            <div class="node node-robot"><div><span>⌘</span>robotics</div></div>
-            <div class="node node-print"><div><span>△</span>additive<br>manufacturing</div></div>
-            <div class="node node-optics"><div><span>◎</span>optics</div></div>
-          </div>
-          <div class="card-bottom"><span><b>Ph.D.</b> + M.S. in AI</span><span><b>2026</b> AI/ML chapter</span></div>
+        <div class="system-card hero-real-work">
+          <div class="card-top"><div><div class="card-kicker">Optical measurement · WPI</div><h2>Making the invisible measurable.</h2></div><div class="signal" aria-hidden="true">↗</div></div>
+          <img src="assets/lab-optical-table.jpg" alt="Optical measurement system on a laboratory table during Koohyar’s Ph.D. research at WPI">
+          <div class="card-bottom"><span><b>Light</b> · mechanics · measurement</span><span>Research lab, WPI</span></div>
         </div>
-      </div>
-    </section>
-
-    <section class="section wrap" id="results" aria-labelledby="results-title">
-      <div class="section-head"><div><div class="eyebrow">Results</div><h2 id="results-title">Measured, not just described.</h2></div><p class="section-intro">Outcomes from precision hardware, simulation, and measurement work.</p></div>
-      <div class="signal-strip">
-        <div class="signal-item"><strong>−22%</strong><span>Platform cost, with 8% fewer parts and less assembly time (ASML)</span></div>
-        <div class="signal-item"><strong>+14%</strong><span>Platform throughput, with 15% higher resolution (ASML)</span></div>
-        <div class="signal-item"><strong>~95%</strong><span>Agreement between L-PBF simulation and experiment (Raytheon)</span></div>
-        <div class="signal-item"><strong>+200%</strong><span>Resolution of medical-grade optical sensors (WPI)</span></div>
       </div>
     </section>
 
     <section class="section wrap" id="topics" aria-labelledby="topics-title">
-      <div class="section-head"><div><div class="eyebrow">Explore the lab</div><h2 id="topics-title">Three ways into the same curiosity.</h2></div><p class="section-intro">Choose a topic, follow the projects, and learn how the pieces connect.</p></div>
+      <div class="section-head"><div><div class="eyebrow">Where I want to contribute</div><h2 id="topics-title">Three questions about intelligent machines.</h2></div><p class="section-intro">My experience moves between mechanisms, sensors, optics, and learning. These questions bring that work together.</p></div>
       <div class="topic-grid">
-        <a class="topic-card" href="ai-ml/"><span class="topic-kicker">Topic 01 · current focus</span><span class="topic-arrow">↗</span><h3>AI and machine learning</h3><p>Estimation, calibration, healthcare AI, and generative models.</p></a>
-        <a class="topic-card" href="additive-manufacturing/"><span class="topic-kicker">Topic 02 · explore the work</span><span class="topic-arrow">↗</span><h3>Additive manufacturing</h3><p>Process physics, measurement, 3D printing, and design.</p></a>
-        <a class="topic-card" href="robotics-sensing/"><span class="topic-kicker">Topic 03 · day job</span><span class="topic-arrow">↗</span><h3>Robotics and precision systems</h3><p>Sensors, optomechanics, thermal behavior, and control.</p></a>
+        <a class="topic-card" href="robotics-sensing/"><span class="topic-kicker">Robotics · physical AI</span><span class="topic-arrow">↗</span><h3>How should a robot sense the world it acts in?</h3><p>Force, torque, motion, and the mechanical details behind useful robot feedback.</p></a>
+        <a class="topic-card" href="ai-ml/"><span class="topic-kicker">AI · real hardware</span><span class="topic-arrow">↗</span><h3>When can a model help a machine adapt?</h3><p>Learning from sensors while staying grounded in physics, baselines, and evidence.</p></a>
+        <a class="topic-card" href="optical-metrology/"><span class="topic-kicker">Optics · advanced metrology</span><span class="topic-arrow">↗</span><h3>How do we measure what we cannot see?</h3><p>Holography, high-speed imaging, and precision optical systems built around hard measurement problems.</p></a>
       </div>
     </section>
 
     <section class="section wrap" id="work" aria-labelledby="work-title">
-      <div class="section-head"><div><div class="eyebrow">Selected work</div><h2 id="work-title">A career built across physical and intelligent systems.</h2></div><p class="section-intro">Use the filters to move from current work to the foundations underneath it.</p></div>
-      <div class="work-toolbar"><div class="filters" role="group" aria-label="Filter selected work"><button class="filter" type="button" data-filter="all" aria-pressed="true">All work</button><button class="filter" type="button" data-filter="ai" aria-pressed="false">AI / ML</button><button class="filter" type="button" data-filter="systems" aria-pressed="false">Systems</button><button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button></div><div class="count" id="project-count">6 projects</div></div>
+      <div class="section-head"><div><div class="eyebrow">A few rabbit holes</div><h2 id="work-title">The projects are more fun than the job titles.</h2></div><p class="section-intro">A printed plate that rang like a bell. An eardrum you could watch move. A robot sensor with a temperature problem.</p></div>
       <div class="project-grid">
-        <article class="project" data-category="ai systems">
-          <div class="project-visual"><span class="mini-label">ATI / Novanta · current</span><span class="mini-code">F/T + AI</span></div><span class="tag">Robotic sensing</span><h3><a class="card-link" href="robotics-sensing/">Making force and torque sensors more intelligent.</a></h3><p>Leading research on AI-enhanced thermal stabilization, drift compensation, calibration, and next-generation sensor systems for surgical and collaborative robotics.</p><div class="project-foot"><span>Research → validation → NPI</span><strong>01</strong></div>
-        </article>
-        <article class="project" data-category="systems research">
-          <div class="project-visual"><span class="mini-label">ASML US · 2019—2024</span><span class="mini-code">N2 / N3</span></div><span class="tag">Precision platforms</span><h3><a class="card-link" href="experience/#asml">Architecting high-precision optomechanical systems.</a></h3><p>Led modeling-driven development for lithography and metrology platforms, from requirements and concept design through prototype, validation, regression, and manufacturing.</p><div class="project-foot"><span>DfM · FEA · DoE · RCA</span><strong>02</strong></div>
+        <article class="project" data-category="ai systems" id="robotic-sensing">
+          <div class="project-visual"><span class="mini-label">ATI / Novanta · current work</span><span class="mini-code">strain → signal</span></div><span class="tag">Robotic sensing</span><h3><a href="robotics-sensing/">The sensor warms up. Its answer drifts.</a></h3><p>A force/torque sensor reads strain, not force directly. My current work connects sensor mechanics and thermal behavior with estimation for robots.</p><div class="project-foot"><span>Mechanics · sensing · estimation</span><strong>↗</strong></div>
         </article>
         <article class="project" data-category="research systems">
-          <div class="project-visual"><span class="mini-label">WPI · CHSLT · 2014—2019</span><span class="mini-code">λ / μm</span></div><span class="tag">Optical metrology</span><h3><a class="card-link" href="publications/#optical">Turning light into better measurements.</a></h3><p>Designed, prototyped, and tested high-speed holographic and medical-grade optical sensors for full-field displacement, shape measurement, and non-invasive sensing.</p><div class="project-foot"><span>Optics · sensors · inverse problems</span><strong>03</strong></div>
+          <div class="project-visual has-image"><img src="assets/am-thermal-model.jpg" alt="Thermal measurements and computational predictions compared in an additive manufacturing study"><span class="mini-label">WPI · thermal model + experiment</span><span class="mini-code"></span></div><span class="tag">Additive manufacturing</span><h3><a href="additive-manufacturing/">A process model has to face the experiment.</a></h3><p>In my Ph.D. work, I paired thermal and mechanical models with optical measurements and designed test artifacts to understand printed-part behavior.</p><div class="project-foot"><span>Model · measure · compare</span><strong>↗</strong></div>
         </article>
         <article class="project" data-category="systems research">
-          <div class="project-visual"><span class="mini-label">Raytheon Technology · 2019</span><span class="mini-code">L-PBF</span></div><span class="tag">Additive manufacturing</span><h3><a class="card-link" href="additive-manufacturing/methods/">Modeling the process window for metal printing.</a></h3><p>Built and validated FEM/DEM/CFD capabilities for laser powder bed fusion, connecting melt-pool physics, nonlinear material behavior, and printed-part quality.</p><div class="project-foot"><span>Physics + experiments</span><strong>04</strong></div>
+          <div class="project-visual has-image"><img src="assets/eardrum-shape.jpg" alt="Measured three-dimensional shape of an eardrum from holographic research"><span class="mini-label">WPI · digital holography</span><span class="mini-code"></span></div><span class="tag">Optics and metrology</span><h3><a href="optical-metrology/">Could we measure an eardrum without touching it?</a></h3><p>Digital holography and high-speed imaging helped us study the shape and motion of a delicate membrane. The measurement problem drove the instrument design.</p><div class="project-foot"><span>Optics · mechanics · measurement</span><strong>↗</strong></div>
+        </article>
+        <article class="project" data-category="systems research">
+          <div class="project-visual"><span class="mini-label">WPI · COMSOL + holography</span><span class="mini-code">model ↔ measure</span></div><span class="tag">Robotics and optical metrology</span><h3><a href="optical-metrology/piezoelectric-stator/">Can holography check a resonant motor model?</a></h3><p>I helped with COMSOL finite-element modeling and holographic measurement of a piezoelectric stator’s standing wave in a team study of MRI-compatible actuation.</p><div class="project-foot"><span>Modeling · actuation · measurement</span><strong>↗</strong></div>
+        </article>
+        <article class="project" data-category="systems research">
+          <div class="project-visual"><span class="mini-label">ASML · 2019—2024</span><span class="mini-code">light → wafer</span></div><span class="tag">Semiconductor metrology</span><h3>YieldStar: measure the pattern, tune the process.</h3><p>I worked on YieldStar’s precision optomechanical systems. ASML’s public explainer shows the larger idea: use diffraction-based measurements to understand wafer patterns such as layer alignment. <a href="https://www.asml.com/technology/lithography-principles/measuring-accuracy" target="_blank" rel="noreferrer">How YieldStar measures ↗</a></p><div class="project-foot"><span>Mechanical architecture · validation</span><strong>↗</strong></div>
         </article>
         <article class="project" data-category="ai research">
-          <div class="project-visual"><span class="mini-label">AI / ML studies · 2024—2026</span><span class="mini-code">RAG</span></div><span class="tag">Generative AI</span><h3><a class="card-link" href="ai-ml/">Learning AI by building the full stack of ideas.</a></h3><p>Built and evaluated healthcare NLP, RAG evaluation, tool use, deep generative models, rectified flow, LoRA adapters, quantization, optimization, and reinforcement learning.</p><div class="project-foot"><span>Python · PyTorch · evaluation</span><strong>05</strong></div>
-        </article>
-        <article class="project" data-category="systems">
-          <div class="project-visual"><span class="mini-label">Omrab Engineering · 2010—2014</span><span class="mini-code">ME / PE</span></div><span class="tag">Built environment</span><h3><a class="card-link" href="experience/#omrab">Engineering systems that have to work in the field.</a></h3><p>Led mechanical and process engineering for water, wastewater, and industrial projects, coordinating design, fabrication, commissioning, documentation, and delivery.</p><div class="project-foot"><span>Design · manufacturing · delivery</span><strong>06</strong></div>
+          <div class="project-visual"><span class="mini-label">UT Austin · Deep Learning</span><span class="mini-code">vision → waypoints</span></div><span class="tag">AI coursework</span><h3><a href="ai-ml/#driving">From simulated road scenes to a predicted path</a></h3><p>I trained road perception and waypoint models, including a Transformer planner, as part of a sequence of simulated-driving assignments.</p><div class="project-foot"><span>Perception · planning · simulation</span><strong>↗</strong></div>
         </article>
       </div>
     </section>
 
     <section class="section dark-section" id="notes" aria-labelledby="notes-title">
       <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Learn with me</div><h2 id="notes-title">Technical material, written for humans.</h2></div><p class="section-intro">Short notes from the overlap between engineering practice and AI research, written with enough context to help someone else learn.</p></div>
+        <div class="section-head"><div><div class="eyebrow">Learn with me</div><h2 id="notes-title">Technical material, written for humans.</h2></div><p class="section-intro">Short explainers and working notes from the overlap between engineering practice and AI research — with enough context to help someone else learn.</p></div>
         <div class="notes-grid">
           <div class="note-list">
-            <a class="note-card" href="writing/thermal-drift/"><div class="note-meta"><span>Latest note</span><span>5 min read</span></div><h3>Why thermal drift is a systems problem, not just a sensor problem.</h3><p>Where drift comes from, why one temperature reading is rarely enough, and how to keep a compensation method honest.</p></a>
-            <a class="note-card" href="https://rpubs.com/kohyarp/DATA606FinalProject" target="_blank" rel="noreferrer"><div class="note-meta"><span>Featured project</span><span>↗</span></div><h3>Survival analysis for breast cancer, with explainable metrics.</h3><p>An end-to-end classification and survival workflow on SEER data, written up on RPubs.</p></a>
-            <a class="note-card" href="ai-ml/"><div class="note-meta"><span>Hub</span><span>↗</span></div><h3>Everything in AI and ML, in one place.</h3><p>Physical AI and sensing, healthcare AI, and generative-model foundations.</p></a>
+            <a class="note-card" href="learn/optics-precision-mechanics/"><div class="note-meta"><span>New series · optics, AM, and mechanics</span><span>↗</span></div><h3>How does light help us understand a made part?</h3><p>A year-long path from optical foundations through additive processes, thermal behavior, and measurement.</p></a>
+            <a class="note-card" href="learn/transient-thermal-1d-2d/"><div class="note-meta"><span>Heat transfer · 3D printing</span><span>↗</span></div><h3>When does a 3D print need a 2D thermal model?</h3><p>Compare 1D and 2D cooling with a worked example.</p></a>
+            <a class="note-card" href="learn/fem-for-fdm/"><div class="note-meta"><span>From the original blog · 2021</span><span>↗</span></div><h3>How can a finite-element model follow a print as it grows?</h3><p>A practical introduction to layer activation, heat transfer, and the assumptions behind a process model.</p></a>
+            <a class="note-card" href="learn/modal-analysis/"><div class="note-meta"><span>From the original blog · 2021</span><span>↗</span></div><h3>What can a vibration mode tell us about a printed part?</h3><p>How plate theory and full-field optical measurement connect a test artifact to material properties.</p></a>
+            <a class="note-card" href="writing/thermal-drift/"><div class="note-meta"><span>Sensor calibration</span><span>↗</span></div><h3>Why does a force sensor drift as it warms up?</h3><p>How temperature affects the measurement, and how to evaluate a correction.</p></a>
+            <a class="note-card" href="https://rpubs.com/kohyarp/DATA606FinalProject" target="_blank" rel="noreferrer"><div class="note-meta"><span>AI project · RPubs</span><span>↗</span></div><h3>What can a model say about survival data?</h3><p>A healthcare-AI project with the questions and evaluation attached—not just the headline result.</p></a>
           </div>
-          <aside class="note-feature"><div class="note-meta"><span>Writing principle</span><span>01</span></div><h3>Show the assumptions. Share the iterations.</h3><p>The best technical material is not a victory lap. It lets another person see the model, the tradeoffs, the failure modes, and the next question.</p><a class="button" href="writing/">All notes <span aria-hidden="true">↗</span></a></aside>
+          <aside class="note-feature"><div class="note-meta"><span>Learn · a new series</span><span>↗</span></div><h3>From light to a measured, made part.</h3><p>Short lessons connect optics, additive manufacturing, thermal science, and the mechanics behind a trustworthy measurement.</p><a class="button" href="learn/optics-precision-mechanics/">Explore the course <span aria-hidden="true">↗</span></a><p><a href="learn/">Browse all notes ↗</a> · <a href="https://www.youtube.com/@kohyarpooladvand" target="_blank" rel="noreferrer">YouTube ↗</a></p></aside>
         </div>
       </div>
     </section>
 
     <section class="section wrap" id="about" aria-labelledby="about-title">
       <div class="about-grid">
-        <div><div class="eyebrow">About the practice</div><p class="about-lead" id="about-title">I move comfortably between a whiteboard, a test setup, a CAD model, and a notebook full of experiments.</p></div>
-        <div class="about-copy"><p>My work has taken me from mechanical and process engineering to high-precision optomechanical architecture, additive manufacturing, optical metrology, robotic sensing, and AI/ML. The common thread is a curiosity about how complex systems behave — and a habit of turning that curiosity into something measurable, testable, and useful.</p><p>This site is a place to follow that journey: see the work, read the papers, and bring your own questions to the conversation. The full timeline is on the <a href="experience/">experience page</a>.</p><div class="practice-grid"><div class="practice"><div class="practice-icon">⌁</div><h3>Make it tangible</h3><p>Prototype early. Learn from the hardware.</p></div><div class="practice"><div class="practice-icon">∑</div><h3>Model with intent</h3><p>Use math to clarify decisions.</p></div><div class="practice"><div class="practice-icon">↗</div><h3>Share the path</h3><p>Document what worked and what didn’t.</p></div></div></div>
-      </div>
-    </section>
-
-    <section class="section wrap" aria-labelledby="personal-title">
-      <div class="section-head"><div><div class="eyebrow">Beyond the job title</div><h2 id="personal-title">Making, teaching, and sharing experiments.</h2></div><p class="section-intro">The work I do outside project deadlines.</p></div>
-      <div class="project-grid">
-        <article class="project"><div class="project-visual"><span class="mini-label">Hands-on</span><span class="mini-code">3D</span></div><span class="tag">Making</span><h3><a class="card-link" href="additive-manufacturing/">3D printing experiments.</a></h3><p>Exploring the gap between a digital model and a physical object: materials, process, failure, and iteration.</p><div class="project-foot"><span>Build · test · improve</span><strong>→</strong></div></article>
-        <article class="project"><div class="project-visual"><span class="mini-label">UT Austin · 2026</span><span class="mini-code">TA</span></div><span class="tag">Teaching</span><h3>Teaching AI in healthcare.</h3><p>Teaching assistant for a course on clinical NLP, retrieval-augmented generation, evaluation, and responsible use of models on real patient data.</p><div class="project-foot"><span>Clinical NLP · RAG · evaluation</span><strong>→</strong></div></article>
-        <article class="project"><div class="project-visual"><span class="mini-label">Experiments</span><span class="mini-code">▶</span></div><span class="tag">Sharing</span><h3><a class="card-link" href="https://www.youtube.com/@kohyarpooladvand" target="_blank" rel="noreferrer">Watching experiments on video.</a></h3><p>Short videos from high-speed imaging, printed-part studies, and numerical demonstrations.</p><div class="project-foot"><span>High-speed imaging · simulation</span><strong>↗</strong></div></article>
+        <div><div class="eyebrow">About · direction</div><p class="about-lead" id="about-title">I want intelligent machines to understand the physical world well enough to act in it.</p></div>
+        <div class="about-copy"><p>That goal grew out of hands-on work. I studied heat transfer in Tehran, additive manufacturing and holography at WPI, and precision optomechanics at ASML. Today I work on robotic sensing at ATI / Novanta. An M.S. in AI at UT Austin gave me another set of tools for the same kind of question: how can a model help when the data comes from a real, imperfect system?</p><p>I’m especially interested in physical AI, robot-assisted and surgical systems, and advanced optical metrology. I bring a mechanical engineer’s habit of asking how the thing is built, where the measurement comes from, and what the evidence actually supports.</p><p>Outside the lab, I’m happiest hiking or fishing, cooking a cuisine I haven’t tried before, or reading borrowed nonfiction. <a href="#contact">Say hello ↗</a></p></div>
       </div>
     </section>
 
     <section class="contact wrap" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card"><div><div class="eyebrow">Open to thoughtful conversations</div><h2 id="contact-title">Let’s connect the dots.</h2><p>Interested in precision systems, AI/ML, robotics, or technical storytelling? I’d be glad to hear from you.</p></div><div class="contact-links"><a href="mailto:kpooladvand@wpi.edu">Email</a><a href="assets/Koohyar_Pooladvand_CV.pdf" download>CV ↓</a><a href="https://scholar.google.com/citations?user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Scholar ↗</a><a href="https://www.linkedin.com/in/koohyar-pooladvand/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/koohpi" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://rpubs.com/kohyarp" target="_blank" rel="noreferrer">RPubs ↗</a></div></div>
+      <div class="contact-card"><div><div class="eyebrow">For people who like a good problem</div><h2 id="contact-title">Got a question worth testing?</h2><p>Talk to me about robotics, 3D printing, optical measurement, or an idea that sits between hardware and AI.</p></div><div class="contact-links"><a href="mailto:kpooladvand@wpi.edu">Email ↗</a><a href="https://www.linkedin.com/in/koohyar-pooladvand/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://scholar.google.com/citations?hl=en&user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Papers ↗</a><a href="https://www.youtube.com/@kohyarpooladvand" target="_blank" rel="noreferrer">Videos ↗</a></div></div>
     </section>
   </main>
-  <footer class="wrap"><div class="footer-line"><span>© 2026 Koohyar Pooladvand, Ph.D.</span><span class="footer-links"><a href="mailto:kpooladvand@wpi.edu">Email</a><a href="https://www.linkedin.com/in/koohyar-pooladvand/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/koohpi" target="_blank" rel="noreferrer">GitHub</a><a href="https://scholar.google.com/citations?hl=en&user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Scholar</a><a href="https://www.youtube.com/@kohyarpooladvand" target="_blank" rel="noreferrer">YouTube</a></span></div></footer>
+  <footer class="wrap"><div class="footer-line"><span>© 2026 Koohyar Pooladvand, Ph.D.</span><span>Mechanical engineering · robotics · physical AI · optical metrology</span></div></footer>
 
-  <script>
-    const filters = [...document.querySelectorAll('[data-filter]')];
-    const projects = [...document.querySelectorAll('.project[data-category]')];
-    const count = document.getElementById('project-count');
-    function applyFilter(value) {
-      let visible = 0;
-      projects.forEach((project) => {
-        const show = value === 'all' || project.dataset.category.split(' ').includes(value);
-        project.classList.toggle('is-hidden', !show);
-        if (show) visible += 1;
-      });
-      filters.forEach((filter) => filter.setAttribute('aria-pressed', String(filter.dataset.filter === value)));
-      count.textContent = `${visible} ${visible === 1 ? 'project' : 'projects'}`;
-    }
-    filters.forEach((filter) => filter.addEventListener('click', () => applyFilter(filter.dataset.filter)));
-  </script>
 </body>
 </html>

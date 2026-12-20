@@ -4,71 +4,48 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Applied machine learning for sensors, robots, and healthcare: Kalman filtering, calibration, thermal-drift compensation, clinical NLP, and generative models.">
-  <title>AI and machine learning — Koohyar Pooladvand</title>
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="canonical" href="https://kohyarp.github.io/ai-ml/">
-  <meta property="og:site_name" content="Koohyar Pooladvand">
-  <meta property="og:title" content="AI and machine learning — Koohyar Pooladvand">
-  <meta property="og:description" content="Applied machine learning for sensors, robots, and healthcare: Kalman filtering, calibration, thermal-drift compensation, clinical NLP, and generative models.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://kohyarp.github.io/ai-ml/">
-  <meta property="og:image" content="https://kohyarp.github.io/assets/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Koohyar Pooladvand's path into AI for robotics and physical systems, grounded in mechanical engineering, sensing, and measurement.">
+  <title>AI for Physical Systems — Koohyar Pooladvand</title>
+  <link rel="stylesheet" href="../assets/topic.css">
 </head>
 <body>
-  <header class="topbar">
-    <nav class="nav wrap" aria-label="Primary navigation">
-      <a class="brand" href="../" aria-label="Koohyar Pooladvand home"><span class="brand-mark">KP</span><span>Koohyar Pooladvand</span></a>
-      <div class="nav-links"><a href="../ai-ml/" aria-current="page">AI / ML</a><a href="../robotics-sensing/">Robotics</a><a href="../additive-manufacturing/">Additive mfg</a><a href="../publications/">Publications</a><a href="../experience/">Experience</a><a href="../writing/">Writing</a><a class="nav-cta" href="../assets/Koohyar_Pooladvand_CV.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
-    </nav>
-  </header>
-  <main id="top">
-    <section class="page-hero wrap">
-      <div class="eyebrow">Topic 01 · AI and machine learning</div>
-      <h1>AI that has to work on <span class="accent">real hardware.</span></h1>
-      <p class="hero-copy">I apply machine learning, estimation, and optimization to sensors, robots, and manufacturing data. I also study healthcare AI, where how you evaluate a model matters as much as its accuracy.</p>
-      <div class="actions-row"><a class="button button-primary" href="https://github.com/koohpi" target="_blank" rel="noreferrer">GitHub ↗</a><a class="button button-secondary" href="../assets/Koohyar_Pooladvand_CV.pdf" download>Download CV ↓</a><a class="button button-secondary" href="https://rpubs.com/kohyarp" target="_blank" rel="noreferrer">RPubs write-ups ↗</a></div>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation">
+    <a class="brand" href="../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a>
+    <div class="navlinks"><a href="../#work">Work</a><a href="../experience/">Experience</a><a href="../additive-manufacturing/">Additive manufacturing</a><a href="../robotics-sensing/">Robotics</a><a href="../optical-metrology/">Optics</a><a href="../learn/">Learn</a><a href="../#contact">Connect ↗</a></div>
+  </nav></header>
+  <main>
+    <section class="hero wrap">
+      <div><div class="eyebrow">AI · mechanical systems · robotics</div><h1>AI for machines that have to work in the <span>real world.</span></h1>
+        <p class="lede">My route into AI started with physical engineering: printed materials that changed with process history, optical measurements, and sensors that had to describe what a machine was doing.</p>
+        <div class="actions"><a class="button primary" href="#approach">How I approach it ↓</a><a class="button" href="https://rpubs.com/kohyarp/DATA606FinalProject" target="_blank" rel="noreferrer">Public AI project ↗</a></div>
+      </div>
+      <aside class="hero-card"><div class="eyebrow">The question I keep testing</div><h2>Does the model still help when the hardware changes?</h2><p>Temperature, motion, mounting, and the way data were collected can all change what a sensor says. I want models that account for the system behind the signal.</p><div class="signal-row"><span>Physical system</span><b>+</b><span>Sensor data</span><b>+</b><span>Testable model</span></div></aside>
     </section>
-
-    <section class="section wrap" aria-labelledby="q-title">
-      <div class="about-grid">
-        <div><div class="eyebrow">The question</div><p class="about-lead" id="q-title">How do you trust a model whose inputs come from a physical system?</p></div>
-        <div class="about-copy"><p>Sensors drift with temperature. Loads change. Parts vary from one unit to the next. A model trained on yesterday’s conditions can look excellent on a test set and still fail on the factory floor or at the bedside.</p><p>My engineering background shapes how I work: build the simplest credible baseline, test on conditions the model has not seen, and report where it breaks.</p>
-          <div class="practice-grid"><div class="practice"><div class="practice-icon">∑</div><h3>Baseline first</h3><p>Improvement only means something against the method you already have.</p></div><div class="practice"><div class="practice-icon">⌁</div><h3>Test on new conditions</h3><p>Hold out whole cycles, units, or patients, not random rows.</p></div><div class="practice"><div class="practice-icon">↗</div><h3>Report the failures</h3><p>State the range where a model is valid and what happens outside it.</p></div></div>
-        </div>
+    <section class="section wrap">
+      <div class="section-head"><div><div class="eyebrow">Why I went back to study AI</div><h2>A future-work slide became a new direction.</h2></div><p>At the end of my Ph.D. defense in 2019, I wrote that I wanted to apply AI methods to the data from my additive-manufacturing research. It took a few years and a second degree to return to that idea with new tools.</p></div>
+      <div class="photo-card"><div><div class="eyebrow">Mechanical engineering + AI</div><h3>The data came from a physical process.</h3><p>My M.S. in AI at UT Austin helped me build a broader foundation in machine learning. The questions that interest me most still start with the system: what was measured, what changed, and what would count as convincing evidence?</p><p><a class="source-link" href="../additive-manufacturing/">See the manufacturing research ↗</a></p></div><img src="../assets/am-thermal-model.jpg" alt="Thermal measurements and computational predictions compared in an additive-manufacturing study"></div>
+    </section>
+    <section class="section dark-section" id="approach"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">How I want to use AI</div><h2>Start with the mechanism. Keep the baseline. Test outside the easy case.</h2></div><p>For robotics and other physical systems, a model has to earn its place beside the engineering that already works.</p></div>
+      <div class="cards">
+        <article class="card"><div class="label">Define the task</div><h3>What does the machine need to know?</h3><p>Connect the model to a physical quantity or decision: contact force, payload, drift, or a measurement that a controller can use.</p></article>
+        <article class="card"><div class="label">Set a baseline</div><h3>What does a simpler method already do?</h3><p>Compare learning with a physics-based estimate or established signal-processing method, then state where each one is useful.</p></article>
+        <article class="card"><div class="label">Test the boundary</div><h3>What happens when conditions change?</h3><p>Separate data by operating condition where possible. Look for drift, failure, and limits rather than reporting only an average score.</p></article>
+      </div>
+    </div></section>
+    <section class="section wrap">
+      <div class="section-head"><div><div class="eyebrow">Public work and current interests</div><h2>Useful detail, with the boundary made clear.</h2></div><p>Some current engineering work belongs to my employer. I keep this site to public descriptions and work I can share.</p></div>
+      <div class="cards">
+        <article class="card"><div class="label">Robotics · current role</div><h3>Learning from force and torque sensing</h3><p>My work at ATI / Novanta puts me close to the measurement chain: mechanism, sensor response, and the data a robot receives. <a class="source-link" href="../robotics-sensing/">Robotics and sensing ↗</a></p></article>
+        <article class="card"><div class="label">RPubs · R project</div><h3>Breast cancer survival estimates</h3><p>I worked with SEER data to explore survival and classification questions. <a class="source-link" href="https://rpubs.com/kohyarp/DATA606FinalProject" target="_blank" rel="noreferrer">Read the analysis on RPubs ↗</a></p></article>
+        <article class="card" id="driving"><div class="label">Deep Learning · simulated driving</div><h3>From road images to a predicted path</h3><p>Across course assignments, I trained image classifiers, worked on road-boundary and depth perception, and implemented MLP, Transformer, and CNN waypoint planners. I used course starter code and worked through implementation, training, debugging, and submission.</p></article>
+        <article class="card"><div class="label">Advanced Deep Learning · multimodal AI</div><h3>Generate scene questions, then train vision-language adapters</h3><p>In a separate assignment, I generated question-answer examples from simulated-driving annotations and worked through VLM and CLIP adapter fine-tuning, training, and debugging. The work began from course starter code; I do not claim a verified held-out performance result.</p></article>
+        <article class="card"><div class="label">Research · WPI</div><h3>Models meet measurements</h3><p>My earlier work paired computational predictions with thermal imaging, optical metrology, and purpose-designed experiments. <a class="source-link" href="https://scholar.google.com/citations?hl=en&amp;user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Find the papers ↗</a></p></article>
       </div>
     </section>
-
-    <section class="section wrap" aria-labelledby="lines-title">
-      <div class="section-head"><div><div class="eyebrow">What I work on</div><h2 id="lines-title">Three lines of work.</h2></div><p class="section-intro">One applied, one clinical, one foundational. They share the same habits of evidence.</p></div>
-      <div class="col-grid">
-        <div class="panel"><h3>Physical AI and sensing</h3><p>At ATI / Novanta I work on keeping force/torque sensors accurate in real conditions.</p><ul><li>Dynamic weight estimation (weight-in-motion) with reinforcement learning and Kalman/EKF filtering</li><li>AI-enhanced thermal-drift compensation that combines simulation with a data-learned temperature correction</li><li>Calibration, bootstrapping, and inverse analysis of erroneous sensor data</li></ul><p class="panel-note"><a href="https://automate.ati-ia.com/force-torque-sensors/" target="_blank" rel="noreferrer">ATI force/torque sensors ↗</a> &nbsp; <a href="../writing/thermal-drift/">Read the drift note →</a></p></div>
-        <div class="panel"><h3>Healthcare AI</h3><p>Clinical language and prediction models, with a focus on evaluation and interpretability.</p><ul><li>ClinicalBERT, RETAIN, and hospital readmission prediction</li><li>Breast cancer survival and classification on SEER data, with explainable metrics</li><li>Medical RAG evaluated with Ragas, ReAct literature workflows, structured extraction, and a healthcare SQL agent</li></ul><p class="panel-note">Patient-level data stays private. I share methods and code only. &nbsp; <a href="https://rpubs.com/kohyarp/DATA606FinalProject" target="_blank" rel="noreferrer">SEER write-up ↗</a></p></div>
-        <div class="panel"><h3>Generative models and optimization</h3><p>The foundations, implemented from scratch in graduate coursework at UT Austin.</p><ul><li>GANs, WGAN-GP, VAEs, energy-based models, and normalizing flows</li><li>Rectified flow and autoregressive language models</li><li>LoRA adapters and 4-bit quantization layers</li><li>BFGS, SVRG, and a CDCL SAT solver</li></ul></div>
-      </div>
-    </section>
-
-    <section class="section wrap" aria-labelledby="train-title">
-      <div class="about-grid">
-        <div><div class="eyebrow">Training</div><p class="about-lead" id="train-title">Trained in AI, grounded in engineering.</p></div>
-        <div class="about-copy"><p><strong>M.S. in Artificial Intelligence</strong>, University of Texas at Austin, 2026. GPA 3.768 across 30 graduate credits: machine learning, deep learning, reinforcement learning, online learning and optimization, planning and reasoning under uncertainty, automated reasoning, generative models, AI ethics, and AI in healthcare.</p><p><strong>Teaching assistant</strong> for AI in Healthcare since September 2026, supporting work on clinical NLP, retrieval-augmented generation, and evaluation.</p><p><strong>Ph.D. in Mechanical Engineering</strong>, Worcester Polytechnic Institute, 2019, where I built Python and MATLAB models and validated them against optical measurements.</p></div>
-      </div>
-    </section>
-
-    <section class="section dark-section" aria-labelledby="code-title">
-      <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Code and writing</div><h2 id="code-title">Where to follow the work.</h2></div><p class="section-intro">Code, project write-ups, and notes live in three places.</p></div>
-        <div class="note-list">
-          <a class="note-card" href="https://github.com/koohpi" target="_blank" rel="noreferrer"><div class="note-meta"><span>GitHub</span><span>↗</span></div><h3>Code and project repositories.</h3><p>Python and PyTorch work, with READMEs that show the baseline, the method, and the results.</p></a>
-          <a class="note-card" href="https://rpubs.com/kohyarp" target="_blank" rel="noreferrer"><div class="note-meta"><span>RPubs</span><span>↗</span></div><h3>Data-science write-ups in R.</h3><p>Survival analysis, classification, and the reasoning behind each modelling choice.</p></a>
-          <a class="note-card" href="../writing/"><div class="note-meta"><span>Notes</span><span>→</span></div><h3>Short technical notes.</h3><p>Calibration, drift, and what physical understanding adds to AI-enhanced sensing.</p></a>
-        </div>
-      </div>
-    </section>
-
+    <section class="section wrap"><div class="photo-card"><img src="../assets/eardrum-shape.jpg" alt="Three-dimensional surface measurement of an eardrum from digital holography research"><div><div class="eyebrow">A measurement problem that stayed with me</div><h3>AI still depends on what the instrument can see.</h3><p>At WPI, we used digital holography and high-speed imaging to study an eardrum’s shape and motion without contact. That work made the measurement itself impossible to treat as a footnote.</p><p><a class="source-link" href="https://scholar.google.com/citations?hl=en&amp;user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Related papers on Google Scholar ↗</a></p></div></div></section>
+    <section class="dark"><div class="wrap"><div class="eyebrow">Where I want to take this</div><h2>Physical AI, robot learning, and systems that can explain their own evidence.</h2><p>I’m interested in applying this engineering perspective to robotics, including surgical robotics, where sensing, mechanics, and model behavior have to meet a high bar.</p><div class="resource"><a href="../robotics-sensing/">Robotics and sensing ↗</a><a href="../writing/thermal-drift/">Sensor drift note ↗</a><a href="../">Back to the portfolio ↗</a><a href="../#contact">Get in touch ↗</a></div></div></section>
   </main>
-  <footer class="wrap"><div class="footer-line"><span>© 2026 Koohyar Pooladvand, Ph.D.</span><span class="footer-links"><a href="mailto:kpooladvand@wpi.edu">Email</a><a href="https://www.linkedin.com/in/koohyar-pooladvand/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/koohpi" target="_blank" rel="noreferrer">GitHub</a><a href="https://scholar.google.com/citations?hl=en&user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Scholar</a><a href="https://www.youtube.com/@kohyarpooladvand" target="_blank" rel="noreferrer">YouTube</a></span></div></footer>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · AI for physical systems</span><div class="footerlinks"><a href="../">Home</a><a href="../additive-manufacturing/">Additive manufacturing</a><a href="../robotics-sensing/">Robotics</a><a href="../optical-metrology/">Optical metrology</a><a href="../#contact">Contact</a></div></footer>
 </body>
 </html>

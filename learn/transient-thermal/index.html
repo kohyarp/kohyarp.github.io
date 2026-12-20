@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <meta name="description" content="A conceptual introduction to 1D transient heat conduction and finite differences for FDM, with clear limits on what the original MATLAB post can support.">
+  <title>A 1D Transient Heat Model for FDM — Koohyar Pooladvand</title><link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../../#work">Work</a><a href="../../experience/">Experience</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../optical-metrology/">Optics</a><a href="../">Learn</a></div></nav></header>
+  <main class="article-wrap">
+    <header class="article-head"><div class="eyebrow">Engineering note · thermal science · FDM</div><h1>How does a 1D model track temperature as time passes?</h1><p class="article-meta">A revised conceptual lesson based on my 2021 Fourier-law and MATLAB post.</p></header>
+    <article class="article-body">
+      <p>When a printed part cools, temperature changes with time and position. A spatial one-dimensional model is useful when heat flow along one direction is the main question and variation in the other directions can reasonably be treated as secondary.</p>
+      <h2>From Fourier’s law to a changing temperature</h2>
+      <p>Fourier’s law describes heat conduction from warmer regions toward cooler ones. For a simple one-dimensional case with constant properties and no internal heat source, the transient conduction equation is:</p>
+      <div class="article-note" style="font-size:20px;text-align:center"><strong>ρ c<sub>p</sub> ∂T/∂t = k ∂²T/∂x²</strong><br><span style="font-size:14px">illustrative constant-property 1D conduction equation</span></div>
+      <p>Here, <em>T</em> is temperature, <em>t</em> is time, <em>x</em> is the modeled direction, <em>k</em> is thermal conductivity, <em>ρ</em> is density, and <em>c<sub>p</sub></em> is specific heat capacity. A finite-difference approach divides the direction into locations and advances the estimated temperature over time, using the equation and chosen initial and boundary conditions.</p>
+      <p>The equation is a starting point, not a full FDM process model. A real printing problem may include changing geometry, newly deposited material, contact with a build plate, convection, radiation, and temperature-dependent properties. Add those effects when they matter to the question.</p>
+      <h2>One-dimensional does not mean one temperature</h2>
+      <p>These two simplifications are easy to mix up:</p>
+      <ul><li><strong>Lumped-capacitance model:</strong> one representative temperature for the body at each time. Useful when internal gradients are negligible for the decision.</li><li><strong>Spatial 1D model:</strong> temperature varies along one chosen direction and changes over time. Useful when that gradient matters while other spatial variations remain secondary.</li></ul>
+      <p>A one-dimensional model can contain many temperatures across its spatial grid. “One-dimensional” describes the spatial detail, not a single temperature for the whole part.</p>
+      <h2>Let the physical question set the model size</h2>
+      <p>My dissertation compared thermal-model estimates with infrared measurements. For larger printed cuboids, a lumped estimate did not reproduce the measured vertical temperature distribution. That result is a reminder that a mathematically consistent model can still be too simple for the quantity we want to know.</p>
+      <p>An analytical solution for an idealized geometry can help check a numerical implementation under matching conditions. It does not, by itself, validate a model of a real printer, a growing build, or a complex part. The numerical resolution, time step, boundary conditions, and material assumptions still need to be stated and checked.</p>
+      <aside class="article-note"><strong>What I learned:</strong> choose the simplest model that resolves the behavior needed for the decision. As the question changes from average cooling to a spatial gradient—or from a fixed shape to a growing build—the model may need to change too.</aside>
+      <p><strong>Code note:</strong> I have not located the MATLAB file from my original tutorial in the reviewed materials. This page explains the modeling idea; it does not reproduce the original discretization, boundary conditions, or program.</p>
+      <div class="article-source"><strong>Original post:</strong> <a href="https://koohpi.wixsite.com/koohpi3dprint/post/1d-transient-thermal-in-am-how-to-write-a-code-in-matlab-r-to-solve-the-pde-for-fourier-s-law" target="_blank" rel="noreferrer">1D transient thermal in AM: how to write a MATLAB code to solve Fourier’s-law PDE ↗</a>.<br><strong>Related post:</strong> <a href="https://koohpi.wixsite.com/koohpi3dprint/post/how-to-solve-a-1d-and-2d-transient-thermal-problem-in-3d-printing-technologies-like-fdm" target="_blank" rel="noreferrer">How to solve 1D and 2D transient thermal problems in FDM ↗</a>.<br><strong>Research source:</strong> Koohyar Pooladvand, <em>Multifunctional Testing Artifacts for Evaluation of 3D Printed Components by Fused Deposition Modeling</em>, Worcester Polytechnic Institute, 2019. <a href="https://digital.wpi.edu/concern/etds/z890rw57r?locale=en" target="_blank" rel="noreferrer">WPI dissertation record ↗</a>.</div>
+      <nav class="resource" aria-label="Related lessons"><a href="../">← Back to Learn</a><a href="../transient-thermal-1d-2d/">Next · When do we need 2D? ↗</a></nav>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Thermal science and additive manufacturing</span><div class="footerlinks"><a href="../../">Home</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../optics-precision-mechanics/">Course roadmap</a></div></footer>
+</body>
+</html>

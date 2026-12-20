@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Koohyar Pooladvand's note on modal analysis, plate theory, and optical measurement of 3D-printed materials.">
+  <title>Modal Analysis for Printed Parts — Koohyar Pooladvand</title><link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../../#work">Work</a><a href="../../experience/">Experience</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../ai-ml/">AI / ML</a><a href="../../robotics-sensing/">Robotics</a><a href="../../optical-metrology/">Optics</a><a href="../">Learn</a></div></nav></header>
+  <main class="article-wrap"><header class="article-head"><div class="eyebrow">Engineering note · vibration · metrology</div><h1>What can a vibration mode tell us about a printed part?</h1><p class="article-meta">Updated from my original Wix post, first published October 3, 2021.</p></header>
+    <article class="article-body">
+      <p>A thin plate can ring at frequencies that depend on its geometry, support conditions, density, and stiffness. That makes vibration a useful way to ask what a material is doing inside a part, especially when the material is not uniform in every direction.</p>
+      <h2>Make the test shape do useful work</h2>
+      <p>For a simple cantilever, plate theory gives a starting point for understanding how dimensions and elastic properties influence natural frequencies and mode shapes. If the material were isotropic, one set of simplifying assumptions might be enough. Fused-deposition parts are often direction-dependent, though, because print orientation and the bonding between deposited roads affect stiffness.</p>
+      <p>The testing artifact matters. Its geometry and boundary conditions should create modes that can be measured and interpreted. The ratio between selected frequencies can help separate material behavior from a simple scale change, but the interpretation depends on the model, the support, and the print structure.</p>
+      <h2>Measure the full field when one point is not enough</h2>
+      <p>A conventional point sensor reports motion at its measurement location. Full-field optical methods can capture a mode shape across the surface. In my research, digital holography and other optical techniques helped connect the vibration pattern to the response of the printed artifact.</p>
+      <p>That is a useful bridge between mechanical engineering and advanced metrology: the optical instrument does not simply make a picture. Its resolution, field of view, alignment, and measurement uncertainty determine which engineering conclusions are defensible.</p>
+      <aside class="article-note"><strong>What I took from it:</strong> design the specimen and the measurement together. A test is easier to interpret when the shape, support, and optical method were chosen for the same question.</aside>
+      <h2>Printed materials require more than an isotropic assumption</h2>
+      <p>Layered material can respond differently along different directions. A model that assumes one uniform stiffness may therefore miss important behavior. The original post discusses orthotropic descriptions and how porosity and bonding influence effective properties. Those details should be tied to the actual print strategy and validated against the experiment.</p>
+      <p>This way of thinking also applies to robot sensing: the measurement method, the physical structure, and the model belong in the same story.</p>
+      <div class="article-source">This is an updated explanatory note, not a verbatim copy. The original Wix article includes additional equations and figures: <a href="https://koohpi.wixsite.com/koohpi3dprint/post/modal-analysis-and-3d-printing-how-plate-theory-kirchhoff-love-helps-3d-printing" target="_blank" rel="noreferrer">Modal analysis and 3D printing: how plate theory helps ↗</a>.<br><a href="https://scholar.google.com/citations?hl=en&amp;user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Related research on Google Scholar ↗</a></div>
+      <a class="article-back" href="../">← Back to Learn</a>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Optical metrology and additive manufacturing</span><div class="footerlinks"><a href="../../">Home</a><a href="../../experience/">Experience</a><a href="../../optical-metrology/">Optics and metrology</a><a href="../../robotics-sensing/">Robotics and sensing</a><a href="../../#contact">Contact</a></div></footer>
+</body>
+</html>

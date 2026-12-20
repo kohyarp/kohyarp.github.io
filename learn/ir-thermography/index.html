@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <meta name="description" content="How Koohyar Pooladvand calibrated infrared thermography and measured ABS emissivity for FDM research, with the limits of the reported results.">
+  <title>Calibrating an IR Camera for FDM — Koohyar Pooladvand</title><link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../../#work">Work</a><a href="../../experience/">Experience</a><a href="../../additive-manufacturing/">Additive manufacturing</a><a href="../../optical-metrology/">Optics</a><a href="../">Learn</a></div></nav></header>
+  <main class="article-wrap">
+    <header class="article-head"><div class="eyebrow">Engineering note · infrared metrology · FDM</div><h1>When an infrared image looks like a temperature map</h1><p class="article-meta">A revised teaching note from my WPI research and 2021 thermography post.</p></header>
+    <article class="article-body">
+      <p>An infrared camera does not directly sense temperature. It detects radiation and estimates temperature from that signal. Emissivity, reflections, camera settings, viewing geometry, and the surrounding hot equipment affect the result. In my doctoral FDM research, I treated the camera calibration and the polymer surface as part of the measurement problem.</p>
+      <h2>Build a reference, then characterize the material</h2>
+      <p>I calibrated the infrared camera against a blackbody reference and used a type-T thermocouple as a contact-temperature reference. The source records describe a working temperature envelope of approximately 25–350 °C across the calibration work; that range does not mean one calibration run covered every temperature in the interval.</p>
+      <p>We then measured nine thin ABS washers: three each in blue, red, and white. Across the samples, the room-temperature emissivity estimates were about 0.89–0.92, and emissivity declined as the washers heated. White ABS was lower, while blue and red were similar. That is why a single emissivity input cannot be assumed to represent all colors and temperatures equally well.</p>
+      <h2>Apply the correction to a printed part</h2>
+      <p>I applied material-specific emissivity relationships to infrared measurements of printed cuboids with 3, 7, and 11 mm cross-sections, then compared corrected readings with thermal-model estimates. Under the studied conditions, the correction brought the measurements into closer agreement with the model estimates at elevated temperatures.</p>
+      <figure class="lesson-figure"><img src="../../assets/am-thermal-model.jpg" alt="Thermal images, model views, and experimental-to-model temperature comparisons from FDM research"><figcaption>Thermal images and model-to-measurement comparisons from my FDM work. The result is tied to its specimen geometry and measurement conditions.</figcaption></figure>
+      <p>The dissertation reports readout differences of up to about 15% near 240 °C in the studied setup. Reflected radiation from the hotter extruder may influence the hottest observed region. That reported difference is not a universal correction factor; emissivity, reflections, camera geometry, and the target surface all remain part of the interpretation.</p>
+      <h2>What the measurement taught me</h2>
+      <p>Thermography is a measurement system, not an automatic temperature truth machine. Calibrate the camera, characterize the material under relevant conditions, record the geometry and environment, then compare with another measurement or a model whose assumptions are visible.</p>
+      <p>The model also has limits. A lumped-capacity estimate may capture an average cooling trend but miss a spatial temperature gradient in a larger part. If the engineering question depends on that gradient, the model and measurement must resolve it.</p>
+      <aside class="article-note"><strong>What I learned:</strong> calibration is part of the experiment. When camera data and model predictions disagree, first examine what each one actually measured and assumed.</aside>
+      <div class="article-source"><strong>Original post:</strong> <a href="https://koohpi.wixsite.com/koohpi3dprint/post/principle-of-thermography-and-ir-imaging-in-am-how-to-calibrate-an-ir-camera-and-selected-material" target="_blank" rel="noreferrer">Principle of thermography and IR imaging in AM: how to calibrate an IR camera and select material ↗</a>.<br><strong>Research source:</strong> Koohyar Pooladvand, <em>Multifunctional Testing Artifacts for Evaluation of 3D Printed Components by Fused Deposition Modeling</em>, Worcester Polytechnic Institute, 2019, printed pp. 97–99 and 115–120; Figs. 29, 31–32; Tables 11–12. <a href="https://digital.wpi.edu/concern/etds/z890rw57r?locale=en" target="_blank" rel="noreferrer">WPI dissertation record ↗</a>.<br><strong>Scope:</strong> the numeric values above describe the specimens and setup in the cited research. They are not camera specifications or universal ABS properties.</div>
+      <a class="article-back" href="../">← Back to Learn</a>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Thermal science and optical metrology</span><div class="footerlinks"><a href="../../">Home</a><a href="../../optical-metrology/">Optical metrology</a><a href="../../#contact">Contact</a></div></footer>
+</body>
+</html>
