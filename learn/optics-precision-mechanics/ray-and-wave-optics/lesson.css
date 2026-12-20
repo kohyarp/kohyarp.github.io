@@ -1,0 +1,59 @@
+.slit-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 0 0 18px;
+}
+
+.slit-controls label {
+  font-weight: 750;
+}
+
+.slit-controls select {
+  border: 1px solid #8d9bb1;
+  border-radius: 8px;
+  padding: 7px 10px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+.slit-controls output {
+  color: #45536a;
+  font-size: 14px;
+}
+
+.slit-plots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.slit-plots > div {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+  background: #f7f9fe;
+}
+
+.slit-plots h3 {
+  margin: 2px 0 4px 8px;
+  font-size: 15px;
+}
+
+.slit-plots canvas {
+  display: block;
+  width: 100%;
+  height: 174px;
+}
+
+.slit-figure [hidden] {
+  display: none;
+}
+
+@media (max-width: 650px) {
+  .slit-plots {
+    grid-template-columns: 1fr;
+  }
+}

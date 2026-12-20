@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A short visual lesson on when to use ray optics and when to use wave optics, with an interactive single-slit example.">
+  <title>Ray Optics and Wave Optics — Koohyar Pooladvand</title>
+  <link rel="stylesheet" href="../../../assets/topic.css">
+  <link rel="stylesheet" href="lesson.css">
+  <script src="diffraction.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a class="brand" href="../../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a>
+      <div class="navlinks"><a href="../../">Learn</a><a href="../">Course</a></div>
+    </nav>
+  </header>
+  <main class="article-wrap">
+    <header class="article-head">
+      <div class="eyebrow">Week 2 · Optics foundations · 4 min</div>
+      <h1>Ray optics and wave optics</h1>
+      <p class="article-meta">Koohyar Pooladvand</p>
+    </header>
+    <article class="article-body">
+      <p class="lesson-lede">Where will the light go after a mirror turns it? How wide will a spot be after light passes through a tiny opening? The first question calls for rays. The second can depend on waves.</p>
+
+      <h2>Choose the model for what you want to predict</h2>
+      <p><strong>Ray optics</strong> tracks the direction of light. When diffraction is small on the scale you care about, use rays to aim a beam, position a lens, or check whether a mount blocks the view.</p>
+      <p><strong>Wave optics</strong> tracks how fields add, including their phase. When different parts of a wave reach the same point, they can reinforce or cancel. That lets us predict the bright center and dark fringes produced by a slit.</p>
+
+      <figure class="lesson-figure slit-figure">
+        <div class="slit-controls" hidden>
+          <label for="slit-width">Slit width</label>
+          <select id="slit-width">
+            <option value="100">100 µm</option>
+            <option value="50">50 µm</option>
+          </select>
+          <output id="first-minimum" for="slit-width" aria-live="polite"></output>
+        </div>
+        <div class="slit-plots" hidden>
+          <div><h3>Ray prediction</h3><canvas id="ray-plot" role="img" aria-label="Ideal ray prediction: straight rays illuminate only the narrow projection of the slit."></canvas></div>
+          <div><h3>Wave prediction</h3><canvas id="wave-plot" role="img" aria-label="Wave prediction: a wide central peak and dimmer side peaks."></canvas></div>
+        </div>
+        <figcaption>Ideal straight rays and far-field diffraction on the same screen scale. Each intensity trace is normalized to its own peak. The model compares the shapes of the patterns.</figcaption>
+        <noscript><p>With 550 nm light and a screen 1 m away, the first dark fringe is 5.5 mm from the center for a 100 µm slit and 11 mm away for a 50 µm slit.</p></noscript>
+      </figure>
+
+      <h2>Try narrowing the slit</h2>
+      <p>For 550 nm light and a screen 1 m away, halving the slit width from 100 µm to 50 µm moves each first dark fringe from about <strong>5.5 mm</strong> to <strong>11 mm</strong> from the center. The bright central band doubles in width. You can see why from <em>a sin θ = λ</em>: with a smaller slit width <em>a</em>, the angle <em>θ</em> to the first minimum has to grow.</p>
+      <aside class="article-note"><strong>At the bench:</strong> start with rays to see where the beam lands. Include waves when spot width, fringes, or the smallest detail you can resolve will affect the measurement.</aside>
+      <section class="lesson-sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Further reading</h2>
+        <ul>
+          <li><a href="https://ocw.mit.edu/courses/2-71-optics-spring-2014/pages/syllabus/">MIT OpenCourseWare · Optics 2.71</a></li>
+          <li><a href="https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction">OpenStax · Single-slit diffraction</a></li>
+          <li><a href="https://openstax.org/books/university-physics-volume-3/pages/4-2-intensity-in-single-slit-diffraction">OpenStax · Single-slit intensity profile</a></li>
+        </ul>
+      </section>
+      <nav class="resource" aria-label="Lesson navigation">
+        <a href="../what-is-light/">← Week 1 · What is light?</a>
+        <a href="../#week-02">Course roadmap</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap footer"><span>Koohyar Pooladvand · Optics, additive manufacturing, and precision mechanics</span></footer>
+</body>
+</html>
