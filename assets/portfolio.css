@@ -22,6 +22,7 @@ img{max-width:100%;height:auto}
 main .page{padding:0 0 56px}
 .sheet{margin:0;padding:0;border:0}
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.72fr);gap:34px;align-items:center;padding:48px 0;border-bottom:1px solid var(--line)}
+.row.copy-only{grid-template-columns:minmax(0,740px)}
 .row:last-child{border-bottom:0}
 .text{min-width:0}
 h1,h2,h3,p{margin-top:0}
