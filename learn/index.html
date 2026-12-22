@@ -3,34 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Short, illustrated engineering lessons by Koohyar Pooladvand, from optics and precision mechanics to additive manufacturing and measurement.">
-  <title>Learn with Koohyar — Engineering Lessons and Notes</title>
-  <link rel="stylesheet" href="../assets/topic.css">
+  <meta name="theme-color" content="#f4f6fb">
+  <meta name="description" content="Short engineering lessons with examples you can try, from robot sensing to optics, heat transfer, and 3D printing.">
+  <title>Engineering Lessons and Notes — Koohyar Pooladvand</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://kohyarp.github.io/learn/">
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="sensor-drift.css">
+  <script type="module" src="sensor-drift.js"></script>
 </head>
 <body>
-  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation"><a class="brand" href="../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a><div class="navlinks"><a href="../work/">Work</a><a href="../experience/">Experience</a><a href="../additive-manufacturing/">Additive manufacturing</a><a href="../ai-ml/">AI / ML</a><a href="../robotics-sensing/">Robotics</a><a href="../optical-metrology/">Optics</a><a href="../#about">About</a></div></nav></header>
-  <main>
-    <section class="hero wrap"><div><h1>Engineering lessons</h1><p class="lede">Short lessons on optics, heat transfer, 3D printing, and precision mechanics. Many grew out of the experiments and models I used at WPI.</p></div><aside class="hero-card"><div class="eyebrow">Weekly course</div><h2>Optics and precision mechanics</h2><p>The course starts with light and lenses, then moves into interferometry, optical measurements, manufacturing, and mechanical design.</p><p style="margin-top:22px"><a class="source-link" href="optics-precision-mechanics/">Browse the 52-week course ↗</a></p></aside></section>
-    <section class="section wrap"><div class="section-head"><div><h2>Featured lessons</h2></div></div><div class="cards">
-      <article class="card"><div class="label">52-week course · optics + AM + mechanics</div><h3>How does light help us understand a made part?</h3><p>Follow the connection between optical physics, additive processes, thermal history, mechanical response, and measurement.</p><p style="margin-top:16px"><a class="source-link" href="optics-precision-mechanics/">Explore the course ↗</a></p></article>
-      <article class="card"><div class="label">Lesson 1 · foundations</div><h3>What are wavelength, frequency, and phase?</h3><p>Start with the language that explains refraction, interference, and optical measurement.</p><p style="margin-top:16px"><a class="source-link" href="optics-precision-mechanics/what-is-light/">Read the first lesson ↗</a></p></article>
-    </div></section>
-    <section class="section wrap"><div class="section-head"><div><h2>Notes from my 3D printing blog</h2></div><p>Revised lessons on thermal modeling, optical measurement, and testing printed parts. Each links to the original post.</p></div><div class="cards">
-      <article class="card"><div class="label">Modeling · FDM</div><h3>How can a finite-element model follow a print as it grows?</h3><p>Layer activation, heat transfer, material response, and the build-plate interface in a process model.</p><p style="margin-top:16px"><a class="source-link" href="fem-for-fdm/">Read the note ↗</a></p></article>
-      <article class="card"><div class="label">Vibration · optical measurement</div><h3>What can a vibration mode tell us about a printed part?</h3><p>Using plate behavior and full-field measurements to reason about material properties and print direction.</p><p style="margin-top:16px"><a class="source-link" href="modal-analysis/">Read the note ↗</a></p></article>
-      <article class="card"><div class="label">Optical NDT · shearography</div><h3>What does shearography measure?</h3><p>Understand speckle shearing, displacement gradients, phase processing, and what the method can support in qualification.</p><p style="margin-top:16px"><a class="source-link" href="shearography/">Read the revised lesson ↗</a></p></article>
-      <article class="card"><div class="label">Thermal science · FDM</div><h3>How long does a printed bead stay warm enough to bond?</h3><p>Use a 1D cooling model to explore sensitivity, then see where the assumptions need measurement and a more detailed model.</p><p style="margin-top:16px"><a class="source-link" href="thermal-sensitivity/">Read the revised lesson ↗</a></p></article>
-      <article class="card"><div class="label">Infrared metrology · FDM</div><h3>When does an IR image become a temperature measurement?</h3><p>Blackbody calibration, ABS emissivity, and model comparison show why the camera settings and surface matter.</p><p style="margin-top:16px"><a class="source-link" href="ir-thermography/">Read the revised lesson ↗</a></p></article>
-      <article class="card"><div class="label">Transient heat transfer · FDM</div><h3>How does a 1D model track temperature over time?</h3><p>A conceptual introduction to Fourier conduction and finite differences, with the missing original MATLAB file clearly identified.</p><p style="margin-top:16px"><a class="source-link" href="transient-thermal/">Read the revised lesson ↗</a></p></article>
-      <article class="card"><div class="label">Thermal modeling · FDM</div><h3>When does a 3D print need a 2D thermal model?</h3><p>Work through a cooling example and see when to use a cross-section or an axisymmetric model.</p><p style="margin-top:16px"><a class="source-link" href="transient-thermal-1d-2d/">Read the lesson ↗</a></p></article>
-      <article class="card"><div class="label">Convection · thermal modeling</div><h3>Where does the convection number belong?</h3><p>Compare dissertation estimates across filament-like scales and keep the geometry and airflow conditions attached.</p><p style="margin-top:16px"><a class="source-link" href="convection-across-scales/">Read the revised lesson ↗</a></p></article>
-      <article class="card"><div class="label">Process understanding · test artifacts</div><h3>Why use a cantilever to compare print conditions?</h3><p>Connect measured vibration with a model-derived modulus, and see why six beams are a focused comparison rather than a full process map.</p><p style="margin-top:16px"><a class="source-link" href="cantilever-process-map/">Read the revised lesson ↗</a></p></article>
-      <article class="card"><div class="label">Residual stress · thin parts</div><h3>What does the model show—and what does it not?</h3><p>Separate predicted stress from direct measurement, then compare method families and their trade-offs.</p><p style="margin-top:16px"><a class="source-link" href="residual-stress/">Read the revised lesson ↗</a></p></article>
-      <article class="card"><div class="label">Process guide</div><h3>How do additive methods differ?</h3><p>A visual overview of process families, with links into the research and technical notes.</p><p style="margin-top:16px"><a class="source-link" href="../additive-manufacturing/methods/">Open the process guide ↗</a></p></article>
-    </div></section>
-    <section class="dark"><div class="wrap"><div class="eyebrow">Keep learning</div><h2>Have a question from your own project?</h2><p>If you’re working through a design, model, or measurement problem, you can email me a topic suggestion.</p><div class="resource"><a href="mailto:kpooladvand@wpi.edu?subject=Engineering%20question">Suggest a topic ↗</a><a href="https://www.youtube.com/@kohyarpooladvand" target="_blank" rel="noreferrer">Watch the experiments ↗</a><a href="https://scholar.google.com/citations?hl=en&amp;user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Google Scholar ↗</a></div></div></section>
-  </main>
-  <footer class="wrap footer"><span>Koohyar Pooladvand · Engineering notes</span><div class="footerlinks"><a href="../">Home</a><a href="../#contact">Contact</a></div></footer>
+  <header class="top"><div class="page topin">
+    <a class="brand" href="../">Koohyar Pooladvand</a>
+    <nav aria-label="Main"><a href="../work/">Work</a><a href="../topics/">Topics</a><a href="./" aria-current="page">Learn</a><a href="../publications/">Papers</a><a href="../about/">About</a><a href="../experience/">CV</a></nav>
+  </div></header>
+  <main><div class="page"><div class="sheet">
+    <header class="learn-intro">
+      <h1>Engineering lessons</h1>
+      <p class="lede">Short lessons on sensors, optics, heat transfer, and how parts are made.</p>
+    </header>
+    <section class="section drift-lesson" id="sensor-drift" aria-labelledby="drift-title">
+      <h2 id="drift-title">Why does a force sensor drift as it warms up?</h2>
+      <p>A strain-gauge sensor estimates force from tiny changes in electrical resistance. Temperature can change that resistance even at the same load. Keep the load at 10 N and raise the temperature. Watch what the sensor reports, then turn on the correction.</p>
+      <div class="drift-demo">
+        <div class="drift-controls" hidden>
+          <div class="drift-control-label">
+            <label for="drift-temperature">Sensor temperature</label>
+            <span id="temperature-value">30 °C</span>
+          </div>
+          <input type="range" id="drift-temperature" min="20" max="50" step="1" value="30" aria-describedby="drift-assumption">
+          <label class="drift-toggle"><input type="checkbox" id="drift-correction"> Apply the example correction</label>
+        </div>
+        <div class="drift-readings">
+          <div class="drift-reading">Applied force<strong>10.00 N</strong><meter min="0" max="12" value="10" aria-hidden="true"></meter></div>
+          <div class="drift-reading">Sensor reading<strong><output id="sensor-reading" for="drift-temperature drift-correction">10.50 N</output></strong><meter id="sensor-reading-meter" min="0" max="12" value="10.5" aria-hidden="true"></meter></div>
+        </div>
+        <p class="drift-note" id="drift-assumption">Illustrative model. The reading shifts by 0.05 N per °C above 20 °C. Both bars use the same scale.</p>
+        <noscript><p class="drift-note">This snapshot shows 30 °C. At 50 °C the model would show 11.50 N. Subtracting the example offset gives 10.00 N.</p></noscript>
+      </div>
+      <p>The correction works here because it subtracts the same offset the model added. On a real sensor, check the reading at a known load during both heating and cooling. A correction may work at one temperature or warm-up rate and miss at another.</p>
+      <p><a href="../writing/thermal-drift/">Read the note on testing a drift correction ↗</a> · <a href="https://www.hbkworld.com/en/knowledge/resource-center/articles/force-glossary">HBK’s explanation of temperature effects ↗</a></p>
+    </section>
+    <section class="section" aria-labelledby="lessons-title">
+      <div class="section-head"><div><h2 id="lessons-title">Try another question</h2></div></div>
+      <div class="cards">
+        <a class="card" href="optics-precision-mechanics/what-is-light/"><span class="label">Optics</span><span class="arrow">↗</span><h3>What are wavelength, frequency, and phase?</h3><p>Start here to see how light behaves before it reaches an instrument.</p></a>
+        <a class="card" href="transient-thermal-1d-2d/"><span class="label">Heat transfer</span><span class="arrow">↗</span><h3>When does a print need a 2D thermal model?</h3><p>Compare two cooling models and see what changes when heat can leave in a second direction.</p></a>
+        <a class="card" href="fem-for-fdm/"><span class="label">Finite elements</span><span class="arrow">↗</span><h3>How do you model a part while it is being printed?</h3><p>Activate elements as material is deposited, then use the temperature history to predict deformation.</p></a>
+      </div>
+      <p class="actions"><a class="button primary" href="optics-precision-mechanics/">Browse the 52-week optics and precision mechanics course ↗</a></p>
+    </section>
+    <section class="row copy-only" aria-labelledby="notes-title">
+      <div class="text">
+        <h2 id="notes-title">More notes from my 3D printing blog</h2>
+        <details class="lesson-index">
+          <summary>Cooling and thermal models</summary>
+          <ul>
+            <li><a href="thermal-sensitivity/">How long does a printed bead stay warm enough to bond?</a></li>
+            <li><a href="transient-thermal/">How do you calculate temperature as it changes over time?</a></li>
+            <li><a href="convection-across-scales/">How does convection change with part size?</a></li>
+          </ul>
+        </details>
+        <details class="lesson-index">
+          <summary>Experiments and optical measurement</summary>
+          <ul>
+            <li><a href="ir-thermography/">How do you calibrate an IR camera for a printed part?</a></li>
+            <li><a href="modal-analysis/">What can vibration tell you about a printed plate?</a></li>
+            <li><a href="cantilever-process-map/">Why compare print settings with a cantilever?</a></li>
+            <li><a href="shearography/">What does shearography measure?</a></li>
+            <li><a href="residual-stress/">What can you measure about residual stress?</a></li>
+          </ul>
+        </details>
+        <p><a href="../additive-manufacturing/methods/">Compare additive manufacturing methods ↗</a></p>
+      </div>
+    </section>
+  </div></div></main>
+  <footer class="foot"><div class="page"><p>Koohyar Pooladvand · <a href="mailto:kpooladvand@wpi.edu?subject=Engineering%20question">Suggest a lesson topic</a> · <a href="https://www.youtube.com/@kohyarpooladvand">Watch the experiments</a> · <a href="../publications/">Research papers</a></p></div></footer>
 </body>
 </html>
