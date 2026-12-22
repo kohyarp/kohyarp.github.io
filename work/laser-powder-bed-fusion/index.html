@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Koohyar Pooladvand’s laser powder bed fusion modeling work at United Technologies Research Center, with an interactive example on energy per scan length.">
+  <title>Modeling laser powder bed fusion — Koohyar Pooladvand</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://kohyarp.github.io/work/laser-powder-bed-fusion/">
+  <link rel="stylesheet" href="../../assets/portfolio.css">
+  <link rel="stylesheet" href="scan.css">
+  <script type="module" src="scan.js"></script>
+</head>
+<body>
+  <header class="top"><div class="page topin">
+    <a class="brand" href="../../">Koohyar Pooladvand</a>
+    <nav aria-label="Main"><a href="../" aria-current="page">Work</a><a href="../../topics/">Topics</a><a href="../../learn/">Learn</a><a href="../../publications/">Papers</a><a href="../../about/">About</a><a href="../../experience/">CV</a></nav>
+  </div></header>
+  <main><div class="page"><div class="sheet">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">United Technologies Research Center · 2019</p>
+        <h1>Modeling laser powder bed fusion</h1>
+        <p class="lede">At UTRC, I helped develop a Flow-3D workflow for modeling what happens as a laser moves along a single track. Our team studied melt-pool behavior and compared predicted track cross-sections with experimental measurements.</p>
+        <div class="actions"><a class="button primary" href="#scan-speed">Try the scan demo ↓</a><a class="button" href="../../additive-manufacturing/">Additive manufacturing ↗</a></div>
+      </div>
+      <figure class="story-figure scan-poster">
+        <img src="../../assets/img/lpbf-line-energy.png" width="1000" height="620" alt="Illustrative tracks comparing 0.50 and 0.25 joules per millimeter at the same laser power">
+        <figcaption>An original diagram showing how scan speed changes incident energy per unit length.</figcaption>
+      </figure>
+    </header>
+    <section class="section" aria-labelledby="modeling-title">
+      <div class="section-head"><div><h2 id="modeling-title">From a single track to a model we could check</h2></div></div>
+      <div class="cards">
+        <article class="card"><span class="label">Flow-3D</span><h3>Follow the melt pool</h3><p>I worked with the team on a CFD model for a single laser pass. We used it to study the shape of the molten region and how heat moves around the track.</p></article>
+        <article class="card"><span class="label">Sensitivity analysis</span><h3>Change the mesh and inputs</h3><p>We varied numerical settings and physical inputs to see which choices changed the predicted melt-pool dimensions.</p></article>
+        <article class="card"><span class="label">Experimental comparison</span><h3>Compare track cross-sections</h3><p>We compared calculated widths and depths with experimental sections.</p></article>
+      </div>
+      <p class="callout">Powder spreading raises a different question. A discrete element model can track how individual grains move and pack before the laser pass. The melt-pool model focuses on heat transfer and the flow of liquid metal.</p>
+    </section>
+    <section class="section scan-section" id="scan-speed" aria-labelledby="scan-title">
+      <div class="section-head"><div><h2 id="scan-title">What changes when the laser moves faster?</h2></div></div>
+      <p>Hold power at 200 W and compare two passes. A faster pass delivers less incident energy per millimeter of track. Try doubling the speed from 400 to 800 mm/s.</p>
+      <div class="scan-demo">
+        <div class="scan-track-label"><strong>Reference pass</strong><span>400 mm/s · 0.50 J/mm</span></div>
+        <div class="scan-track" aria-hidden="true"></div>
+        <div class="scan-track-label"><strong>Your pass</strong><output id="scan-result" for="scan-speed-slider">800 mm/s · 0.25 J/mm</output></div>
+        <div class="scan-track scan-track-adjusted" aria-hidden="true"></div>
+        <div class="scan-controls" hidden>
+          <label for="scan-speed-slider">Scan speed (mm/s)</label>
+          <input id="scan-speed-slider" type="range" min="200" max="1000" step="50" value="800">
+        </div>
+        <p class="scan-caption">Brighter bands represent more incident energy per unit length on the same scale. The example uses <strong>power ÷ speed</strong>. Predicting temperature, melt depth or track width also requires a material and heat-transfer model.</p>
+      </div>
+    </section>
+    <section class="row copy-only">
+      <div class="text">
+        <h2>Related modeling work</h2>
+        <p>In my WPI research, I modeled a different heat source and material. I followed the temperature history of a polymer print as new layers were added, then used that history to study deformation.</p>
+        <p><a href="../fdm-thermal-model/#finite-element-model">See the WPI finite-element model ↗</a> · <a href="../../learn/fem-for-fdm/">Read the layer-activation lesson ↗</a></p>
+        <h3>Further reading</h3>
+        <p><a href="https://www.nist.gov/additive-manufacturing/research-areas/technologies/powder-bed-fusion">NIST · Powder bed fusion</a> · <a href="https://www.nist.gov/publications/measurement-melt-pool-length-during-single-scan-tracks-commercial-laser-powder-bed">Heigel and Lane · Measuring melt-pool length in single tracks</a></p>
+      </div>
+    </section>
+  </div></div></main>
+  <footer class="foot"><div class="page"><p>Koohyar Pooladvand · <a href="../">Selected projects</a> · <a href="mailto:kpooladvand@wpi.edu">Email</a></p></div></footer>
+</body>
+</html>

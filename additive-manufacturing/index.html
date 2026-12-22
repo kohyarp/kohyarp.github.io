@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f6fb">
-  <meta name="description" content="WPI research on FDM thermomechanics, optical measurement, and test-artifact design, connected to thermal-science learning notes.">
+  <meta name="description" content="Koohyar Pooladvand’s laser powder bed fusion modeling at UTRC and finite-element, heat transfer, and optical measurement research at WPI.">
   <title>Additive Manufacturing and Thermal Science — Koohyar Pooladvand</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://kohyarp.github.io/additive-manufacturing/">
   <meta property="og:site_name" content="Koohyar Pooladvand">
   <meta property="og:title" content="Additive Manufacturing and Thermal Science — Koohyar Pooladvand">
-  <meta property="og:description" content="WPI research on FDM thermomechanics, optical measurement, and test-artifact design, connected to thermal-science learning notes.">
+  <meta property="og:description" content="Koohyar Pooladvand’s laser powder bed fusion modeling at UTRC and finite-element, heat transfer, and optical measurement research at WPI.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kohyarp.github.io/additive-manufacturing/">
   <meta name="twitter:card" content="summary_large_image">
@@ -22,14 +22,32 @@
     <nav aria-label="Main"><a href="../work/">Work</a><a href="../topics/" aria-current="page">Topics</a><a href="../learn/">Learn</a><a href="../publications/">Papers</a><a href="../about/">About</a><a href="../experience/">CV</a></nav>
   </div></header>
   <main><div class="page"><div class="sheet">
-<div class="row copy-only"><div class="text"><h1>Additive manufacturing and thermal science</h1><p class="sub">At WPI I studied how printing conditions affect temperature, deformation, and vibration in parts made with fused deposition modeling (FDM).</p><p>I designed test specimens for different measurements. I used an infrared camera to track cooling, measured vibration optically, and compared the results with thermal and structural models.</p></div></div>
-<div class="section"><div class="section-head"><div><h2>Experiments and models</h2></div></div><div class="project-grid" id="projects">
+<section class="hero">
+  <div>
+    <p class="kicker">Heat transfer · CFD · Finite-element analysis</p>
+    <h1>Additive manufacturing</h1>
+    <p class="lede">At UTRC, I modeled how a laser forms a melt track in metal powder bed fusion. At WPI, I modeled how a polymer print heats up, cools, and deforms as material is added.</p>
+    <div class="actions"><a class="button primary" href="../work/laser-powder-bed-fusion/">Laser powder bed fusion ↗</a><a class="button" href="../work/fdm-thermal-model/#finite-element-model">Finite-element modeling ↗</a></div>
+  </div>
+  <figure class="story-figure">
+    <img src="../assets/img/fem-cantilever.jpg" width="1138" height="833" alt="Finite-element prediction of displacement across a printed cantilever">
+    <figcaption>Predicted displacement of a printed cantilever from my WPI finite-element model.</figcaption>
+  </figure>
+</section>
+<div class="section" id="modeling">
+  <div class="section-head"><div><h2>Metal and polymer printing</h2></div></div>
+  <div class="project-grid">
+    <article class="project"><img src="../assets/img/lpbf-line-energy.png" width="1000" height="620" alt="Two illustrative laser scan tracks showing different energy per millimeter at the same power" style="object-fit:contain;background:#0d172a"><div class="project-copy"><span class="project-meta">UTRC · Metal printing · CFD</span><h3>Modeling laser powder bed fusion</h3><p>I helped develop a Flow-3D workflow at United Technologies Research Center to study melt-pool behavior and compare predicted track cross-sections with experiments. <a href="../work/laser-powder-bed-fusion/">See the project and try the scan demo ↗</a></p></div></article>
+    <article class="project"><img src="../assets/img/fem-cantilever.jpg" width="1138" height="833" alt="Finite-element displacement field for a modeled printed cantilever" style="object-fit:contain"><div class="project-copy"><span class="project-meta">WPI · Polymer printing · Finite elements</span><h3>Modeling a print as it grows</h3><p>My 3D finite-element model activates material as the nozzle lays it down. The thermal history drives the prediction of how the cantilever deforms. <a href="../work/fdm-thermal-model/#finite-element-model">See how the model works ↗</a></p></div></article>
+    <article class="project"><img src="../assets/am-thermal-model.jpg" width="761" height="1503" alt="Infrared measurements beside thermal simulations from FDM research"><div class="project-copy"><span class="project-meta">WPI · Heat transfer · Thermography</span><h3>Measuring how a print cools</h3><p>I calibrated an infrared camera, measured how ABS emissivity changes with temperature, and compared readings from the printer with thermal predictions. <a href="../work/fdm-thermal-model/">See the measurements ↗</a></p></div></article>
+  </div>
+</div>
+<div class="section"><div class="section-head"><div><h2>Experiments on printed parts</h2></div></div><div class="project-grid" id="projects">
 <article class="project"><img src="../assets/img/printed-specimens.jpg" width="1400" height="1050" alt="Printed specimens set beside rulers for scale"><div class="project-copy"><span class="project-meta">Design and test</span><h3>Testing artifacts</h3><p>Why I began with simple cantilevers and later explored a thin/thick geometry. <a href="../work/fdm-test-artifacts/#design">Read the design story</a></p></div></article>
 <article class="project"><img src="../assets/img/modal-measured-vs-simulated.jpg" width="1211" height="991" alt="Measured vibration mode patterns beside finite-element mode shapes"><div class="project-copy"><span class="project-meta">Dynamics and measurement</span><h3>Six cantilevers</h3><p>First-bending frequencies, recovered modulus, and a bounded comparison of print orientation and speed category. <a href="../work/fdm-test-artifacts/#results">See the six-beam evidence</a></p></div></article>
-<article class="project"><img src="../assets/am-thermal-model.jpg" width="761" height="1503" alt="Thermal images and model comparisons from FDM research"><div class="project-copy"><span class="project-meta">Thermal modeling</span><h3>From temperature to model choice</h3><p>IR calibration, thermal-model limits, convection estimates, and layer activation. <a href="../work/fdm-thermal-model/">Read the calibration and modeling story</a> · <a href="../learn/ir-thermography/">Open the IR calibration lesson</a></p></div></article>
 <article class="project"><img src="../assets/img/dic-system.jpg" width="533" height="390" alt="High-speed optical measurement setup with camera, projector, computer, and sample"><div class="project-copy"><span class="project-meta">Dynamic testing</span><h3>Hitting a printed plate</h3><p>High-speed digital image correlation tracked the surface response through an impact event. <a href="../work/fdm-impact-dic/">See the measurement setup and evidence</a></p></div></article>
 </div></div>
-<div class="row copy-only"><div class="text"><h2 id="papers">Research papers and lessons</h2><p>The papers cover specimen design and measurement. The lessons walk through the heat transfer and finite-element methods in more detail.</p><p><a href="../publications/#additive">Related publications ↗</a> · <a href="../learn/">Technical lessons ↗</a></p></div></div>
+<div class="row copy-only"><div class="text"><h2 id="papers">Modeling lessons and papers</h2><p><a href="../learn/fem-for-fdm/">Adding layers in a finite-element model ↗</a> · <a href="../learn/transient-thermal-1d-2d/">Choosing a 1D or 2D thermal model ↗</a> · <a href="../learn/ir-thermography/">Calibrating an IR camera ↗</a> · <a href="../publications/#additive">Research papers ↗</a></p></div></div>
 <div class="row" id="watch"><div class="text"><h2>Explore the methods</h2><p><a href="methods/">Compare additive manufacturing methods ↗</a> · <a href="../learn/transient-thermal-1d-2d/">Read the 1D and 2D thermal lesson ↗</a> · <a href="https://www.youtube.com/@kohyarpooladvand">Watch the experiments ↗</a></p></div><div></div></div>
 
   </div></div></main>

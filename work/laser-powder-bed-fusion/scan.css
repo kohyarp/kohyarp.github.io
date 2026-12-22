@@ -1,0 +1,73 @@
+.scan-poster {
+  background: #0d172a;
+  border-color: #243652;
+}
+
+.scan-poster figcaption {
+  color: #d2def1;
+}
+
+.scan-section {
+  scroll-margin-top: 100px;
+}
+
+.scan-section > p, .scan-demo {
+  max-width: 740px;
+}
+
+.scan-demo {
+  padding: clamp(15px, 4vw, 28px);
+  border-radius: var(--radius);
+  background: #0d172a;
+  color: #f0f5ff;
+}
+
+.scan-track-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3px 16px;
+  margin-bottom: 6px;
+}
+
+.scan-track {
+  position: relative;
+  height: 44px;
+  margin-bottom: 18px;
+  overflow: hidden;
+  border: 1px solid #38475f;
+  border-radius: 8px;
+  background: #15213a;
+}
+
+.scan-track::before {
+  position: absolute;
+  inset: 0 4%;
+  content: "";
+  opacity: .5;
+  background: radial-gradient(ellipse at center, #fff3be 2%, #ffc258 22%, #ef7952 38%, #7f386e 58%, transparent 72%);
+}
+
+.scan-track-adjusted::before {
+  opacity: var(--scan-fraction, .25);
+}
+
+.scan-controls:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.scan-controls input {
+  flex: 1 1 180px;
+  max-width: 100%;
+  accent-color: #ffc258;
+}
+
+.scan-caption {
+  margin: 14px 0 0;
+  color: #d2def1;
+  font-size: .9rem;
+}
