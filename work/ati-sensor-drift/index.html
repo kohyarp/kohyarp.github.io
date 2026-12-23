@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fb">
+  <meta name="description" content="Koohyar Pooladvand’s work on thermal drift in robot force and torque sensors at ATI / Novanta.">
+  <title>Measuring and correcting force sensor drift — Koohyar Pooladvand</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://kohyarp.github.io/work/ati-sensor-drift/">
+  <link rel="stylesheet" href="../../assets/portfolio.css">
+</head>
+<body>
+  <header class="top"><div class="page topin">
+    <a class="brand" href="../../">Koohyar Pooladvand</a>
+    <nav aria-label="Main"><a href="../" aria-current="page">Work</a><a href="../../topics/">Topics</a><a href="../../learn/">Learn</a><a href="../../publications/">Papers</a><a href="../../about/">About</a><a href="../../experience/">CV</a></nav>
+  </div></header>
+  <main><div class="page"><div class="sheet">
+    <header class="row">
+      <div class="text">
+        <p class="eyebrow">ATI / Novanta · Robot force and torque sensing</p>
+        <h1>Thermal drift in robot force sensors</h1>
+        <p class="sub">A force sensor can report a changing load while the applied load stays fixed. I developed a correction model to estimate the temperature-related shift in the reading.</p>
+      </div>
+      <aside class="note">
+        <strong>18% less sensor drift in testing</strong>
+        <p>The correction handled temperatures from −20 °C to 50 °C and temperature changes up to 5 °C/min.</p>
+      </aside>
+    </header>
+    <section class="row copy-only" aria-labelledby="contribution">
+      <div class="text">
+        <h2 id="contribution">What I did</h2>
+        <p>I developed a correction model that accounts for how heat moves through the sensor. It uses the sensor’s thermal response to predict the shift in its force and torque readings. Subtracting that predicted shift brings the reading closer to the applied load.</p>
+      </div>
+    </section>
+    <section class="row copy-only" aria-labelledby="testing">
+      <div class="text">
+        <h2 id="testing">How we tested it</h2>
+        <p>We compared the corrected reading with the uncorrected reading on warm-up runs held out from model fitting. I checked the channels separately so an improvement in one force or torque reading couldn’t hide a larger error in another.</p>
+      </div>
+    </section>
+    <section class="row copy-only" aria-labelledby="validation">
+      <div class="text">
+        <h2 id="validation">What changed</h2>
+        <p>The correction reduced sensor drift by 18% in testing. The separate warm-up runs helped me check how well the correction carried over as the heating conditions changed.</p>
+        <p><a href="../../learn/#sensor-drift">Try the illustrative drift demo ↗</a> · <a href="../../writing/thermal-drift/">Read the thermal drift note ↗</a> · <a href="../../robotics-sensing/">Robotics and sensing ↗</a></p>
+      </div>
+    </section>
+  </div></div></main>
+  <footer class="foot"><div class="page"><p>Koohyar Pooladvand · <a href="../">Selected projects</a> · <a href="mailto:kpooladvand@wpi.edu">Email</a></p></div></footer>
+</body>
+</html>
