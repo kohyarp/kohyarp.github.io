@@ -25,7 +25,7 @@
     .engineering-projects article { padding: clamp(16px, 2.5vw, 24px); border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
     .engineering-projects .eyebrow { color: var(--blue); }
     .engineering-evidence { margin: 22px 0; }
-    .engineering-evidence-panel { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 2.3fr); gap: 16px; align-items: start; border: 1px solid var(--line); padding: clamp(15px, 3vw, 28px); border-radius: var(--radius); background: linear-gradient(90deg, rgba(244,246,251,.22), rgba(244,246,251,.60)), url("assets/img/engineering-process-illustration.webp") left 43%/cover; }
+    .engineering-evidence-panel { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 2.3fr); gap: 16px; align-items: start; border: 1px solid var(--line); padding: clamp(15px, 3vw, 28px); border-radius: var(--radius); background: linear-gradient(90deg, rgba(13,22,43,.08), rgba(13,22,43,.70)), url("assets/img/lab-optical-table.jpg") left 52%/cover; }
     .engineering-evidence-heading { padding: 12px; border-radius: 10px; background: rgba(255,255,255,.92); }
     .engineering-evidence-heading p { margin: 0; color: var(--muted); }
     .engineering-evidence-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -41,6 +41,13 @@
       .engineering-evidence-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; }
       .engineering-evidence-card span { border-top: 0; }
     }
+    .engineering-equations { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: 0 0 20px; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--line); }
+    .engineering-equations > div { padding: 14px 17px; background: #f9fbff; }
+    .engineering-equations dt { font-weight: 800; }
+    .engineering-equations dd { margin: 5px 0 0; color: var(--muted); font-size: .85rem; }
+    .engineering-equations math { margin: 5px 0; font-size: 1.17rem; color: var(--ink); }
+    .engineering-projects .product-reference { display: inline-block; margin-top: 8px; font-size: .85rem; }
+    @media (max-width: 680px) { .engineering-equations { grid-template-columns: 1fr; } }
     .engineering-about .actions { margin-top: 16px; }
     @media (max-width: 870px) { .engineering-process { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 550px) { .engineering-process, .engineering-projects { grid-template-columns: 1fr; } }
@@ -140,20 +147,34 @@
       </a>
       </div>
     </div>
-    <figcaption>The photos and plot are from my WPI research. The drafting illustration was AI-generated.</figcaption>
+    <figcaption>Background: my WPI optical bench. The instrument and test photos and the displacement plot are from my WPI research.</figcaption>
   </figure>
+  <dl class="engineering-equations" aria-label="Examples from robot kinematics and optics">
+    <div>
+      <dt>Robot kinematics</dt>
+      <dd><math display="block" aria-label="Tool velocity equals the linear Jacobian times joint rates"><msub><mi>v</mi><mtext>tip</mtext></msub><mo>=</mo><msub><mi>J</mi><mi>v</mi></msub><mo>(</mo><mi>q</mi><mo>)</mo><mover accent="true"><mi>q</mi><mo>˙</mo></mover></math>The linear Jacobian maps joint rates to tool-tip velocity.</dd>
+    </div>
+    <div>
+      <dt>Tool loads</dt>
+      <dd><math display="block" aria-label="External joint efforts equal the Jacobian transpose times the external tool wrench"><msub><mi>τ</mi><mtext>ext</mtext></msub><mo>=</mo><mi>J</mi><mo>(</mo><mi>q</mi><msup><mo>)</mo><mi mathvariant="normal">T</mi></msup><msub><mi>W</mi><mtext>ext</mtext></msub></math>The Jacobian transpose maps a tool wrench to joint forces and torques.</dd>
+    </div>
+    <div>
+      <dt>Grating diffraction</dt>
+      <dd><math display="block" aria-label="Order times wavelength equals grating period times sine of the diffraction angle"><mi>m</mi><mi>λ</mi><mo>=</mo><mi>d</mi><mi mathvariant="normal">sin</mi><msub><mi>θ</mi><mi>m</mi></msub></math>At normal incidence, grating pitch <i>d</i> and wavelength <i>λ</i> set the angle of each order <i>m</i>.</dd>
+    </div>
+  </dl>
   <div class="engineering-projects">
     <article>
       <p class="eyebrow">ASML · YieldStar optomechanics</p>
       <h3>Making an optical assembly adjustable</h3>
       <p>I used tolerance analysis to identify where part variation would affect alignment and worked with optics and build teams to make the adjustments accessible. The rig met the beam position and direction requirements in bench testing.</p>
-      <a href="work/yieldstar-optomechanics/">YieldStar alignment case study ↗</a>
+      <a href="work/yieldstar-optomechanics/">YieldStar alignment case study ↗</a><br><a class="product-reference" href="https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-500">ASML YieldStar 500 product page ↗</a>
     </article>
     <article>
       <p class="eyebrow">ATI / Novanta · Robot force sensing</p>
       <h3>Separating thermal drift from applied load</h3>
       <p>I modeled how the sensor’s thermal response shifts its force and torque readings. I checked the correction on warm-up runs held out from fitting and evaluated each channel separately.</p>
-      <a href="work/ati-sensor-drift/">Force sensor thermal drift case study ↗</a>
+      <a href="work/ati-sensor-drift/">Force sensor thermal drift case study ↗</a><br><a class="product-reference" href="https://ati.novanta.com/products/force-torque-sensors/">ATI force/torque sensor product page ↗</a>
     </article>
   </div>
   <div class="actions"><a class="button" href="about/">More about me ↗</a> <a class="button" href="experience/">CV and experience ↗</a></div>
