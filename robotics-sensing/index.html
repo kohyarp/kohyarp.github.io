@@ -7,7 +7,18 @@
   <meta name="description" content="Koohyar Pooladvand's mechanical engineering work in robot sensing, force and torque measurement, physical AI, and precision systems.">
   <title>Robotics, Sensing & Physical AI — Koohyar Pooladvand</title>
   <link rel="stylesheet" href="../assets/topic.css">
-  <style>.sensor-axes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 18px}.sensor-axes div{padding:16px;border:1px solid rgba(255,255,255,.18);border-radius:15px;background:rgba(255,255,255,.06)}.sensor-axes small{display:block;color:#9caaca;text-transform:uppercase;letter-spacing:.12em;font-size:10px;font-weight:800}.sensor-axes strong{display:block;margin-top:7px;color:var(--lime);font-size:24px;letter-spacing:-.04em}.sensor-card figcaption{position:relative;margin-top:16px;color:#bac6dc;font-size:13px}.sensor-card figcaption a{color:var(--cyan)}</style>
+  <style>
+    .sensor-axes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 18px}.sensor-axes div{padding:16px;border:1px solid rgba(255,255,255,.18);border-radius:15px;background:rgba(255,255,255,.06)}.sensor-axes small{display:block;color:#9caaca;text-transform:uppercase;letter-spacing:.12em;font-size:10px;font-weight:800}.sensor-axes strong{display:block;margin-top:7px;color:var(--lime);font-size:24px;letter-spacing:-.04em}
+    .sensor-card { margin: 0; padding: clamp(16px, 3vw, 26px); }
+    #external-calibration { max-width: 700px; margin-inline: auto; }
+    .sensor-card img { display: block; width: 100%; height: auto; border-radius: 12px; background: white; }
+    .sensor-card figcaption { position: relative; margin-top: 13px; color: #bac6dc; font-size: 13px; line-height: 1.5; }
+    .sensor-card figcaption a { color: var(--cyan); }
+    @media (max-width: 560px) {
+      .hero { grid-template-columns: minmax(0, 1fr); }
+      .hero h1 { font-size: clamp(2.45rem, 11.5vw, 3.6rem); }
+    }
+  </style>
 </head>
 <body>
   <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation">
@@ -17,8 +28,8 @@
   <main>
     <section class="hero wrap">
       <div><div class="eyebrow">Robotics · force sensing · physical AI</div><h1>Force and torque sensing for robots</h1>
-        <p class="lede">I’m a mechanical engineer working on force/torque sensing and robotic tool changers at ATI / Novanta. I work on the mechanical parts of sensors and tool changers.</p>
-        <div class="actions"><a class="button primary" href="#work">See the engineering questions ↓</a><a class="button" href="https://automate.ati-ia.com/force-torque-sensors/" target="_blank" rel="noreferrer">Public sensor overview ↗</a></div>
+        <p class="lede">At ATI / Novanta, I work on the mechanical design of force/torque sensors and robotic tool changers.</p>
+        <div class="actions"><a class="button primary" href="#work">See the engineering questions ↓</a><a class="button" href="../work/ati-sensor-drift/">Read my thermal drift case study ↗</a></div>
       </div>
       <figure class="hero-card sensor-card" style="padding:27px;margin:0"><div class="eyebrow">At the robot wrist</div><h2>Six axes at the robot wrist</h2><p>Force/torque sensing turns strain in a mechanical structure into measurements a robot can use.</p><div class="sensor-axes"><div><small>Force</small><strong>F<sub>x</sub> · F<sub>y</sub> · F<sub>z</sub></strong></div><div><small>Torque</small><strong>T<sub>x</sub> · T<sub>y</sub> · T<sub>z</sub></strong></div></div><figcaption>ATI describes its public force/torque sensors as measuring all six components. <a href="https://www.ati-ia.com/products/ft/sensors.aspx?campaign=ft" target="_blank" rel="noreferrer">Sensor overview ↗</a></figcaption></figure>
     </section>
@@ -38,6 +49,18 @@
         <article class="card"><div class="label">WPI · Ph.D. research</div><h3>Optical measurement without contact</h3><p>Digital holography and high-speed imaging for shape and motion measurement, including work on eardrum dynamics. <a class="source-link" href="https://scholar.google.com/citations?hl=en&amp;user=cYND-7cAAAAJ" target="_blank" rel="noreferrer">Research record ↗</a></p></article>
       </div>
     </div></section>
+    <section class="section wrap" aria-labelledby="external-research">
+      <div class="section-head">
+        <h2 id="external-research">Published calibration example</h2>
+        <p>Independent research by Olivia Leslie, David Córdova Bulens, and Stephen J. Redmond. <a href="https://ati.novanta.com/product/mini40-force-torque-sensor/">ATI Mini40 product details ↗</a></p>
+      </div>
+      <figure class="hero-card sensor-card" id="external-calibration">
+        <a href="../assets/img/ati-mini40-calibration-rig.jpg" aria-label="Open the full-size calibration rig figure">
+          <img src="../assets/img/ati-mini40-calibration-rig.jpg" width="798" height="717" alt="Calibration rig diagram, labeled lab photo of an ATI Mini40 mounted on a hexapod stage, and the motion pattern used for calibration">
+        </a>
+        <figcaption>In the authors’ published research setup, an ATI Mini40 measures forces and torques while a hexapod moves a tactile sensor through a calibration pattern. Figure 4 by Olivia Leslie, David Córdova Bulens, and Stephen J. Redmond, <a href="https://doi.org/10.3390/s23249640">Sensors (2023)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+      </figure>
+    </section>
     <section class="section wrap">
       <div class="photo-card"><img src="../assets/eardrum-shape.jpg" alt="Holographically measured eardrum surface, a non-contact optical metrology result"><div><div class="eyebrow">Optics and metrology</div><h3>Measuring motion without contact</h3><p>I used holography to measure eardrum vibration and digital image correlation to track how a printed plate moved after an impact.</p><p><a class="source-link" href="../optical-metrology/">See the optics and metrology work ↗</a> · <a class="source-link" href="../additive-manufacturing/">Additive manufacturing ↗</a></p></div></div>
     </section>
