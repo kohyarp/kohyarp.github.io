@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Koohyar Pooladvand on balancing rotational inertia, stiffness, and vibration in rotating optomechanical hardware.">
+  <title>Redesigning a rotating optomechanical assembly | Koohyar Pooladvand</title>
+  <link rel="canonical" href="https://kohyarp.github.io/work/optomechanical-wheel-redesign/">
+  <link rel="stylesheet" href="../../assets/portfolio.css">
+  <link rel="stylesheet" href="../../assets/wheel-tradeoffs.css">
+</head>
+<body>
+  <header class="top"><div class="page topin">
+    <a class="brand" href="../../">Koohyar Pooladvand</a>
+    <nav aria-label="Main"><a href="../">Work</a><a href="../../topics/">Topics</a><a href="../../learn/">Learn</a><a href="../../experience/#asml">CV</a></nav>
+  </div></header>
+  <main><div class="page"><div class="sheet">
+    <header class="row copy-only"><div class="text">
+      <p class="eyebrow">ASML · Precision optomechanics</p>
+      <h1>Redesigning a precision wheel</h1>
+      <p class="sub">I contributed to a wheel redesign where mass distribution, stiffness, and vibration all influenced which concepts made sense for the system.</p>
+    </div></header>
+    <section class="section" aria-labelledby="tradeoffs">
+      <div class="section-head"><div><h2 id="tradeoffs">What changes when you move the mass?</h2></div><p>Material near the rim contributes more to inertia, but it can also carry loads. Moving or removing it changes both the drive demand and how the assembly deflects.</p></div>
+<figure class="wheel-figure">
+  <div class="wheel-diagram">
+    <div class="wheel-sketch">
+      <div class="wheel-disc" role="img" aria-label="Generic disk viewed along its axis with radius r marked from the center to a point near its rim">
+        <span class="wheel-axis" aria-hidden="true"></span><span class="wheel-radius" aria-hidden="true"><span>r</span></span>
+      </div>
+      <small>Generic rotating disk</small>
+    </div>
+    <dl class="wheel-trades">
+      <div><dt>Inertia</dt><dd><span class="wheel-eq">J = ∫ r² dm</span>. Mass farther from the axis costs more drive torque for the same angular acceleration.</dd></div>
+      <div><dt>Stiffness</dt><dd>Keep a stiff load path through the hub and supports so applied loads cause limited deflection.</dd></div>
+      <div><dt>Vibration</dt><dd>Check natural modes against the excitation frequencies and harmonics across the operating speed range.</dd></div>
+    </dl>
+  </div>
+  <figcaption>Conceptual diagram of a generic rotor and the three design checks.</figcaption>
+</figure>
+    </section>
+    <section class="row copy-only"><div class="text">
+      <h2>How I compared concepts</h2>
+      <p>I evaluated geometry and material concepts with a multidisciplinary team. I compared where each concept carried load, how it distributed mass around the axis, and how those decisions affected its vibration response. That let the team discuss the drive, assembly, and optical implications together.</p>
+    </div></section>
+    <section class="row copy-only"><div class="text">
+      <h2>What I learned</h2>
+      <p>A lower-inertia concept still has to carry load and maintain alignment. I would check mass properties first, then compare deflection and natural modes with the same assumptions for supports and interfaces. For each mode that matters, check how strongly the operating forces can excite it across the speed range.</p>
+      <p><a href="../yieldstar-optomechanics/">Related YieldStar alignment case study ↗</a> · <a href="../../experience/#asml">ASML experience ↗</a></p>
+    </div></section>
+  </div></div></main>
+  <footer class="foot"><div class="page"><p>Koohyar Pooladvand · <a href="../">Selected projects</a></p></div></footer>
+</body>
+</html>

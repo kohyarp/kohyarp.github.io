@@ -1,0 +1,31 @@
+.wheel-figure {
+  margin: 1.5rem 0;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid #cbd6de;
+  border-radius: 16px;
+  background: #f5f9fa;
+  color: #182a38;
+}
+.wheel-diagram { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.4fr); gap: clamp(14px, 4vw, 32px); align-items: center; }
+.wheel-sketch { display: grid; justify-items: center; gap: 8px; text-align: center; }
+.wheel-disc { position: relative; width: min(160px, 100%); aspect-ratio: 1; border-radius: 50%; border: 2px solid #557583; box-sizing: border-box; background: radial-gradient(circle, #edf6f7 0 48%, #d9e8ec 49% 100%); }
+.wheel-disc::after { content: ""; position: absolute; inset: 15%; border: 1px dashed #72919a; border-radius: 50%; }
+.wheel-axis { position: absolute; top: 50%; left: 50%; width: 8px; height: 8px; transform: translate(-50%,-50%); border-radius: 50%; background: #294853; }
+.wheel-radius { position: absolute; top: 50%; left: 50%; width: 42%; height: 2px; background: #157568; }
+.wheel-radius::after { content: ""; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 8px; height: 8px; border-radius: 50%; background: #157568; }
+.wheel-radius span { position: absolute; bottom: 4px; left: 46%; color: #153d45; font-style: italic; font-weight: 700; }
+.wheel-sketch small { color: #3b5462; }
+.wheel-trades { margin: 0; }
+.wheel-trades > div { padding: 8px 0; border-top: 1px solid #cddce1; }
+.wheel-trades > div:first-child { border-top: 0; }
+.wheel-trades dt { color: #153d45; font-weight: 800; }
+.wheel-trades dd { margin: 2px 0 0; line-height: 1.43; }
+.wheel-eq { white-space: nowrap; font-family: "Cambria Math", Georgia, serif; font-weight: 600; }
+.wheel-figure figcaption { margin-top: 12px; padding-top: 9px; border-top: 1px solid #cddce1; color: #3b5462; font-size: .82rem; }
+@media screen and (max-width: 575px) { .wheel-diagram { grid-template-columns: 1fr; } .wheel-disc { width: 126px; } }
+@media print {
+  .wheel-figure { margin: 0; border-radius: 11px; padding: 15px 18px; break-inside: avoid; }
+  .wheel-diagram { gap: 17px; }
+  .wheel-disc { width: 124px; }
+  .wheel-figure figcaption { font-size: 11px; }
+}
