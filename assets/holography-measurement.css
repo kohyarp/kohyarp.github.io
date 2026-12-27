@@ -1,0 +1,15 @@
+.holo-flow {
+  margin: 1rem 0 0;
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid #c9dbe0;
+  border-radius: 16px;
+  background: #f6fafb;
+  color: #182d3b;
+}
+.holo-flow dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0; }
+.holo-flow dl > div { min-width: 0; padding: 13px; border-top: 3px solid #287b78; background: white; border-radius: 0 0 9px 9px; }
+.holo-flow dt { color: #173d4a; font-weight: 800; }
+.holo-flow dd { margin: 5px 0 0; color: #334f5c; line-height: 1.47; }
+.holo-flow figcaption { margin: 12px 0 0; padding-top: 8px; border-top: 1px solid #c9dbe0; font-size: .8rem; color: #334f5c; }
+@media screen and (max-width: 640px) { .holo-flow dl { grid-template-columns: 1fr; gap: 9px; } }
+@media print { .holo-flow { margin: 0; padding: 11px; break-inside: avoid; } .holo-flow dl { gap: 7px; } .holo-flow dl > div { padding: 8px; } .holo-flow dd { font-size: 12px; } }

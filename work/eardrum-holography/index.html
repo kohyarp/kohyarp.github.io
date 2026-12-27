@@ -15,6 +15,7 @@
   <meta property="og:url" content="https://kohyarp.github.io/work/eardrum-holography/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../../assets/portfolio.css">
+  <link rel="stylesheet" href="../../assets/holography-measurement.css">
 </head>
 <body>
   <header class="top"><div class="page topin">
@@ -24,6 +25,18 @@
   <main><div class="page"><div class="sheet">
 <div class="row copy-only"><div class="text"><p class="eyebrow">WPI · Hearing research</p><h1>Measuring eardrum shape and vibration</h1><p class="sub">At WPI I helped develop holographic setups to measure the shape of the eardrum and see how it moves in response to sound.</p><p>Our team used optical measurements to study postmortem human specimens, including tests under simulated middle-ear conditions. I worked on the test setup, the measurement methods, and data analysis.</p></div></div>
 <div class="section"><div class="feature"><img src="../../assets/img/holographic-system.jpg" width="809" height="638" alt="Compact holographic measurement system on an optical breadboard with lasers, mirrors, and optics"><div><span class="project-meta">Holographic measurement system · WPI</span><h2>The holographic setup</h2><p>I helped set up and align the optics for shape and vibration measurements. To track motion driven by sound, we also had to coordinate when the camera acquired images with the acoustic excitation.</p><p class="small">Compact holographic measurement system on an optical breadboard.</p></div></div></div>
+<section class="section" id="measurement-chain" aria-labelledby="measurement-chain-title">
+  <div class="section-head"><div><h2 id="measurement-chain-title">From an acoustic pulse to a displacement map</h2></div><p>In the high-speed study, the optical path, acoustic input, and image acquisition had to work together to measure motion across the membrane.</p></div>
+<figure class="holo-flow">
+  <dl>
+    <div><dt>Deliver and align the light</dt><dd>The shape and motion lasers share an optical path so both measurements use the same coordinate system.</dd></div>
+    <div><dt>Record the excitation and response</dt><dd>A microphone near the membrane records the acoustic input. The camera acquires successive holograms through the transient response.</dd></div>
+    <div><dt>Recover motion from phase</dt><dd>Phase changes between frames, together with the measured surface shape and optical geometry, give displacement along the surface normal.</dd></div>
+  </dl>
+  <figcaption>Conceptual measurement sequence for the 2019 high-speed study. <a href="https://doi.org/10.3390/app9142809">Tang et al., <i>Applied Sciences</i> ↗</a></figcaption>
+</figure>
+  <p>I helped set up and align the optics and coordinate the image acquisition with the excitation. The microphone trace made it possible to relate the membrane’s response to the sound that drove it.</p>
+</section>
 <div class="section"><div class="section-head"><div><p class="eyebrow">Two related studies</p><h2>Two studies on eardrum shape and motion</h2></div><p>Each study used its own experimental setup.</p></div><div class="cards">
 <article class="card"><span class="label">Surface shape · 2020</span><h3>Measure an unpainted membrane</h3><p>A multiple-angle illumination method enabled digital-holographic shape measurement of an unpainted, postmortem tympanic membrane. The paper reports a NIST step-gauge check for the measurement method.</p><p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7470675/" target="_blank" rel="noreferrer">Read Psota et al., Optics Express</a></p></article>
 <article class="card"><span class="label">Acoustic response · 2019</span><h3>Map transient full-field motion</h3><p>A separate high-speed holography study measured tympanic-membrane shape and acoustically induced displacement in postmortem temporal bones, including selected experimentally simulated middle-ear conditions.</p><p><a href="https://www.mdpi.com/2076-3417/9/14/2809" target="_blank" rel="noreferrer">Read Tang et al., Applied Sciences</a></p></article>
