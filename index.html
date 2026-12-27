@@ -24,30 +24,33 @@
     .engineering-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .engineering-projects article { padding: clamp(16px, 2.5vw, 24px); border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
     .engineering-projects .eyebrow { color: var(--blue); }
-    .engineering-evidence { margin: 22px 0; }
-    .engineering-evidence-panel { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 2.3fr); gap: 16px; align-items: start; border: 1px solid var(--line); padding: clamp(15px, 3vw, 28px); border-radius: var(--radius); background: linear-gradient(90deg, rgba(13,22,43,.08), rgba(13,22,43,.70)), url("assets/img/lab-optical-table.jpg") left 52%/cover; }
-    .engineering-evidence-heading { padding: 12px; border-radius: 10px; background: rgba(255,255,255,.92); }
-    .engineering-evidence-heading p { margin: 0; color: var(--muted); }
-    .engineering-evidence-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-    .engineering-evidence-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--ink); text-decoration: none; }
-    .engineering-evidence-card:hover strong, .engineering-evidence-card:focus-visible strong { text-decoration: underline; }
-    .engineering-evidence-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; }
-    .engineering-evidence-card span { display: block; padding: 11px 12px; border-top: 1px solid var(--line); }
-    .engineering-evidence-card small { display: block; color: var(--muted); line-height: 1.4; }
-    .engineering-evidence figcaption { margin-top: 6px; color: var(--muted); font-size: .79rem; }
-    @media (max-width: 800px) { .engineering-evidence-panel { grid-template-columns: 1fr; } }
-    @media (max-width: 600px) {
-      .engineering-evidence-grid { grid-template-columns: 1fr; }
-      .engineering-evidence-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; }
-      .engineering-evidence-card span { border-top: 0; }
-    }
-    .engineering-equations { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: 0 0 20px; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--line); }
-    .engineering-equations > div { padding: 14px 17px; background: #f9fbff; }
-    .engineering-equations dt { font-weight: 800; }
-    .engineering-equations dd { margin: 5px 0 0; color: var(--muted); font-size: .85rem; }
-    .engineering-equations math { margin: 5px 0; font-size: 1.17rem; color: var(--ink); }
+    .engineering-evidence { margin: 24px 0; }
+    .drafting-sheet { position: relative; isolation: isolate; container-type: inline-size; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 17px; background: #efe4d4 url("assets/img/annotated-engineering-sheet.webp") center/100% 100% no-repeat; }
+    .drafting-print { position: absolute; display: block; padding: .7%; border-radius: 1px; background: #fffdf7; box-shadow: 1px 5px 13px #34322f49; color: #20344c; text-decoration: none; transform: rotate(var(--print-angle)); }
+    .drafting-print::before { content: ""; position: absolute; z-index: 1; top: -.52em; left: 39%; width: 22%; height: .95em; background: #d8b87c85; transform: rotate(-7deg); pointer-events: none; }
+    .drafting-print img { display: block; width: 100%; height: auto; }
+    .drafting-print span, .drafting-notes { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; }
+    .drafting-print span { display: block; padding: .28em .15em .1em; font-size: clamp(.64rem, 1.23cqi, 1rem); line-height: 1.25; }
+    .drafting-print:hover span, .drafting-print:focus-visible span { text-decoration: underline; }
+    .drafting-optics { top: 32%; left: 7.4%; width: 22%; --print-angle: -7deg; }
+    .drafting-test { top: 41%; left: 31.2%; width: 21%; --print-angle: 6deg; }
+    .drafting-result { top: 66%; left: 13.8%; width: 17.5%; --print-angle: -4deg; }
+    .drafting-notes { position: absolute; top: 16%; left: 56%; right: 7%; color: #234c65; transform: rotate(-2deg); }
+    .drafting-note { margin: 0 0 2.5cqi; }
+    .drafting-note strong { display: block; width: fit-content; border-bottom: 1px solid #40758b80; font-size: clamp(.75rem, 1.52cqi, 1.18rem); line-height: 1.35; }
+    .drafting-math { display: block; margin-top: .1em; font-size: clamp(1rem, 2.45cqi, 2rem); font-weight: 700; line-height: 1.5; white-space: nowrap; }
+    .drafting-math sub, .drafting-math sup { font-size: .61em; }
+    .drafting-evidence-caption { margin: 7px 2px 0; color: var(--muted); font-size: .8rem; }
     .engineering-projects .product-reference { display: inline-block; margin-top: 8px; font-size: .85rem; }
-    @media (max-width: 680px) { .engineering-equations { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) {
+      .drafting-sheet { aspect-ratio: 4 / 5; background-size: auto 100%; background-position: 75% center; }
+      .drafting-optics { top: 9%; left: 6%; width: 36%; }
+      .drafting-test { top: 16%; left: 50%; width: 40%; }
+      .drafting-result { top: 37%; left: 13%; width: 32%; }
+      .drafting-notes { top: 62%; left: 12%; right: 8%; }
+      .drafting-note { margin-bottom: 2cqi; }
+      .drafting-math { font-size: clamp(1rem, 4.8cqi, 1.3rem); }
+    }
     .engineering-about .actions { margin-top: 16px; }
     @media (max-width: 870px) { .engineering-process { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 550px) { .engineering-process, .engineering-projects { grid-template-columns: 1fr; } }
@@ -127,42 +130,36 @@
     <li><h3>Test and refine</h3><p>Compare bench results with system requirements. Use failures or unexpected readings to decide what to change in the next build.</p></li>
   </ol>
   <figure class="engineering-evidence">
-    <div class="engineering-evidence-panel">
-      <div class="engineering-evidence-heading">
-        <h3>From instrument to measurement</h3>
-        <p>Photos and measured data from my WPI research.</p>
-      </div>
-      <div class="engineering-evidence-grid">
-      <a href="work/eardrum-holography/" class="engineering-evidence-card">
-        <img src="assets/img/holographic-system.jpg" width="809" height="638" alt="Compact holographic instrument mounted on an optical breadboard" loading="lazy">
-        <span><strong>Build and align</strong><small>Compact holographic instrument for hearing research.</small></span>
+    <div class="drafting-sheet">
+      <a href="work/eardrum-holography/" class="drafting-print drafting-optics">
+        <img src="assets/img/holographic-system.jpg" width="809" height="638" loading="lazy" alt="Compact WPI holographic instrument">
+        <span>Align the optical head</span>
       </a>
-      <a href="work/fdm-impact-dic/" class="engineering-evidence-card">
-        <img src="assets/img/dic-system.jpg" width="533" height="390" alt="High-speed camera, structured-light projector, and test sample" loading="lazy">
-        <span><strong>Set up the test</strong><small>High-speed optical setup for tracking motion under impact.</small></span>
+      <a href="work/fdm-impact-dic/" class="drafting-print drafting-test">
+        <img src="assets/img/dic-system.jpg" width="533" height="390" loading="lazy" alt="High-speed optical test bench with camera, projector, and sample">
+        <span>Set up the impact test</span>
       </a>
-      <a href="work/fdm-impact-dic/" class="engineering-evidence-card">
-        <img src="assets/img/impact-displacement.jpg" width="560" height="420" alt="Time history of measured displacement at one point on the printed plate" loading="lazy">
-        <span><strong>Check the response</strong><small>Measured displacement at one point on the plate.</small></span>
+      <a href="work/fdm-impact-dic/" class="drafting-print drafting-result">
+        <img src="assets/img/impact-displacement.jpg" width="560" height="420" loading="lazy" alt="Measured displacement over time at one point on the plate">
+        <span>Check the response</span>
       </a>
+      <div class="drafting-notes" aria-label="Illustrative equations from robotics and optics">
+        <div class="drafting-note">
+          <strong>Joint motion to tool velocity</strong>
+          <span class="drafting-math" role="math" aria-label="Tool tip velocity equals the linear Jacobian times joint rates">v<sub>tip</sub> = J<sub>v</sub>(q) q̇</span>
+        </div>
+        <div class="drafting-note">
+          <strong>Tool wrench to joint loads</strong>
+          <span class="drafting-math" role="math" aria-label="External joint loads equal the transpose of the Jacobian times the external tool wrench">τ<sub>ext</sub> = J(q)<sup>T</sup> W<sub>ext</sub></span>
+        </div>
+        <div class="drafting-note">
+          <strong>Grating at normal incidence</strong>
+          <span class="drafting-math" role="math" aria-label="Diffraction order times wavelength equals grating pitch times the sine of the order angle">mλ = d sin(θ<sub>m</sub>)</span>
+        </div>
       </div>
     </div>
-    <figcaption>Background: my WPI optical bench. The instrument and test photos and the displacement plot are from my WPI research.</figcaption>
+    <figcaption class="drafting-evidence-caption">The photos and displacement plot are from my WPI research. The drafting sheet was AI-illustrated.</figcaption>
   </figure>
-  <dl class="engineering-equations" aria-label="Examples from robot kinematics and optics">
-    <div>
-      <dt>Robot kinematics</dt>
-      <dd><math display="block" aria-label="Tool velocity equals the linear Jacobian times joint rates"><msub><mi>v</mi><mtext>tip</mtext></msub><mo>=</mo><msub><mi>J</mi><mi>v</mi></msub><mo>(</mo><mi>q</mi><mo>)</mo><mover accent="true"><mi>q</mi><mo>˙</mo></mover></math>The linear Jacobian maps joint rates to tool-tip velocity.</dd>
-    </div>
-    <div>
-      <dt>Tool loads</dt>
-      <dd><math display="block" aria-label="External joint efforts equal the Jacobian transpose times the external tool wrench"><msub><mi>τ</mi><mtext>ext</mtext></msub><mo>=</mo><mi>J</mi><mo>(</mo><mi>q</mi><msup><mo>)</mo><mi mathvariant="normal">T</mi></msup><msub><mi>W</mi><mtext>ext</mtext></msub></math>The Jacobian transpose maps a tool wrench to joint forces and torques.</dd>
-    </div>
-    <div>
-      <dt>Grating diffraction</dt>
-      <dd><math display="block" aria-label="Order times wavelength equals grating period times sine of the diffraction angle"><mi>m</mi><mi>λ</mi><mo>=</mo><mi>d</mi><mi mathvariant="normal">sin</mi><msub><mi>θ</mi><mi>m</mi></msub></math>At normal incidence, grating pitch <i>d</i> and wavelength <i>λ</i> set the angle of each order <i>m</i>.</dd>
-    </div>
-  </dl>
   <div class="engineering-projects">
     <article>
       <p class="eyebrow">ASML · YieldStar optomechanics</p>
