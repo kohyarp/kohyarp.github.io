@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Design a modal test for a printed cantilever, starting with a beam estimate and using optical measurements to identify the vibration mode.">
+  <title>Designing a modal test for a printed cantilever | Koohyar Pooladvand</title>
+  <link rel="canonical" href="https://kohyarp.github.io/learn/fdm-modal-test/">
+  <link rel="stylesheet" href="../../assets/topic.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Primary navigation">
+    <a class="brand" href="../../"><span class="mark">KP</span><span>Koohyar Pooladvand</span></a>
+    <div class="navlinks"><a href="../">Learn</a><a href="../../work/">Work</a><a href="../../additive-manufacturing/">Additive manufacturing</a></div>
+  </nav></header>
+  <main class="article-wrap">
+    <header class="article-head">
+      <p class="eyebrow">Experimental mechanics · FDM</p>
+      <h1>Designing a modal test for a printed cantilever</h1>
+      <p class="lesson-lede">Start with the bending mode you need to measure. Then design the specimen, fixture, and optical test around it.</p>
+    </header>
+    <article class="article-body">
+      <h2>Estimate the frequency by hand</h2>
+      <p>For a uniform, slender cantilever with a rigid clamp and a free tip, an Euler–Bernoulli beam gives the first bending frequency as</p>
+      <math display="block" aria-label="First bending frequency equals beta one squared divided by two pi L squared, multiplied by the square root of E I divided by rho A">
+        <msub><mi>f</mi><mn>1</mn></msub><mo>=</mo>
+        <mfrac><msubsup><mi>β</mi><mn>1</mn><mn>2</mn></msubsup><mrow><mn>2</mn><mi>π</mi><msup><mi>L</mi><mn>2</mn></msup></mrow></mfrac>
+        <msqrt><mfrac><mrow><mi>E</mi><mi>I</mi></mrow><mrow><mi>ρ</mi><mi>A</mi></mrow></mfrac></msqrt>
+      </math>
+      <p>Here β₁ ≈ 1.875 is the dimensionless first-mode constant, <var>L</var> is the free span, <var>E</var> is the bending modulus, <var>I</var> is the section’s second moment of area, <var>ρ</var> is density, and <var>A</var> is cross-sectional area. Doubling the free span while holding everything else fixed lowers the estimated frequency by a factor of four.</p>
+      <h2>Check which mode the test excites</h2>
+      <p>Use a finite-element mode shape to decide where to excite the specimen and where to observe it. On the bench, sweep the excitation and compare the measured spatial pattern with the predicted mode. A peak in the frequency response gives you a candidate frequency. The shape helps you tell first bending from torsion, a higher bending mode, or motion in the fixture.</p>
+      <figure class="lesson-figure"><img src="../../assets/img/modal-measured-vs-simulated.jpg" width="1211" height="991" loading="lazy" alt="Measured holographic fringe patterns compared with predicted finite-element mode shapes"><figcaption>WPI research example. Experimental holographic fringe patterns and predicted finite-element shapes support a qualitative mode identification.</figcaption></figure>
+      <h2>Check the fixture before fitting the material</h2>
+      <p>Measure the free span and cross-section, record how the specimen is clamped, and check that the mode is repeatable after remounting. Once the shape and boundary conditions make sense, use the frequency and density to recover an effective bending modulus. For a printed specimen, report the print orientation and the assumptions in that estimate.</p>
+      <p><a href="../../work/fdm-test-artifacts/#prototype-sequence">See the printed prototypes and optical bench ↗</a> · <a href="../fem-for-fdm/">See how the deposition model works ↗</a></p>
+      <div class="article-source"><a href="https://digital.wpi.edu/concern/etds/z890rw57r?locale=en">WPI dissertation and research record</a></div>
+    </article>
+  </main>
+</body>
+</html>
