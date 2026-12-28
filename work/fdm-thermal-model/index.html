@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../../assets/portfolio.css">
   <link rel="stylesheet" href="../../assets/portfolio-context.css">
+  <link rel="stylesheet" href="../../assets/case-study.css">
 </head>
 <body>
   <header class="top"><div class="page topin">
@@ -24,6 +25,24 @@
   </div></header>
   <main><div class="page"><div class="sheet">
 <div class="row"><div class="text"><p class="eyebrow">WPI · Thermal science · Infrared metrology</p><h1>Modeling heat and deformation during 3D printing</h1><p class="sub">I built a finite-element model of a polymer print as material was deposited. I used infrared measurements to check the thermal predictions and used the temperature history to model deformation.</p><p>The camera estimates temperature from the radiation it detects. ABS color and temperature affect the material’s emissivity, and radiation reflected from the hot extruder can affect the reading.</p></div><aside class="note"><strong>Calibration range</strong><p>Across the calibration records, blackbody temperatures ranged from about 25 to 350 °C. Individual runs covered portions of that range.</p></aside></div>
+    <div class="case-story">
+      <section class="case-step" aria-labelledby="case-design">
+        <h2 id="case-design">Thermal model and measurement</h2>
+        <p>I built a layer-by-layer finite-element model and used calibrated infrared measurements to check temperatures during printing. I carried the predicted temperature history into a structural calculation of deformation.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-rationale">
+        <h2 id="case-rationale">Why resolve temperature by height?</h2>
+        <p>A single-temperature estimate was useful for overall cooling, but it obscured the temperature gradient between the freshly deposited material, the build plate, and the exposed surfaces. That gradient mattered for the structural calculation.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-testing">
+        <h2 id="case-testing">Verification against infrared profiles</h2>
+        <p>I calibrated the camera against a blackbody, characterized how ABS emissivity changed with color and temperature, and compared measured and modeled temperatures along the same line on a growing print.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-delivery">
+        <h2 id="case-delivery">What I delivered</h2>
+        <p>The work produced a thermal-to-structural modeling workflow checked against temperature measurements. The cylinder profiles followed a similar trend but diverged near the top, where boundary conditions and reflected radiation warranted a closer look.</p>
+      </section>
+    </div>
 <section class="section" id="thermal-comparison" aria-labelledby="thermal-comparison-title">
   <div class="section-head"><div><h2 id="thermal-comparison-title">From an infrared image to a model check</h2></div><p>The camera frame shows where the print heats and cools. The cylinder comparison shows how the measured and computed temperature profiles differ with height.</p></div>
   <div class="feature" style="align-items:start">

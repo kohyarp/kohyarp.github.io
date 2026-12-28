@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../../assets/portfolio.css">
   <link rel="stylesheet" href="../../assets/portfolio-context.css">
+  <link rel="stylesheet" href="../../assets/case-study.css">
 </head>
 <body>
   <header class="top"><div class="page topin">
@@ -24,9 +25,26 @@
   </div></header>
   <main><div class="page"><div class="sheet">
 <div class="row copy-only"><div class="text"><p class="eyebrow">UT Austin · Advanced Deep Learning</p><h1>Training vision-language models on driving scenes</h1><p class="sub">For an Advanced Deep Learning assignment, I generated question-answer examples from annotated driving scenes and trained vision-language and CLIP adapters.</p><p>The course provided starter code. I worked on data generation, fine-tuning, and debugging the training runs.</p></div></div>
+    <div class="case-story">
+      <section class="case-step" aria-labelledby="case-design">
+        <h2 id="case-design">Training data and adapters</h2>
+        <p>I turned annotated driving scenes into question-answer examples and used course starter code to fine-tune vision-language and CLIP adapters. I implemented the data generation and debugged the training runs.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-rationale">
+        <h2 id="case-rationale">Why two training paths?</h2>
+        <p>Question-answer training teaches a model to answer questions about an image. Contrastive CLIP training learns to associate an image with matching text. The two tasks called for separate training paths.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-testing">
+        <h2 id="case-testing">What I checked in the runs</h2>
+        <p>I debugged the runs and checked that they produced saved adapter checkpoints. The data-generation notebook records 438,306 pairs. These artifacts document the implementation and training runs.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-delivery">
+        <h2 id="case-delivery">What I delivered</h2>
+        <p>I produced a generated question-answer dataset and saved VLM and CLIP adapter checkpoints for the course assignment.</p>
+      </section>
+    </div>
 <div class="section"><figure class="story-figure"><img src="../../assets/img/vlm-clip-course-map.svg" width="1200" height="500" alt="Conceptual diagram of simulated-scene annotations feeding question-answer generation and separate VLM and CLIP adapter training"><figcaption>Conceptual map of the assignment workflow. It is an original explainer, not a model output, code diagram, or benchmark result.</figcaption></figure></div>
 <div class="section"><div class="section-head"><div><h2>Data preparation and training</h2></div></div><div class="cards"><article class="card"><span class="label">DATA GENERATION</span><h3>Build question-answer examples</h3><p>I generated question-answer examples from the simulated driving annotations. The notebook records 438,306 generated pairs.</p></article><article class="card"><span class="label">VLM TRAINING</span><h3>Fine-tune and debug an adapter</h3><p>I fine-tuned the vision-language model adapter and debugged the training run.</p></article><article class="card"><span class="label">CLIP TRAINING</span><h3>Train and troubleshoot contrastive learning</h3><p>I trained and debugged the CLIP adapter using the architecture supplied with the assignment.</p></article></div></div>
-<div class="row copy-only"><div class="text"><h2>Training outputs</h2><p>The project produced question-answer data and saved adapter checkpoints. The results documented here cover training.</p></div></div>
 <div class="row copy-only"><div class="text"><h2>Related coursework</h2><p><a href="../simulated-driving/">Perception and waypoint prediction</a> · <a href="../../topics/physical-ai-robotics/">Physical AI and robotics</a> · <a href="../">All projects</a></p></div></div>
 
   </div></div>

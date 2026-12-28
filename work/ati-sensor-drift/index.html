@@ -10,6 +10,7 @@
   <link rel="canonical" href="https://kohyarp.github.io/work/ati-sensor-drift/">
   <link rel="stylesheet" href="../../assets/portfolio.css">
   <link rel="stylesheet" href="../../assets/portfolio-context.css">
+  <link rel="stylesheet" href="../../assets/case-study.css">
 </head>
 <body>
   <header class="top"><div class="page topin">
@@ -28,24 +29,32 @@
         <p>The correction handled temperatures from −20 °C to 50 °C and temperature changes up to 5 °C/min.</p>
       </aside>
     </header>
-    <section class="row copy-only" aria-labelledby="contribution">
-      <div class="text">
-        <h2 id="contribution">What I did</h2>
-        <p>I developed a correction model that accounts for how heat moves through the sensor. It uses the sensor’s thermal response to predict the shift in its force and torque readings. Subtracting that predicted shift brings the reading closer to the applied load.</p>
-      </div>
-    </section>
-    <section class="row copy-only" aria-labelledby="testing">
-      <div class="text">
-        <h2 id="testing">How we tested it</h2>
-        <p>We compared the corrected reading with the uncorrected reading on warm-up runs held out from model fitting. I checked the channels separately so an improvement in one force or torque reading couldn’t hide a larger error in another.</p>
-      </div>
-    </section>
-    <section class="row copy-only" aria-labelledby="validation">
-      <div class="text">
-        <h2 id="validation">What changed</h2>
-        <p>The correction reduced sensor drift by 18% in testing. The separate warm-up runs helped me check how well the correction carried over as the heating conditions changed.</p>
-        <p><a href="../../learn/#sensor-drift">Try the illustrative drift demo ↗</a> · <a href="../../writing/thermal-drift/">Read the thermal drift note ↗</a> · <a href="../../robotics-sensing/">Robotics and sensing ↗</a></p>
-      </div>
+    <div class="case-story">
+      <section class="case-step" aria-labelledby="contribution">
+        <h2 id="contribution">Correction model</h2>
+        <p>I developed a temperature-dependent correction for force and torque readings. The model uses the sensor’s thermal response to estimate the drift component, which is then subtracted from the measured signal.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-rationale">
+        <h2 id="case-rationale">Why model warm-up?</h2>
+        <p>A robot can see a changing force or torque reading while the applied load stays fixed. I accounted for how heat moves through the sensor because the drift depends on the thermal response during warm-up, including when the temperature is changing.</p>
+      </section>
+      <section class="case-step" aria-labelledby="testing">
+        <h2 id="testing">Verification on separate runs</h2>
+        <p>We compared corrected and uncorrected readings on warm-up runs held out from fitting. I checked the channels individually so an improvement in one reading could not mask a larger error in another.</p>
+      </section>
+      <section class="case-step" aria-labelledby="validation">
+        <h2 id="validation">What I delivered</h2>
+        <p>The correction reduced sensor drift by 18% in testing. The work produced a correction model and a channel-by-channel comparison on separate runs over the reported range.</p>
+      </section>
+    </div>
+
+    <section class="section case-evidence" aria-labelledby="sensor-reference">
+      <div class="section-head"><div><h2 id="sensor-reference">What a six-axis sensor looks like in a lab</h2></div></div>
+      <figure class="story-figure">
+        <a href="../../assets/img/ati-mini40-calibration-rig.jpg"><img src="../../assets/img/ati-mini40-calibration-rig.jpg" width="798" height="717" loading="lazy" alt="Independent calibration rig with a photo of an ATI Mini40 mounted on a hexapod, a setup diagram, and a motion pattern"></a>
+        <figcaption>Independent research setup shown as a hardware reference. Olivia Leslie, David Córdova Bulens, and Stephen J. Redmond built and documented this rig. Figure 4, <a href="https://doi.org/10.3390/s23249640">Sensors (2023)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+      </figure>
+      <p><a href="../../learn/#sensor-drift">Try the illustrative drift demo ↗</a> · <a href="../../writing/thermal-drift/">Read the thermal drift note ↗</a> · <a href="../../robotics-sensing/">Robotics and sensing ↗</a></p>
     </section>
   </div></div>
 <aside class="portfolio-context" aria-labelledby="portfolio-context-title"><h2 id="portfolio-context-title">Related measurement and design work</h2><p>The sensor case connects thermal modeling with what a robot reads. The WPI thermal work shows how I use a measurement to check a temperature prediction.</p><ul><li><a href="../fdm-thermal-model/#thermal-comparison">Infrared measurement and thermal model ↗</a></li><li><a href="../../learn/#sensor-drift">Sensor drift example ↗</a></li><li><a href="../">Design and research projects ↗</a></li></ul></aside>

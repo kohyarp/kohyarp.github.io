@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="../../assets/portfolio.css">
   <link rel="stylesheet" href="../../assets/wheel-tradeoffs.css">
   <link rel="stylesheet" href="../../assets/portfolio-context.css">
+  <link rel="stylesheet" href="../../assets/case-study.css">
 </head>
 <body>
   <header class="top"><div class="page topin">
@@ -21,6 +22,24 @@
       <h1>Redesigning a precision wheel</h1>
       <p class="sub">I contributed to a wheel redesign where mass distribution, stiffness, and vibration all influenced which concepts made sense for the system.</p>
     </div></header>
+    <div class="case-story">
+      <section class="case-step" aria-labelledby="case-design">
+        <h2 id="case-design">Wheel redesign concepts</h2>
+        <p>I compared geometry and material concepts for a rotating optomechanical assembly. I worked with a multidisciplinary team to assess how the wheel’s mass distribution, load paths, and vibration response would affect the drive, assembly, and optics.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-rationale">
+        <h2 id="case-rationale">Why mass location mattered</h2>
+        <p>Moving mass inward reduces rotational inertia, but outer material can contribute to stiffness. I judged candidates by what a change would do to drive torque, structural deflection, and vibration together.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-testing">
+        <h2 id="case-testing">How I assessed the concepts</h2>
+        <p>I compared mass distribution, load paths, and vibration response at the concept stage. A key design check was whether a natural mode could be excited within the operating speed range. The diagram below explains that trade using a generic rotor.</p>
+      </section>
+      <section class="case-step" aria-labelledby="case-delivery">
+        <h2 id="case-delivery">What I delivered</h2>
+        <p>I contributed an engineering comparison the team could use to weigh drive demand, stiffness, and alignment risk together. The documented outcome here is the concept assessment.</p>
+      </section>
+    </div>
     <section class="section" aria-labelledby="tradeoffs">
       <div class="section-head"><div><h2 id="tradeoffs">What changes when you move the mass?</h2></div><p>Material near the rim contributes more to inertia, but it can also carry loads. Moving or removing it changes both the drive demand and how the assembly deflects.</p></div>
 <figure class="wheel-figure">
@@ -40,15 +59,6 @@
   <figcaption>Conceptual diagram of a generic rotor and the three design checks.</figcaption>
 </figure>
     </section>
-    <section class="row copy-only"><div class="text">
-      <h2>How I compared concepts</h2>
-      <p>I evaluated geometry and material concepts with a multidisciplinary team. I compared where each concept carried load, how it distributed mass around the axis, and how those decisions affected its vibration response. That let the team discuss the drive, assembly, and optical implications together.</p>
-    </div></section>
-    <section class="row copy-only"><div class="text">
-      <h2>What I learned</h2>
-      <p>A lower-inertia concept still has to carry load and maintain alignment. I would check mass properties first, then compare deflection and natural modes with the same assumptions for supports and interfaces. For each mode that matters, check how strongly the operating forces can excite it across the speed range.</p>
-      <p><a href="../yieldstar-optomechanics/">Related YieldStar alignment case study ↗</a> · <a href="../../experience/#asml">ASML experience ↗</a></p>
-    </div></section>
   </div></div>
 <aside class="portfolio-context" aria-labelledby="portfolio-context-title"><h2 id="portfolio-context-title">See a prototype verification example</h2><p>The wheel story records a design trade. The related alignment rig case shows how a different optomechanical design was checked on the bench.</p><ul><li><a href="../yieldstar-optomechanics/">YieldStar alignment rig ↗</a></li><li><a href="../fdm-test-artifacts/#prototype-sequence">Printed specimens and optical modal test ↗</a></li><li><a href="../">Design and research projects ↗</a></li></ul></aside>
 </main>

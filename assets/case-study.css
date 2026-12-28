@@ -1,0 +1,62 @@
+/* Project narratives and their supporting figures. */
+.case-story {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 32px;
+  margin: 30px 0 10px;
+  padding: 0 clamp(16px, 3vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.case-step {
+  padding: 20px 0;
+}
+
+.case-step:nth-child(n + 3) {
+  border-top: 1px solid var(--line);
+}
+
+.case-step h2 {
+  margin: 0 0 7px;
+  font-size: clamp(1.15rem, 2vw, 1.42rem);
+  letter-spacing: -.025em;
+  scroll-margin-top: 95px;
+}
+
+.case-step p {
+  max-width: 61ch;
+  margin: 0;
+  color: var(--muted);
+}
+
+.case-evidence .story-figure {
+  width: min(100%, 680px);
+}
+
+.case-evidence-wide .story-figure {
+  width: 100%;
+}
+
+.case-evidence img {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .case-story {
+    grid-template-columns: 1fr;
+  }
+
+  .case-step + .case-step {
+    border-top: 1px solid var(--line);
+  }
+}
+
+.project-copy .case-links {
+  margin-top: 11px;
+}
+
+.case-link {
+  font-weight: 700;
+}
