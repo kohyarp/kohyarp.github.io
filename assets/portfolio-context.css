@@ -1,0 +1,18 @@
+/* Context links shared by project, topic, and method pages. */
+.portfolio-context {
+  box-sizing: border-box;
+  width: min(100% - 40px, 1080px);
+  margin: 28px auto 46px;
+  padding: clamp(15px, 3vw, 24px);
+  border: 1px solid #cedbe3;
+  border-left: 4px solid #286a75;
+  border-radius: 0 14px 14px 0;
+  background: #f5fafb;
+  color: #182b3a;
+}
+.portfolio-context h2 { margin: 0 0 7px; color: #172938; font-size: clamp(1.18rem, 2.4vw, 1.52rem); line-height: 1.15; letter-spacing: -.025em; }
+.portfolio-context p { max-width: 70ch; margin: 0 0 10px; color: #354e61; line-height: 1.48; }
+.portfolio-context ul { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; gap: 4px 20px; }
+.portfolio-context a { color: #174f65; font-weight: 680; text-decoration: underline; text-underline-offset: .14em; }
+.article-wrap > .portfolio-context { width: 100%; }
+@media (max-width: 560px) { .portfolio-context { width: calc(100% - 28px); } .portfolio-context ul { flex-direction: column; } }

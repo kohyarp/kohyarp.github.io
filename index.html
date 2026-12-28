@@ -16,14 +16,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="assets/portfolio.css">
   <style>
-    .engineering-process, .engineering-projects { display: grid; gap: 14px; }
+    .engineering-process { display: grid; gap: 14px; }
     .engineering-process { grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; padding: 0; margin: 0 0 16px; }
     .engineering-process li { padding: 17px 15px 12px; border-top: 3px solid var(--blue); background: rgba(255, 255, 255, .66); border-radius: 0 0 12px 12px; }
     .engineering-about h3 { margin: 0 0 8px; font-size: clamp(1.12rem, 1.65vw, 1.4rem); line-height: 1.15; }
-    .engineering-process p, .engineering-projects p { margin: 0 0 10px; color: var(--muted); }
-    .engineering-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .engineering-projects article { padding: clamp(16px, 2.5vw, 24px); border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
-    .engineering-projects .eyebrow { color: var(--blue); }
+    .engineering-process p { margin: 0 0 10px; color: var(--muted); }
     .engineering-evidence { margin: 24px 0; }
     .drafting-sheet { position: relative; isolation: isolate; container-type: inline-size; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 17px; background: #efe4d4 url("assets/img/annotated-engineering-sheet.webp") center/100% 100% no-repeat; }
     .drafting-print { position: absolute; display: block; padding: .7%; border-radius: 1px; background: #fffdf7; box-shadow: 1px 5px 13px #34322f49; color: #20344c; text-decoration: none; transform: rotate(var(--print-angle)); }
@@ -41,7 +38,6 @@
     .drafting-math { display: block; margin-top: .1em; font-size: clamp(1rem, 2.45cqi, 2rem); font-weight: 400; line-height: 1.5; white-space: nowrap; }
     .drafting-math sub, .drafting-math sup { font-size: .61em; }
     .drafting-evidence-caption { margin: 7px 2px 0; color: var(--muted); font-size: .8rem; }
-    .engineering-projects .product-reference { display: inline-block; margin-top: 8px; font-size: .85rem; }
     @media (max-width: 680px) {
       .drafting-sheet { aspect-ratio: 4 / 5; background-size: auto 100%; background-position: 65% center; }
       .drafting-optics { top: 65%; left: 12%; width: 25%; }
@@ -53,7 +49,7 @@
     }
     .engineering-about .actions { margin-top: 16px; }
     @media (max-width: 870px) { .engineering-process { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 550px) { .engineering-process, .engineering-projects { grid-template-columns: 1fr; } }
+    @media (max-width: 550px) { .engineering-process { grid-template-columns: 1fr; } }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Koohyar Pooladvand", "honorificSuffix": "Ph.D.", "jobTitle": "Mechanical Engineer and Researcher", "url": "https://kohyarp.github.io/", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "The University of Texas at Austin"}, {"@type": "CollegeOrUniversity", "name": "Worcester Polytechnic Institute"}, {"@type": "CollegeOrUniversity", "name": "University of Tehran"}], "sameAs": ["https://www.linkedin.com/in/koohyar-pooladvand/", "https://github.com/kohyarp", "https://scholar.google.com/citations?hl=en&user=cYND-7cAAAAJ", "https://www.youtube.com/@kohyarpooladvand", "https://rpubs.com/kohyarp"]}</script>
 </head>
@@ -65,69 +61,34 @@
   <main><div class="page"><div class="sheet">
 <section class="hero career-hero">
   <div>
-    <p class="kicker">Ph.D. in Mechanical Engineering · M.S. in Artificial Intelligence</p>
-    <h1>Mechanical engineer for robots and precision instruments</h1>
-    <p class="lede">At ATI / Novanta, I design and test hardware for robot force and torque sensing. A sensor can report a different force as it warms up, even when the load stays the same. Part of my work is figuring out how much of that shift comes from temperature and how to account for it.</p>
-    <p>Before that, I worked on the mechanical architecture of ASML’s YieldStar wafer metrology systems.</p>
+    <p class="kicker">Koohyar Pooladvand, Ph.D. · Mechanical designer and researcher</p>
+    <h1>I design, build, and verify precision systems</h1>
+    <p class="lede">I start with a problem the system needs to solve. I turn it into requirements, develop concepts with the team, and carry the design through prototype builds and verification.</p>
+    <p>At ATI / Novanta I work on robot force/torque sensors and tool changers, including applications in surgical robotics. At ASML I developed precision optomechanics for wafer metrology. At WPI I helped build instruments to measure shape, motion, and temperature.</p>
     <div class="actions"><a class="button primary" href="#work">Selected work ↓</a><a class="button" href="experience/">CV and experience ↗</a></div>
-    <p class="small"><a href="learn/#sensor-drift">Try the sensor-drift example ↗</a></p>
+    <p class="small"><a href="#about">How I work ↗</a></p>
   </div>
-  <div class="hero-media"><img src="assets/img/lab-optical-table.jpg" width="809" height="484" alt="Laser beams and mounted components on a holographic measurement bench"><div class="hero-caption">My holography bench at WPI. The setup combined mechanical fixtures, optics, and timed image acquisition.</div></div>
+  <div class="hero-media"><img src="assets/img/lab-optical-table.jpg" width="809" height="484" alt="Laser beams and mounted components on a holographic measurement bench"><div class="hero-caption">My WPI holography bench. The optics, fixtures, and camera timing worked together to measure surface motion.</div></div>
 </section>
 <section class="section" id="work">
-  <div class="section-head"><div><h2>Selected work</h2></div><p><a href="work/">See all projects ↗</a></p></div>
+  <div class="section-head"><div><h2>What I’ve designed and verified</h2></div><p><a href="work/">See all engineering projects ↗</a></p></div>
   <div class="cards engineering-work">
-    <a class="card" href="work/ati-sensor-drift/">
-      <span class="label">ATI / Novanta · Robot hardware</span><span class="arrow">↗</span>
-      <h3>Measuring drift in robot force sensors</h3>
-      <p>I developed a temperature correction for force and torque readings. It reduced sensor drift by 18% in testing.</p>
-    </a>
-    <a class="card" href="optical-metrology/#yieldstar">
-      <span class="label">ASML · Precision optomechanics</span><span class="arrow">↗</span>
-      <h3>YieldStar wafer metrology</h3>
-      <p>I worked on mechanical architecture for a precision optical system, taking designs from requirements and concepts through prototyping and validation.</p>
-    </a>
-    <a class="card" href="additive-manufacturing/#modeling">
-      <span class="label">UTRC and WPI · FEA and CFD</span><span class="arrow">↗</span>
-      <h3>Heat transfer and materials</h3>
-      <p>I compared Flow-3D melt-pool predictions with track cross-sections at UTRC. At WPI I modeled how a print cools and deforms, and checked the temperature prediction against IR measurements.</p>
-    </a>
-    <a class="card" href="topics/physical-ai-robotics/">
-      <span class="label">UT Austin · Graduate AI projects</span><span class="arrow">↗</span>
-      <h3>Perception and planning</h3>
-      <p>I trained models for road geometry and waypoint prediction in simulated driving and fine-tuned vision-language models on annotated driving scenes.</p>
-    </a>
-  </div>
-</section>
-<section class="section">
-  <div class="section-head"><div><h2>From design to test</h2></div></div>
-  <div class="feature">
-    <div>
-      <h3>Design the part, then measure what it does</h3>
-      <p>In process engineering I took CAD assemblies from drawings and tolerances through fabrication and testing. At WPI I designed and printed cantilevers, measured their bending frequencies with holography, and used a beam model to estimate elastic modulus.</p>
-      <p><a href="experience/#omrab">Mechanical design and fabrication ↗</a> · <a href="work/fdm-test-artifacts/">Cantilever experiment ↗</a></p>
-    </div>
-    <img src="assets/img/modal-measured-vs-simulated.jpg" width="1211" height="991" alt="Measured holographic vibration patterns beside finite-element mode shapes of a printed test artifact" loading="lazy">
-  </div>
-</section>
-<section class="section dark-section" id="notes">
-  <div class="section-head"><div><h2>Engineering lessons and notes</h2></div><p><a href="learn/">Browse all lessons ↗</a></p></div>
-  <div class="cards">
-    <a class="card" href="learn/optics-precision-mechanics/"><span class="label">Weekly course</span><span class="arrow">↗</span><h3>Optics, manufacturing, and precision mechanics</h3><p>Start with light, then work through optical measurement and the physics of making parts.</p></a>
-    <a class="card" href="learn/fem-for-fdm/"><span class="label">Modeling</span><span class="arrow">↗</span><h3>Finite-element modeling for FDM</h3><p>How to add material layer by layer in a finite-element model.</p></a>
-    <a class="card" href="publications/"><span class="label">Research</span><span class="arrow">↗</span><h3>Read the papers</h3><p>Selected publications, with Google Scholar for the full record.</p></a>
+    <a class="card" href="work/ati-sensor-drift/"><span class="label">ATI / Novanta · Robotics</span><span class="arrow">↗</span><h3>A correction for robot force sensor drift</h3><p>I modeled how warm-up changes the load reading. The correction reduced drift by 18% in testing, including checks on warm-up runs held out from fitting.</p></a>
+    <a class="card" href="work/yieldstar-optomechanics/"><span class="label">ASML · Precision optomechanics</span><span class="arrow">↗</span><h3>An alignment rig for an optical assembly</h3><p>I helped design the assembly and rig. Tolerance analysis informed where to make it adjustable, and the rig met beam position and direction requirements on the bench.</p></a>
+    <a class="card" href="work/eardrum-holography/"><span class="label">WPI · Research instrumentation</span><span class="arrow">↗</span><h3>An instrument for measuring surface motion</h3><p>I helped develop and align a holographic setup and coordinate image capture with sound so our team could measure eardrum motion across the surface.</p></a>
+    <a class="card" href="work/fdm-thermal-model/#model-fidelity"><span class="label">WPI · Thermal design</span><span class="arrow">↗</span><h3>A thermal model checked against a print</h3><p>I compared infrared measurements with temperature predictions and used the checked thermal history to model deformation.</p></a>
   </div>
 </section>
 <section class="section engineering-about" id="about" aria-labelledby="about-title">
   <div class="section-head">
-    <div><p class="eyebrow">About me</p><h2 id="about-title">From requirements to tested hardware</h2></div>
-    <p>I develop mechanical systems for robotics and precision optics. I work with people in optics, controls, manufacturing, and test to translate system requirements into a design the team can build, adjust, and verify.</p>
+    <div><p class="eyebrow">About me</p><h2 id="about-title">How I take a system from a concept to the bench</h2></div>
+    <p>I work across mechanical design, optics, controls, manufacturing, and test. I choose tools such as tolerance analysis, optimization, FEA, and CFD for the decisions they can help the team make.</p>
   </div>
   <ol class="engineering-process" aria-label="How I develop a mechanical system">
-    <li><h3>Set requirements</h3><p>Agree on what the system must do, which interfaces matter, and what the team needs to measure to accept the design.</p></li>
-    <li><h3>Calculate and model</h3><p>Start with hand calculations and tolerance estimates. Use FEA when geometry, loads, or heat flow need a more detailed model. Check the model against estimates and measurements.</p></li>
-    <li><h3>Design and build</h3><p>Review design trade-offs with the team. Work through drawings, assembly access, and prototype plans for alpha and beta builds.</p></li>
-    <li><h3>Test and refine</h3><p>Compare bench results with system requirements. Use failures or unexpected readings to decide what to change in the next build.</p></li>
+    <li><h3>Set requirements</h3><p>I define what the system must do, where it connects to other subsystems, and what measurements will show that it meets the requirements.</p></li>
+    <li><h3>Calculate and model</h3><p>I start with hand calculations and tolerance estimates. I use optimization, FEA, or CFD when a decision needs more detail, then check the result against an estimate or measurement.</p></li>
+    <li><h3>Design and build</h3><p>I review concepts with the team and work through drawings, assembly access, and what we need to learn from alpha and beta builds.</p></li>
+    <li><h3>Test and refine</h3><p>I compare bench results with requirements and use unexpected behavior to decide what needs to change in the next build.</p></li>
   </ol>
   <figure class="engineering-evidence">
     <div class="drafting-sheet">
@@ -160,22 +121,17 @@
     </div>
     <figcaption class="drafting-evidence-caption">The photos and displacement plot are from my WPI research. The drafting sheet was AI-illustrated.</figcaption>
   </figure>
-  <div class="engineering-projects">
-    <article>
-      <p class="eyebrow">ASML · YieldStar optomechanics</p>
-      <h3>Making an optical assembly adjustable</h3>
-      <p>I used tolerance analysis to identify where part variation would affect alignment and worked with optics and build teams to make the adjustments accessible. The rig met the beam position and direction requirements in bench testing.</p>
-      <a href="work/yieldstar-optomechanics/">YieldStar alignment case study ↗</a><br><a class="product-reference" href="https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-500">ASML YieldStar 500 product page ↗</a>
-    </article>
-    <article>
-      <p class="eyebrow">ATI / Novanta · Robot force sensing</p>
-      <h3>Separating thermal drift from applied load</h3>
-      <p>I modeled how the sensor’s thermal response shifts its force and torque readings. I checked the correction on warm-up runs held out from fitting and evaluated each channel separately.</p>
-      <a href="work/ati-sensor-drift/">Force sensor thermal drift case study ↗</a><br><a class="product-reference" href="https://ati.novanta.com/products/force-torque-sensors/">ATI force/torque sensor product page ↗</a>
-    </article>
-  </div>
-  <div class="actions"><a class="button" href="about/">More about me ↗</a> <a class="button" href="experience/">CV and experience ↗</a></div>
+    <div class="actions"><a class="button" href="about/">More about me ↗</a> <a class="button" href="experience/">CV and experience ↗</a></div>
 </section>
+<section class="section dark-section" id="notes">
+  <div class="section-head"><div><h2>Engineering lessons and notes</h2></div><p><a href="learn/">Browse all lessons ↗</a></p></div>
+  <div class="cards">
+    <a class="card" href="learn/optics-precision-mechanics/"><span class="label">Weekly course</span><span class="arrow">↗</span><h3>Optics, manufacturing, and precision mechanics</h3><p>Start with light, then work through optical measurement and the physics of making parts.</p></a>
+    <a class="card" href="learn/fem-for-fdm/"><span class="label">Modeling</span><span class="arrow">↗</span><h3>Finite-element modeling for FDM</h3><p>How to add material layer by layer in a finite-element model.</p></a>
+    <a class="card" href="publications/"><span class="label">Research</span><span class="arrow">↗</span><h3>Read the papers</h3><p>Selected publications, with Google Scholar for the full record.</p></a>
+  </div>
+</section>
+
 
   </div></div></main>
   <footer class="foot" id="contact"><div class="page">

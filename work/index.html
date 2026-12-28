@@ -22,16 +22,16 @@
     <nav aria-label="Main"><a href="../work/" aria-current="page">Work</a><a href="../topics/">Topics</a><a href="../learn/">Learn</a><a href="../publications/">Papers</a><a href="../about/">About</a><a href="../experience/">CV</a></nav>
   </div></header>
   <main><div class="page"><div class="sheet">
-<div class="row copy-only"><div class="text"><h1>Selected projects</h1><p class="sub">I design and test hardware for robotics and precision measurement. These projects show the design choices, models, and measurements that went into the work.</p></div></div>
-<section class="section">
-  <div class="section-head"><div><h2>Robotics and optomechanics</h2></div></div>
+<div class="row copy-only"><div class="text"><h1>Design and research projects</h1><p class="sub">I design systems from the ground up and work with the team to build and verify them. These projects show the problem, the design decisions I contributed, and what we learned from modeling or testing.</p><p><a href="#industry">Robotics and precision systems</a> · <a href="#research">Research instruments and experiments</a> · <a href="#ai">AI projects</a></p></div></div>
+<section class="section" id="industry">
+  <div class="section-head"><div><h2>Robotics and precision systems</h2></div></div>
   <div class="cards engineering-work">
-    <a class="card" href="ati-sensor-drift/"><span class="label">ATI / Novanta</span><span class="arrow">↗</span><h3>Correcting drift in robot force sensors</h3><p>I developed a model that reduced sensor drift by 18% in testing.</p></a>
+    <a class="card" href="ati-sensor-drift/"><span class="label">ATI / Novanta</span><span class="arrow">↗</span><h3>Correcting drift in robot force sensors</h3><p>I developed a correction for how the sensor warms up and checked it channel by channel on separate runs. The correction reduced drift by 18% in testing.</p></a>
     <a class="card" href="optomechanical-wheel-redesign/"><span class="label">ASML</span><span class="arrow">↗</span><h3>Redesigning a rotating optomechanical assembly</h3><p>I compared how moving mass changed inertia, what the geometry did to stiffness, and how each concept responded to vibration.</p></a>
     <a class="card" href="yieldstar-optomechanics/"><span class="label">ASML</span><span class="arrow">↗</span><h3>Optical alignment for YieldStar</h3><p>I helped design the mechanical assembly and alignment rig. The rig met beam position and direction requirements in bench testing.</p></a>
   </div>
 </section>
-<section class="section"><div class="section-head"><div><h2>Measurements that check the model</h2></div></div>
+<section class="section" id="research"><div class="section-head"><div><h2>Research instruments and experiments</h2></div></div>
   <div class="project-grid">
     <article class="project"><img src="../assets/img/wpi-fdm-print-thermography.png" width="1440" height="1072" loading="lazy" alt="Infrared image of a polymer print during deposition, with temperature line profiles" style="object-fit:contain;background:#edf0f4"><div class="project-copy"><span class="project-meta">WPI · Heat transfer and thermography</span><h3>Checking a thermal model against infrared measurements</h3><p>I used calibrated infrared measurements to compare temperature profiles with a heat-transfer model. The differences showed where a single temperature estimate was too simple.</p><p><a href="fdm-thermal-model/#thermal-comparison">See measured and modeled profiles ↗</a> · <a href="fdm-thermal-model/#model-fidelity">See how I chose the model ↗</a></p></div></article>
     <article class="project"><img src="../assets/img/wpi-holography-system-overview.png" width="614" height="377" loading="lazy" alt="Labeled WPI holography bench showing the laser-delivery assembly and optical head" style="object-fit:contain;background:#edf0f4"><div class="project-copy"><span class="project-meta">WPI · Optical instrumentation</span><h3>From an acoustic pulse to an eardrum motion map</h3><p>I helped align the optics and coordinate image capture with sound so the team could measure motion across the eardrum.</p><p><a href="eardrum-holography/#instrument-hardware">See the instrument ↗</a> · <a href="eardrum-holography/#measurement-chain">Follow the measurement ↗</a></p></div></article>
@@ -45,7 +45,7 @@
     <article class="project"><img src="../assets/img/piezo-stator-method-map.svg" width="1200" height="470" alt="Conceptual map linking COMSOL modeling, a resonant stator, and holographic measurement"><div class="project-copy"><span class="project-meta">WPI · Medical-device actuation</span><h3>Modeling and measuring a piezoelectric stator</h3><p>I helped model the stator in COMSOL and measure its standing wave with holography. <a href="piezoelectric-stator/">Read the team-project story</a></p></div></article>
   </div>
 </section>
-<section class="section"><div class="section-head"><div><h2>Applied AI coursework</h2></div></div>
+<section class="section" id="ai"><div class="section-head"><div><h2>Applied AI projects</h2></div></div>
   <div class="project-grid">
     <article class="project"><div class="project-copy"><span class="project-meta">AI coursework · Simulated driving</span><h3>From road images to a predicted path</h3><p>I used course starter code to train models for road and depth perception and waypoint prediction. <a href="simulated-driving/">Read the project story</a></p></div></article>
     <article class="project"><img src="../assets/img/vlm-clip-course-map.svg" width="1200" height="500" alt="Conceptual map of question-answer generation and separate VLM and CLIP training paths"><div class="project-copy"><span class="project-meta">Advanced Deep Learning · Multimodal AI</span><h3>Training VLM and CLIP adapters</h3><p>Generated QA examples from simulated-driving annotations, then fine-tuned and debugged VLM and CLIP training. <a href="simulated-vlm-clip/">Read the multimodal project story</a></p></div></article>
